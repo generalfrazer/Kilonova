@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+<title>Newt - curious (head tilt)</title>
+<g transform="rotate(-12 150 170)">
+<polygon points="180,80 222,18 196,14" fill="#F6D77A" opacity="0.6"/>
+<circle cx="150" cy="160" r="100" fill="#9CC8FF" opacity="0.28"/>
+<rect x="116" y="70" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(-22 123 79)"/><rect x="170" y="70" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(22 177 79)"/>
+<circle cx="150" cy="160" r="82" fill="#CFE3FF" stroke="#141413" stroke-width="5"/><path d="M98 130 q10 -7 20 0 M186 206 q10 -7 20 0" stroke="#141413" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+<circle cx="124" cy="162" r="8" fill="#141413"/><circle cx="176" cy="160" r="10" fill="#141413"/><circle cx="179" cy="156" r="3" fill="#FFFFFF"/>
+<path d="M142 194 q8 -3 16 2" stroke="#141413" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+</svg>

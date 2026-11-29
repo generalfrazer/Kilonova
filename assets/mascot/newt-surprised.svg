@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+<title>Newt - surprised</title>
+<circle cx="150" cy="160" r="104" fill="#9CC8FF" opacity="0.35"/>
+<rect x="116" y="66" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(-28 123 75)"/><rect x="170" y="66" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(28 177 75)"/>
+<circle cx="150" cy="160" r="82" fill="#CFE3FF" stroke="#141413" stroke-width="5"/><path d="M98 130 q10 -7 20 0 M186 206 q10 -7 20 0" stroke="#141413" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+<circle cx="124" cy="158" r="12" fill="#141413"/><circle cx="176" cy="158" r="12" fill="#141413"/>
+<circle cx="128" cy="153" r="4" fill="#FFFFFF"/><circle cx="180" cy="153" r="4" fill="#FFFFFF"/>
+<ellipse cx="150" cy="198" rx="7" ry="9" fill="#141413"/>
+</svg>
