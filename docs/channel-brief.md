@@ -232,8 +232,8 @@ Topic
 | # | Question | Status / notes |
 |---|---|---|
 | 1 | **Mascot name and look** | **DECIDED: Newt.** See section 5. |
-| 2 | **Voiceover: Kokoro vs ElevenLabs** | TBD. Kokoro (free, local) suggested for the pilot; ElevenLabs is paid. Either way it feeds the ReachMora engine, and an AI voice triggers the AI-use declaration (rule 8). |
-| 3 | **Handle and trademark** | TBD. Confirm @KilonovaStories is claimed. US trademark check done (clean - only live "Kilonova" mark is a finance firm). UK and India checks pending. |
+| 2 | **Voiceover: Kokoro vs ElevenLabs** | **DECIDED: Kokoro**, recipe C = 70% bm_george + 30% bm_fable, British pronunciation (lang_code b), speed 0.9, no pitch shift. Recipe: `tools/voice/newt_voice.json`; voice lab: `tools/voice/newt_voice_lab.ipynb`. Kokoro needs Python 3.10-3.12 (run it in its own 3.12 environment). Style: calm, warm British narrator; never an imitation of a real person. AI voice → declare at upload (rule 8). |
+| 3 | **Handle and trademark** | **DONE.** US, UK and India trademark checks completed with no blocking marks (creator checked UK and India on 30 Nov 2026). Confirm @KilonovaStories is claimed in YouTube Studio. |
 | 4 | **Tone of voice** | TBD. Not yet defined beyond the mascot's calm-analyst personality and the writing rules in section 4. |
 | 5 | **How Shorts are produced** | TBD. The ReachMora pilot engine is 16:9 only, so the 9:16 Shorts need a separate method. |
 
