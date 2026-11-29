@@ -2,6 +2,8 @@
 
 Kilonova (@KilonovaStories) is a faceless English YouTube channel of 6-7 minute animated stories about science and technology, guided by a simple cartoon mascot, with 2-3 standalone vertical Shorts cut from each story's approved script. Content is split about 50/50 between headline stories (the story behind science and tech in the news: chips, AI, space race, energy) and evergreen stories (science and tech mysteries, the rise and fall of inventions). Scripts are written for curious adults aged 22-40 in the US, UK, Canada and Australia. The creator is based in India, so legal safety is the top priority. Banner promise: "You know the names. Here's the story behind them."
 
+The guide in every video is Newt; follow section 5 of the brief exactly.
+
 ## Safety rules
 
 These apply to every script, Short, title, thumbnail and description. (Copied from docs/channel-brief.md section 6. If you change them, change both files together.)
