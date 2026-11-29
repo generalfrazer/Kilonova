@@ -1,0 +1,216 @@
+# Kilonova - Channel Brief v1
+
+- **Status:** v1, decisions locked except the items in [Open questions](#11-open-questions-tbd)
+- **Date:** 2026-11-29
+- **Scope:** what the channel is, who it's for, how every video is made, and the safety rules every script must pass
+
+---
+
+## 0. Why this channel exists
+
+- **Income first.** The channel is meant to become a real second income stream. Monetization is protected as carefully as legal safety: a strike, a demonetized video or a "reused content" flag counts as a failure even if the video is good.
+- **Built on genuine interest.** The topics are ones the creator already follows closely; the channel turns that into content rather than chasing a niche.
+- **A conversation with viewers.** Faceless, but it should feel like a person explaining something they find fascinating, not a content farm.
+- **A public archive of interests.** Evergreen videos should still be worth watching in five years.
+
+---
+
+## 1. Identity
+
+| Item | Decision |
+|---|---|
+| Channel name | **Kilonova** |
+| Handle | **@KilonovaStories** (being claimed - see Open questions) |
+| Meaning | A kilonova is the collision of two neutron stars that forges gold. Our stories are about moments where ideas collide and change the world. |
+| Banner promise | **"You know the names. Here's the story behind them."** |
+| Channel description, first line | "Animated stories about the science and technology behind the headlines: AI, chips, space and energy, plus the inventions and mysteries history forgot." |
+
+The description first line is also pasted at the bottom of every video description.
+
+---
+
+## 2. Concept
+
+- Every video is an animated story about science or technology, guided by a simple cartoon mascot.
+- **Lane 1 - Headline stories (~50%):** the story behind science and tech in the news - chips, AI, space race, energy.
+- **Lane 2 - Evergreen stories (~50%):** science and tech mysteries; the rise and fall of inventions.
+- **Positioning:** Kurzgesagt, Veritasium and ColdFusion run 10-30 minutes. Kilonova is shorter and told as a story with a guide.
+
+---
+
+## 3. Formats
+
+Every story ships in two formats.
+
+### 3.1 Full video
+- **6-7 minutes, never padded.** A story that is finished at 5:30 ships at 5:30.
+- Horizontal **16:9**.
+- Revisit 8+ minutes (unlocks mid-roll ads) **only after monetization**.
+
+### 3.2 Shorts
+- **2-3 per story**, 30-60 seconds each, vertical **9:16**.
+- Each Short **stands on its own** with its own hook in the first 2 seconds. It is not a random cut of the long video.
+- Each covers **one fact, one surprise or one question** from the story, and **points to the full video** (YouTube's related-video link on the Short, plus a spoken or on-screen closing line).
+- Written from the **same approved script** - same sources, same safety rules.
+- Same mascot, colours and fonts, laid out for a vertical screen.
+- **Fair on its own:** if a claim only reads fairly with context or a caveat that lives in the long video, it does not become a Short.
+- **Hooks can surprise but never insinuate.** "How did one chip change everything?" is fine; "What was Company X hiding?" is not.
+- **Sources travel with the Short:** a source line in the Short's description, plus a small on-screen source tag on the key claim.
+- **Captions always burned in**, kept clear of the areas covered by YouTube's on-screen buttons and text.
+
+### 3.3 Release order
+- Full video first, then its Shorts over the following days (see the weekly rhythm in section 8). Headline-story Shorts go out quickly because news ages.
+
+---
+
+## 4. Audience and writing rules
+
+### 4.1 Who we write for
+- Curious adults aged **22-40** in the **US, UK, Canada and Australia**. Other English speakers (including India) are welcome, but scripts are written for the first group.
+- They know the big names - NVIDIA, SpaceX, ChatGPT, James Webb - but not how the tech works (how a chip is made, why a launch window matters).
+- They watch Kurzgesagt, Veritasium and ColdFusion in their free time.
+
+### 4.2 Writing rules
+- Assume **zero technical knowledge, never talk down**. Explain every term the first time it appears.
+- **US spelling and dollars.**
+- **Metric first, imperial in brackets on first use:** 100 km (62 miles).
+- **Global examples first.** ISRO and Indian tech only when genuinely part of the story, never as the default angle.
+- **No slang or references** that need a particular country to understand.
+- **Evergreen scripts avoid time-stamped framing** ("this week", "recently") so they stay watchable for years.
+
+---
+
+## 5. Mascot
+
+- A simple drawn cartoon (not a realistic human) with **one signature feature**.
+- Personality: **calm analyst**.
+- **Never poses as a human expert.**
+- Name and look: **TBD** (see Open questions).
+
+---
+
+## 6. Safety rules
+
+**Top priority.** The creator is based in India and cannot afford legal fights. Every script, Short, title, thumbnail and description must pass all ten rules.
+
+1. **Explain, don't accuse.** No wrongdoing claims about named people or companies unless a court or official body found it - and then attributed to that body.
+2. **Every fact has a source.**
+3. **Ask questions and show both sides.** No verdicts on disputes.
+4. **Off-limits:** Indian domestic politics, religion and communal issues, live military operations, national-security claims.
+5. **Real people only for public-record facts.** No adjectives about character or motives.
+6. **Stories are about technologies, not people's motives.** Named companies only via documented history.
+7. **Honest thumbnails, no shock claims.**
+8. **Declare AI use honestly at upload.** India's IT Rules amendments on synthetically generated information (SGI) are in force from 20 Feb 2026; use YouTube's altered/synthetic content setting where it applies. Note: the SGI definition targets content that "appears to be real". A clearly drawn cartoon may fall outside it, but a realistic AI voice may not. Default to declaring.
+9. **Vary topics and angles every video.** YouTube's inauthentic-content policy targets template-looking, repetitive videos.
+10. **Original look.** No echo of Kurzgesagt's bird / flat-space style or ColdFusion's dark-documentary look.
+
+**Headline-lane note:** almost all legal risk sits in Lane 1. Chips, space and energy stories regularly touch export controls, US-China / India-China tensions, defence uses of rockets and satellites, and government energy policy. Stay on the technology; mention policy only as attributed, documented fact; never take a side.
+
+---
+
+## 7. Pipeline and human checkpoints
+
+```
+Topic
+  -> Research (a source for every fact)
+  -> Script
+  -> CHECKPOINT 1: creator approves the script
+  -> Voiceover + animation
+  -> CHECKPOINT 2: creator approves the final video
+  -> Thumbnail + Shorts
+  -> Upload
+```
+
+- **Checkpoint 1** is where the safety rules are enforced: every fact sourced, no accusations, no off-limits topics, both sides shown, writing rules followed. Shorts lines are chosen from the approved script here.
+- **Checkpoint 2** re-checks the finished video, title, thumbnail and description against the same rules, plus the AI-use declaration.
+- **Pilot engine for Phase 1:** ReachMora 2D long-form skill. Limits: **16:9 only**, and it **needs a voiceover file** as input. (How 9:16 Shorts get produced is an open question.)
+
+---
+
+## 8. Cadence and growth
+
+### 8.1 Before launch
+- Build **3-4 finished evergreen videos** as a buffer **before** launch.
+
+### 8.2 Launch rhythm
+- **1 long video + 3 Shorts per week, on fixed days.**
+- Long video: **Friday**. Shorts: **Saturday, Monday, Wednesday**.
+
+### 8.3 Weekly production
+
+| Day | Work | Checkpoint |
+|---|---|---|
+| Mon | Topic + research | |
+| Tue | Script | Checkpoint 1 - creator approves |
+| Wed | Voiceover + video | |
+| Thu | Final review, thumbnail, cut 3 Shorts | Checkpoint 2 - creator approves |
+| Fri | Publish long video | |
+
+### 8.4 Scaling
+- Move to **2 long videos per week** only after **8 steady weeks** and a **mostly automated pipeline**.
+
+### 8.5 Monthly topic session
+- Generate **12 ideas**, pick **8** (4 per lane, varied angles).
+- A headline topic can bump an evergreen slot when news breaks.
+
+---
+
+## 9. Monetization facts (YouTube Partner Program)
+
+| Tier | Requirements |
+|---|---|
+| **Ad revenue (new applicants from 1 Feb 2027)** | 1,000 subscribers + **either** 8,000 public watch hours in the last 365 days **or** 20M Shorts views in the last 90 days |
+| **Fan-funding tier (unchanged)** | 500 subscribers + 3 public uploads in the last 90 days + **either** 3,000 public watch hours in 12 months **or** 3M Shorts views in 90 days |
+
+- **Shorts views do NOT count toward watch hours.**
+- YouTube has also announced an **activity standard** (a minimum level of watch hours, Shorts views or uploads to stay "active"). The fixed weekly schedule covers it; check the exact wording on YouTube's help page.
+- **What 8,000 hours means:** 480,000 minutes. At 6-7 minute videos and ~50% average viewed, that is roughly **137,000 long-form views a year**, or about **2,600 per video** at one video a week.
+- **Realistic goals:** fan-funding tier in **4-5 months**; ad revenue more likely **9-12+ months**.
+
+---
+
+## 10. Starter topic bank
+
+> **DRAFT - for my review.** 10 starter topics, 5 per lane. Each is written to obey every safety rule in section 6. Titles are working titles. Facts in each angle still need sourcing at the research step.
+
+### Lane 1 - Headline stories
+
+| # | Working title | Angle | Safety notes |
+|---|---|---|---|
+| H1 | The machine behind every advanced chip | How extreme-ultraviolet (EUV) lithography prints features far smaller than a virus, and why only one company builds these machines - told through documented company history. | Technology only. Export controls mentioned only as attributed, documented fact. No Taiwan/China military angle. |
+| H2 | How ChatGPT actually writes a sentence | Tokens, next-word prediction and training, explained from zero. | No claims about any company's motives. Ongoing lawsuits left out, or mentioned only as attributed fact with no verdict. |
+| H3 | Why AI is suddenly an electricity story | What a data centre is, why AI training and use draw so much power, and what that means for the grid. | Figures from official or agency sources, attributed. No blaming named companies. |
+| H4 | Why a rocket can't launch whenever it wants | Launch windows and orbital mechanics, through civilian Moon and Mars missions. | Civilian missions only. No missile, defence or military launches. |
+| H5 | Fusion's "net energy" moment - and why your power still isn't fusion | What the 2022 ignition result at the US National Ignition Facility did and didn't show, and the distance to a working power plant. | Show both optimistic and skeptical expert views, attributed. No timeline verdicts. |
+
+### Lane 2 - Evergreen stories
+
+| # | Working title | Angle | Safety notes |
+|---|---|---|---|
+| E1 | Betamax vs VHS: the format war explained | Recording time, licensing and price - how a format war was decided. | Documented history only. "Better format" debate shown from both sides, no verdict. **Buffer candidate.** |
+| E2 | Concorde: the jet that was too fast to survive | The rise and fall of supersonic passenger travel - the engineering, the economics and the retirement. | The 2000 crash told only via the official investigation findings. Any later court case only as attributed fact, including its final outcome. **Buffer candidate.** |
+| E3 | The Antikythera mechanism: a 2,000-year-old computer | What the ancient Greek device is, how researchers decoded it, and what is still unknown. | Present the scholarly debate on dating and use. No "ancient aliens" framing. **Buffer candidate.** |
+| E4 | The Wow! signal: the radio burst nobody can explain | The 1977 signal picked up by the Big Ear telescope, and the hypotheses since. | Present the competing explanations without a verdict. **Buffer candidate.** |
+| E5 | The Hindenburg and the end of the airship age | Why airships looked like the future, and how one disaster ended them. | Ignition cause still debated - present the leading theories. Respectful toward victims. No shock thumbnail. |
+
+---
+
+## 11. Open questions (TBD)
+
+| # | Question | Status / notes |
+|---|---|---|
+| 1 | **Mascot name and look** | TBD. Must fit section 5 (simple cartoon, one signature feature, calm analyst) and safety rule 10 (original look). |
+| 2 | **Voiceover: Kokoro vs ElevenLabs** | TBD. Kokoro (free, local) suggested for the pilot; ElevenLabs is paid. Either way it feeds the ReachMora engine, and an AI voice triggers the AI-use declaration (rule 8). |
+| 3 | **Handle and trademark** | TBD. Confirm @KilonovaStories is claimed. Run UK and India trademark checks for "Kilonova". Worth adding a US check too, since the US is the main audience. |
+| 4 | **Tone of voice** | TBD. Not yet defined beyond the mascot's calm-analyst personality and the writing rules in section 4. |
+| 5 | **How Shorts are produced** | TBD. The ReachMora pilot engine is 16:9 only, so the 9:16 Shorts need a separate method. |
+
+---
+
+## Sources
+
+- YouTube Help - Changes to the YouTube Partner Program: https://support.google.com/youtube/answer/12843009?hl=en
+- YouTube Community - Updates to the YouTube Partner Program: https://support.google.com/youtube/thread/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility?hl=en
+- Bar & Bench - Centre amends IT Rules to regulate AI-generated content: https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced
+- Khaitan & Co - MeitY notifies the IT Amendment Rules 2026: https://www.khaitanco.com/thought-leadership/MeitY-notifies-the-IT-Amendment-Rules-2026
+- Nishith Desai Associates - Unpacking India's SGI amendments: https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532
