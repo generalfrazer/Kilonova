@@ -1,0 +1,11 @@
+{
+  "mix": {
+    "bm_george": 0.7,
+    "bm_fable": 0.3
+  },
+  "speed": 0.9,
+  "name": "C_george70_fable30",
+  "lang_code": "b",
+  "pitch_semitones": 0.0,
+  "engine": "kokoro>=0.9.4 on Python 3.12 (hexgrad/Kokoro-82M, Apache-2.0)"
+}
