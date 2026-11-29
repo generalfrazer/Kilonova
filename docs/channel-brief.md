@@ -114,6 +114,7 @@ Every story ships in two formats.
   | Paper | #EDE7DA |
 
 - **Reference:** Kilonova mascot concepts canvas, "Newt · character sheet".
+- **Master drawings:** Newt's master drawings live in assets/mascot/ (see its README). Always reuse these files; never redraw Newt from scratch.
 
 ---
 
