@@ -85,10 +85,35 @@ Every story ships in two formats.
 
 ## 5. Mascot
 
-- A simple drawn cartoon (not a realistic human) with **one signature feature**.
-- Personality: **calm analyst**.
-- **Never poses as a human expert.**
-- Name and look: **TBD** (see Open questions).
+- **Name:** Newt, a pocket-sized neutron star (what a kilonova is made of).
+- **Personality:** calm, dry, quietly brilliant. **Never poses as a human expert.**
+- **Signature feature:** two gold pulsar-beam caps on its head; the beams switch on for an insight and work as an on-screen pointer/spotlight.
+- **Drawing rules:**
+  - One circle body, everything sized from it.
+  - Eyes just below centre, about a third of the body width apart.
+  - Beam caps at about 10 and 2 o'clock, tilted outward.
+  - One ink line weight (~6% of body width).
+  - Flat fills, no gradients.
+  - No arms or legs.
+  - Halo pale blue at rest, warm gold when beams are on.
+- **Expressions:** calm (default), insight, curious, thinking, surprised, pointing.
+- **Don't:**
+  - Blush cheeks, eyelashes or baby eyes (made-for-kids risk).
+  - Lab coat, glasses or "Dr.".
+  - Covering the beam caps.
+- **Colours:**
+
+  | Name | Hex |
+  |---|---|
+  | Neutron blue | #CFE3FF |
+  | Glow blue | #9CC8FF |
+  | Forged gold | #E8B84A |
+  | Beam gold | #F6D77A |
+  | Ink | #141413 |
+  | Deep space | #0F1222 |
+  | Paper | #EDE7DA |
+
+- **Reference:** Kilonova mascot concepts canvas, "Newt · character sheet".
 
 ---
 
@@ -205,7 +230,7 @@ Topic
 
 | # | Question | Status / notes |
 |---|---|---|
-| 1 | **Mascot name and look** | TBD. Must fit section 5 (simple cartoon, one signature feature, calm analyst) and safety rule 10 (original look). |
+| 1 | **Mascot name and look** | **DECIDED: Newt.** See section 5. |
 | 2 | **Voiceover: Kokoro vs ElevenLabs** | TBD. Kokoro (free, local) suggested for the pilot; ElevenLabs is paid. Either way it feeds the ReachMora engine, and an AI voice triggers the AI-use declaration (rule 8). |
 | 3 | **Handle and trademark** | TBD. Confirm @KilonovaStories is claimed. US trademark check done (clean - only live "Kilonova" mark is a finance firm). UK and India checks pending. |
 | 4 | **Tone of voice** | TBD. Not yet defined beyond the mascot's calm-analyst personality and the writing rules in section 4. |
