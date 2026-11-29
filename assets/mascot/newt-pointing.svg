@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+<title>Newt - pointing (beam as spotlight)</title>
+<polygon points="184,82 300,52 300,128" fill="#F6D77A" opacity="0.85"/>
+<circle cx="150" cy="160" r="100" fill="#9CC8FF" opacity="0.28"/>
+<rect x="116" y="70" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(-22 123 79)"/><rect x="172" y="72" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(62 179 81)"/>
+<circle cx="150" cy="160" r="82" fill="#CFE3FF" stroke="#141413" stroke-width="5"/><path d="M98 130 q10 -7 20 0 M186 206 q10 -7 20 0" stroke="#141413" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+<circle cx="134" cy="162" r="9" fill="#141413"/><circle cx="186" cy="162" r="9" fill="#141413"/>
+<path d="M144 192 q10 6 20 0" stroke="#141413" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

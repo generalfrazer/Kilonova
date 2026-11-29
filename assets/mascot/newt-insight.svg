@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+<title>Newt - insight (beams on)</title>
+<polygon points="120,80 54,4 98,0" fill="#F6D77A" opacity="0.85"/><polygon points="180,80 246,4 202,0" fill="#F6D77A" opacity="0.85"/>
+<circle cx="150" cy="160" r="104" fill="#F6D77A" opacity="0.22"/>
+<rect x="116" y="70" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(-22 123 79)"/><rect x="170" y="70" width="14" height="18" rx="4" fill="#E8B84A" stroke="#141413" stroke-width="4" transform="rotate(22 177 79)"/>
+<circle cx="150" cy="160" r="82" fill="#CFE3FF" stroke="#141413" stroke-width="5"/><path d="M98 130 q10 -7 20 0 M186 206 q10 -7 20 0" stroke="#141413" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+<circle cx="124" cy="160" r="10" fill="#141413"/><circle cx="176" cy="160" r="10" fill="#141413"/>
+<circle cx="127" cy="156" r="3" fill="#FFFFFF"/><circle cx="179" cy="156" r="3" fill="#FFFFFF"/>
+<path d="M136 190 q14 12 28 0" stroke="#141413" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
