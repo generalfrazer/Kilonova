@@ -1,6 +1,6 @@
-# Kilonova - Channel Brief v1
+# Kilonova - Channel Brief v1.1
 
-- **Status:** v1, decisions locked except the items in [Open questions](#11-open-questions-tbd)
+- **Status:** v1.1 (safety review fixes), decisions locked except the items in [Open questions](#11-open-questions-tbd)
 - **Date:** 2026-11-29
 - **Scope:** what the channel is, who it's for, how every video is made, and the safety rules every script must pass
 
@@ -61,6 +61,9 @@ Every story ships in two formats.
 ### 3.3 Release order
 - Full video first, then its Shorts over the following days (see the weekly rhythm in section 8). Headline-story Shorts go out quickly because news ages.
 
+### 3.4 Audience setting
+- Channel and every video set to **"No, not made for kids"**. Visual style and topics stay clearly aimed at adults 22-40.
+
 ---
 
 ## 4. Audience and writing rules
@@ -91,7 +94,7 @@ Every story ships in two formats.
 
 ## 6. Safety rules
 
-**Top priority.** The creator is based in India and cannot afford legal fights. Every script, Short, title, thumbnail and description must pass all ten rules.
+**Top priority.** The creator is based in India and cannot afford legal fights. Every script, Short, title, thumbnail and description must pass all twelve rules.
 
 1. **Explain, don't accuse.** No wrongdoing claims about named people or companies unless a court or official body found it - and then attributed to that body.
 2. **Every fact has a source.**
@@ -103,6 +106,8 @@ Every story ships in two formats.
 8. **Declare AI use honestly at upload.** India's IT Rules amendments on synthetically generated information (SGI) are in force from 20 Feb 2026; use YouTube's altered/synthetic content setting where it applies. Note: the SGI definition targets content that "appears to be real". A clearly drawn cartoon may fall outside it, but a realistic AI voice may not. Default to declaring.
 9. **Vary topics and angles every video.** YouTube's inauthentic-content policy targets template-looking, repetitive videos.
 10. **Original look.** No echo of Kurzgesagt's bird / flat-space style or ColdFusion's dark-documentary look.
+11. **Copyright-safe assets only.** Original animation; images only if public domain or licensed; royalty-free or self-generated music; no news clips, TV footage or famous photos (redraw iconic scenes instead).
+12. **No company logos on thumbnails.** Company names in text are fine.
 
 **Headline-lane note:** almost all legal risk sits in Lane 1. Chips, space and energy stories regularly touch export controls, US-China / India-China tensions, defence uses of rockets and satellites, and government energy policy. Stay on the technology; mention policy only as attributed, documented fact; never take a side.
 
@@ -123,6 +128,7 @@ Topic
 
 - **Checkpoint 1** is where the safety rules are enforced: every fact sourced, no accusations, no off-limits topics, both sides shown, writing rules followed. Shorts lines are chosen from the approved script here.
 - **Checkpoint 2** re-checks the finished video, title, thumbnail and description against the same rules, plus the AI-use declaration.
+- **Creation log per video:** keep script drafts, the source list and approval notes from both checkpoints, as evidence of human authorship for YPP review or appeals.
 - **Pilot engine for Phase 1:** ReachMora 2D long-form skill. Limits: **16:9 only**, and it **needs a voiceover file** as input. (How 9:16 Shorts get produced is an open question.)
 
 ---
@@ -163,8 +169,8 @@ Topic
 | **Fan-funding tier (unchanged)** | 500 subscribers + 3 public uploads in the last 90 days + **either** 3,000 public watch hours in 12 months **or** 3M Shorts views in 90 days |
 
 - **Shorts views do NOT count toward watch hours.**
-- YouTube has also announced an **activity standard** (a minimum level of watch hours, Shorts views or uploads to stay "active"). The fixed weekly schedule covers it; check the exact wording on YouTube's help page.
-- **What 8,000 hours means:** 480,000 minutes. At 6-7 minute videos and ~50% average viewed, that is roughly **137,000 long-form views a year**, or about **2,600 per video** at one video a week.
+- **Activity standard:** a channel stays active with 1,000 qualified watch hours in the past 365 days, OR 1M qualified Shorts views in the past 90 days, OR 2 long-form videos or 5 Shorts uploaded every 90 days. Creators must accept the updated YPP terms in YouTube Studio by **31 Jan 2027**.
+- **What 8,000 hours means:** 480,000 minutes - roughly **137,000-160,000 long-form views a year** (6-7 min videos, ~50% viewed), about **2,600-3,100 views per week across the whole channel** (older videos keep counting).
 - **Realistic goals:** fan-funding tier in **4-5 months**; ad revenue more likely **9-12+ months**.
 
 ---
@@ -177,21 +183,21 @@ Topic
 
 | # | Working title | Angle | Safety notes |
 |---|---|---|---|
-| H1 | The machine behind every advanced chip | How extreme-ultraviolet (EUV) lithography prints features far smaller than a virus, and why only one company builds these machines - told through documented company history. | Technology only. Export controls mentioned only as attributed, documented fact. No Taiwan/China military angle. |
+| H1 | The machine behind every advanced chip | How extreme-ultraviolet (EUV) lithography prints features far smaller than a virus, and why only one company builds these machines - told through documented company history. | Technology only. Export controls: one attributed sentence max. Taiwan/TSMC only as company history. No Taiwan/China military angle. |
 | H2 | How ChatGPT actually writes a sentence | Tokens, next-word prediction and training, explained from zero. | No claims about any company's motives. Ongoing lawsuits left out, or mentioned only as attributed fact with no verdict. |
 | H3 | Why AI is suddenly an electricity story | What a data centre is, why AI training and use draw so much power, and what that means for the grid. | Figures from official or agency sources, attributed. No blaming named companies. |
 | H4 | Why a rocket can't launch whenever it wants | Launch windows and orbital mechanics, through civilian Moon and Mars missions. | Civilian missions only. No missile, defence or military launches. |
-| H5 | Fusion's "net energy" moment - and why your power still isn't fusion | What the 2022 ignition result at the US National Ignition Facility did and didn't show, and the distance to a working power plant. | Show both optimistic and skeptical expert views, attributed. No timeline verdicts. |
+| H5 | Fusion's "net energy" moment - and why your power still isn't fusion | What the 2022 ignition result at the US National Ignition Facility did and didn't show, and the distance to a working power plant. | Show both optimistic and skeptical expert views, attributed. No timeline verdicts. NIF's main mission supports the US nuclear-weapons program; keep the story on civilian energy, weapons role at most one attributed sentence. |
 
 ### Lane 2 - Evergreen stories
 
 | # | Working title | Angle | Safety notes |
 |---|---|---|---|
-| E1 | Betamax vs VHS: the format war explained | Recording time, licensing and price - how a format war was decided. | Documented history only. "Better format" debate shown from both sides, no verdict. **Buffer candidate.** |
-| E2 | Concorde: the jet that was too fast to survive | The rise and fall of supersonic passenger travel - the engineering, the economics and the retirement. | The 2000 crash told only via the official investigation findings. Any later court case only as attributed fact, including its final outcome. **Buffer candidate.** |
-| E3 | The Antikythera mechanism: a 2,000-year-old computer | What the ancient Greek device is, how researchers decoded it, and what is still unknown. | Present the scholarly debate on dating and use. No "ancient aliens" framing. **Buffer candidate.** |
+| E1 | Betamax vs VHS: the format war explained | Recording time, licensing and price - how a format war was decided. | Documented history only. "Better format" debate shown from both sides, no verdict. Heavily covered by big channels - needs a fresh angle before it goes in the buffer. **Buffer candidate.** |
+| E2 | Concorde: the jet that was too fast to survive | The rise and fall of supersonic passenger travel - the engineering, the economics and the retirement. | A 2010 French conviction of Continental Airlines was overturned on appeal in 2012 - never say an airline "caused" the crash; quote only official investigation findings. Verify these dates at research. **Buffer candidate.** |
+| E3 | The Antikythera mechanism: a 2,000-year-old computer | What the ancient Greek device is, how researchers decoded it, and what is still unknown. | Present the scholarly debate on dating and use. No "ancient aliens" framing. Heavily covered by big channels - needs a fresh angle before it goes in the buffer. **Buffer candidate.** |
 | E4 | The Wow! signal: the radio burst nobody can explain | The 1977 signal picked up by the Big Ear telescope, and the hypotheses since. | Present the competing explanations without a verdict. **Buffer candidate.** |
-| E5 | The Hindenburg and the end of the airship age | Why airships looked like the future, and how one disaster ended them. | Ignition cause still debated - present the leading theories. Respectful toward victims. No shock thumbnail. |
+| E5 | The Hindenburg and the end of the airship age | Why airships looked like the future, and how one disaster ended them. | Ignition cause still debated - present the leading theories. Respectful toward victims. No shock thumbnail. Redraw scenes; do not use the famous photo or newsreel. |
 
 ---
 
@@ -201,7 +207,7 @@ Topic
 |---|---|---|
 | 1 | **Mascot name and look** | TBD. Must fit section 5 (simple cartoon, one signature feature, calm analyst) and safety rule 10 (original look). |
 | 2 | **Voiceover: Kokoro vs ElevenLabs** | TBD. Kokoro (free, local) suggested for the pilot; ElevenLabs is paid. Either way it feeds the ReachMora engine, and an AI voice triggers the AI-use declaration (rule 8). |
-| 3 | **Handle and trademark** | TBD. Confirm @KilonovaStories is claimed. Run UK and India trademark checks for "Kilonova". Worth adding a US check too, since the US is the main audience. |
+| 3 | **Handle and trademark** | TBD. Confirm @KilonovaStories is claimed. US trademark check done (clean - only live "Kilonova" mark is a finance firm). UK and India checks pending. |
 | 4 | **Tone of voice** | TBD. Not yet defined beyond the mascot's calm-analyst personality and the writing rules in section 4. |
 | 5 | **How Shorts are produced** | TBD. The ReachMora pilot engine is 16:9 only, so the 9:16 Shorts need a separate method. |
 
