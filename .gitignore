@@ -9,3 +9,6 @@ episodes/**/*.mp3
 episodes/**/*.mp4
 episodes/**/work/
 episodes/**/out/
+
+# ReachMora video engine (third-party skill, no license file): used locally, not published
+tools/reachmora/

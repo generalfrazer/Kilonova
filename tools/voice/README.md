@@ -15,7 +15,7 @@ Production voiceover for Kilonova. `newt_voice_lab.ipynb` was the Colab lab wher
    `uv venv --seed --python 3.12 tools\voice\.venv`
 3. Install Kokoro into it (also pulls in PyTorch, a few hundred MB):
    `uv pip install --python tools\voice\.venv\Scripts\python.exe "kokoro>=0.9.4" soundfile`
-4. Install **espeak-ng**, which Kokoro uses for words it doesn't know: download the latest `.msi` from github.com/espeak-ng/espeak-ng/releases and run it.
+4. **espeak-ng** (used for words that aren't in Kokoro's dictionary, like names) normally comes bundled through the `espeakng-loader` package. Nothing to install. The first E04 run (30 Nov 2026) worked without the system installer. Only if Kokoro reports an espeak error, download the latest `.msi` from github.com/espeak-ng/espeak-ng/releases and run it.
 
 ## Make an episode's voice
 
@@ -27,7 +27,7 @@ The first run downloads the Kokoro model (~330 MB) from Hugging Face. A Windows 
 
 ## Fixing a mispronounced word
 
-Create `episodes/<episode>/pronunciations.json`, e.g. `{"Ehman": "ˈimən"}`, and run the script again. Values are phonemes in Kokoro's (misaki) format. Ask Claude for the right string.
+Create `episodes/<episode>/pronunciations.json` mapping the word to phonemes in Kokoro's (misaki) format, e.g. `{"Word": "phonemes"}`, and run the script again. Easiest way to get the phonemes: have Claude Code run Kokoro's text-to-phoneme step on a sound-alike spelling and reuse the result. Check how a real person says their own name (an interview or documentary) before "fixing" it.
 
 ## Notes
 
