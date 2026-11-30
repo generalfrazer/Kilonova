@@ -1,0 +1,52 @@
+Voiceover report: E04-wow-signal
+Recipe: C_george70_fable30 {'bm_george': 0.7, 'bm_fable': 0.3} speed 0.9 pitch +0.0
+Length: 7:22 (442.1 s), 1018 words, 145 words/min while speaking
+Verdict: LONG: over 7:15. Trim the script (see the review sheet) or try speed 0.95.
+Note: silent chapter cards are added later by the video engine.
+
+Seconds per paragraph (longest first, for trimming):
+  #31   18.7s   42 words  Idea two. A comet. In twenty sixteen, astronomer Antonio Paris suggest
+  #40   15.1s   38 words  So how could we find out? In twenty twenty-two, astronomer David Kippi
+  #35   14.7s   40 words  Their idea goes like this. If a powerful burst of energy hits a cold c
+  #34   14.4s   34 words  In twenty twenty-four, a team led by Abel Mendez searched old data fro
+  # 7   13.8s   34 words  Its job was listening for signals from other civilizations. A computer
+  # 6   13.3s   38 words  It couldn't turn to follow the sky. It let the Earth do the work. As o
+  #30   13.1s   33 words  Idea one. Something from Earth. A stray signal, maybe bouncing off spa
+  #39   12.9s   32 words  Idea four. Somebody out there. Ehman himself never claimed it was alie
+  # 8   12.7s   28 words  On August fifteenth, nineteen seventy-seven, the paper showed the usua
+  #26   12.7s   25 words  A data analyst from Chicago, Robert Gray, spent decades searching, wit
+  #16   12.2s   28 words  In nineteen fifty-nine, two physicists suggested that anyone trying to
+  #32   12.0s   29 words  Other astronomers, including Ehman, weren't convinced. A slow-moving c
+  #14   11.8s   28 words  First, the frequency. Every radio signal sits at a frequency, like a s
+  #18   11.2s   26 words  Third, the shape. Something far out in space should drift into view, p
+  #10   11.0s   26 words  Each character is a volume reading, taken every twelve seconds. Past n
+  #19   10.6s   26 words  And it was narrow. Squeezed into a tiny slice of the radio dial, where
+  #24   10.5s   25 words  So even its position is fuzzy, somewhere toward the constellation Sagi
+  # 1   10.3s   25 words  On a summer night in nineteen seventy-seven, a radio telescope in Ohio
+  #17   10.3s   25 words  Second, here on Earth, that frequency is set aside for radio astronomy
+  #11   10.3s   21 words  So the signal climbed. Six. Fourteen. Twenty-six. Then U. Thirty. Abou
+  #27   10.1s   28 words  Meanwhile, the ear that heard it was gone. Big Ear was torn down in ni
+  #22    9.4s   24 words  Big Ear actually had two ears, called feed horns. Anything in the sky 
+  #41    9.4s   22 words  We know that one night in nineteen seventy-seven, something strong, na
+  #45    9.1s   22 words  If you like stories like this, subscribe. Next week, the passenger jet
+  #44    9.0s   27 words  Maybe one day, a telescope will be pointed at the right patch of sky, 
+  #15    8.9s   19 words  That's the natural frequency of hydrogen, the most common element in t
+  #36    8.8s   20 words  And what could fire that burst? One candidate is a magnetar, a neutron
+  #38    8.7s   22 words  The catch? Nobody has ever seen a hydrogen flare like this in space. I
+  # 4    8.6s   25 words  I'm Newt. I'm a neutron star. A small one. Let's look at what we actua
+  # 5    8.5s   22 words  The telescope was called Big Ear. It sat in a field near Delaware, Ohi
+  # 2    8.5s   22 words  A few days later, an astronomer reading the printout circled it in red
+  #12    8.4s   19 words  Imagine a silent library, and someone suddenly talking at full volume.
+  #20    8.3s   21 words  A strong, narrow signal, at a special frequency, shaped like it came f
+  #25    7.9s   19 words  So astronomers listened again. Big Ear's team went back to that patch 
+  #23    7.5s   20 words  The Wow signal showed up in only one. And because of how the data was 
+  #42    5.8s   17 words  We don't know where exactly it came from, why it never came back, or w
+  #28    5.5s   11 words  The printout survived, though. It's kept by the Ohio History Connectio
+  # 3    4.2s    9 words  Decades later, nobody knows for sure what it was.
+  #37    3.9s    9 words  A distant cousin of mine. We don't talk much.
+  #13    3.7s    7 words  So why did astronomers take it seriously?
+  #33    3.5s    6 words  Idea three. Something rare in nature.
+  # 9    3.1s    7 words  Here's the thing. It isn't a message.
+  #43    3.1s    6 words  Not yes. Not no. Not yet.
+  #21    2.8s    5 words  But here's the strange part.
+  #29    2.4s    6 words  So what could it have been?

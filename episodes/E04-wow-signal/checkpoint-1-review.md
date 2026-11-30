@@ -122,4 +122,5 @@ Listen for these in the first voice run: **Ehman** (check the correct pronunciat
 - [x] Script approved as is
 - [ ] Approved with these changes:
 - Shorts picked: not yet (choose before Checkpoint 2)
+- Voiceover length: 7:22 (Kokoro recipe C, speed 0.9; 145 words/min). Kept as is by the creator on 30 Nov 2026, ~11:50 IST (options offered: cut the Kipping paragraph, also cut the recap line, speed 0.95). Finished video will be about 7:29 with 4 chapter cards.
 - Approved by / date: creator, 30 Nov 2026, 10:34 IST. Words: "It's approved from my side. I don't see any issues."
