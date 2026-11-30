@@ -1,0 +1,49 @@
+On a summer night in nineteen seventy-seven, a radio telescope in Ohio picked up a signal for seventy-two seconds. Then it never heard it again.
+A few days later, an astronomer reading the printout circled it in red pen, and wrote one word in the margin. Wow.
+Decades later, nobody knows for sure what it was.
+I'm Newt. I'm a neutron star. A small one. Let's look at what we actually know about the Wow signal, and what we still don't.
+# The Big Ear
+The telescope was called Big Ear. It sat in a field near Delaware, Ohio, and it was bigger than three football fields.
+It couldn't turn to follow the sky. It let the Earth do the work. As our planet spun, the sky slid past, like a page under a scanner. Any one spot stayed in view for about seventy-two seconds.
+Its job was listening for signals from other civilizations. A computer printed the readings on long stacks of paper, and volunteers checked them by eye. One of them was a professor named Jerry Ehman.
+On August fifteenth, nineteen seventy-seven, the paper showed the usual quiet hiss. Rows of ones and twos. Then, in one column, this. Six. E. Q. U. J. Five.
+Here's the thing. It isn't a message.
+Each character is a volume reading, taken every twelve seconds. Past nine, the computer switched to letters. A meant ten, B meant eleven, and so on.
+So the signal climbed. Six. Fourteen. Twenty-six. Then U. Thirty. About thirty times stronger than the background. Then it faded away.
+Imagine a silent library, and someone suddenly talking at full volume. For just over a minute. Then silence again.
+# Why It Looked Real
+So why did astronomers take it seriously?
+First, the frequency. Every radio signal sits at a frequency, like a station on your car radio. This one was very close to fourteen hundred and twenty megahertz.
+That's the natural frequency of hydrogen, the most common element in the universe. Astronomers call it the hydrogen line.
+In nineteen fifty-nine, two physicists suggested that anyone trying to be heard across space might pick exactly this frequency. Because anyone who studies the sky would know it.
+Second, here on Earth, that frequency is set aside for radio astronomy. Transmitting on it isn't allowed. Our own gadgets shouldn't be there at all.
+Third, the shape. Something far out in space should drift into view, peak, and fade out over about seventy-two seconds. That's exactly what the printout shows.
+And it was narrow. Squeezed into a tiny slice of the radio dial, where most natural sources spread wide. Like one clear note, instead of static.
+A strong, narrow signal, at a special frequency, shaped like it came from the sky. That's a lot of boxes ticked.
+But here's the strange part.
+Big Ear actually had two ears, called feed horns. Anything in the sky should pass through one, then the other, about three minutes later.
+The Wow signal showed up in only one. And because of how the data was combined, nobody can tell which.
+So even its position is fuzzy, somewhere toward the constellation Sagittarius. And whatever it was, it seems to have switched off in under three minutes.
+# The Search
+So astronomers listened again. Big Ear's team went back to that patch of sky more than fifty times. Nothing.
+A data analyst from Chicago, Robert Gray, spent decades searching, with telescopes from New Mexico to Tasmania. Others tried from California and West Virginia. Nothing.
+Meanwhile, the ear that heard it was gone. Big Ear was torn down in nineteen ninety-eight. Its land went to expand a golf course and build new homes.
+The printout survived, though. It's kept by the Ohio History Connection.
+# So What Was It?
+So what could it have been?
+Idea one. Something from Earth. A stray signal, maybe bouncing off space junk. Many astronomers think this is the most likely answer. The trouble is, no one has ever found a matching source.
+Idea two. A comet. In twenty sixteen, astronomer Antonio Paris suggested a comet nobody knew about in nineteen seventy-seven, passing near that part of the sky. Comets carry clouds of hydrogen gas, and he reported picking up hydrogen signals from that comet.
+Other astronomers, including Ehman, weren't convinced. A slow-moving comet should have shown up in both horns. And comets aren't known to give off a signal anywhere near that strong.
+Idea three. Something rare in nature.
+In twenty twenty-four, a team led by Abel Mendez searched old data from the Arecibo telescope in Puerto Rico. They found signals a lot like the Wow signal, only about a hundred times fainter.
+Their idea goes like this. If a powerful burst of energy hits a cold cloud of hydrogen in space, the cloud could flash brightly at the hydrogen line. A bit like a laser, but for microwaves. That's called a maser.
+And what could fire that burst? One candidate is a magnetar, a neutron star with an extremely strong magnetic field.
+A distant cousin of mine. We don't talk much.
+The catch? Nobody has ever seen a hydrogen flare like this in space. It's a fresh idea, and it hasn't been confirmed.
+Idea four. Somebody out there. Ehman himself never claimed it was aliens. He said it had the potential to be a signal from another civilization, and that no firmer conclusion was possible.
+So how could we find out? In twenty twenty-two, astronomer David Kipping and Robert Gray suggested the source might repeat, just rarely and at random. About sixty-two more days of watching that patch of sky could test it.
+We know that one night in nineteen seventy-seven, something strong, narrow, and right by the hydrogen line passed through Big Ear's view.
+We don't know where exactly it came from, why it never came back, or what made it.
+Not yes. Not no. Not yet.
+Maybe one day, a telescope will be pointed at the right patch of sky, at the right moment. And someone will reach for a red pen again.
+If you like stories like this, subscribe. Next week, the passenger jet that flew faster than sound, and why it stopped flying.
