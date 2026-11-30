@@ -12,3 +12,7 @@ episodes/**/out/
 
 # ReachMora video engine (third-party skill, no license file): used locally, not published
 tools/reachmora/
+
+# Engine outputs that are rebuilt on demand
+episodes/**/timing.json
+episodes/_engine-test/
