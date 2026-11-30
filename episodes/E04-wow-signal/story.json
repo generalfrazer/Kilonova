@@ -1,0 +1,276 @@
+{
+  "title": "The Wow! Signal",
+  "mood": "calm",
+  "cast": {
+    "newt": {"kind": "newt"},
+    "ehman": {"skin": "light", "outfit": "sweater", "color": "#7A5C3E", "hair": "short", "hair_col": "#5B4636", "glasses": true},
+    "gray": {"skin": "fair", "outfit": "suit", "color": "#4F6B5A", "tie": "none", "hair": "slick", "hair_col": "#2A221C", "beard": true},
+    "reader": {"skin": "brown", "outfit": "hoodie", "color": "#C8642E", "hair": "curly", "hair_col": "#1C1B22"}
+  },
+  "shots": [
+    {"kind": "counter", "s": [0, 1], "tag": "OHIO · AUGUST 1977",
+     "value": {"from": 0, "to": 72, "suffix": " SECONDS", "at": "seventy-two"},
+     "icon": "clock", "caption": "ONE SIGNAL",
+     "compare": {"text": "THEN NEVER AGAIN", "icon": "hourglass", "at": "never"}},
+
+    {"kind": "table", "s": [2, 3],
+     "items": [{"type": "newspaper", "title": "BIG EAR · AUG 1977", "text": "6EQUJ5", "ring_at": "red"}],
+     "labels": [{"text": "WOW!", "at": "Wow", "color": "red", "size": 150}]},
+
+    {"kind": "closeup", "s": [4], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "thinking",
+     "labels": [{"text": "NOBODY KNOWS", "at": "nobody", "color": "beam"}]},
+
+    {"kind": "wide", "s": [5, 8], "set": "board", "time": "day",
+     "chars": [{"id": "newt", "x": 960, "s": 1.25, "expr": "calm", "enter": "right",
+                "beats": [{"at": "neutron", "expr": "insight"}, {"at": "small", "expr": "calm"}, {"at": "look", "expr": "curious"}]}],
+     "labels": [{"text": "NEWT", "at": "Newt", "color": "beam"}, {"text": "A NEUTRON STAR", "at": "neutron", "color": "glow"}]},
+
+    {"kind": "title", "text": "THE BIG EAR", "sub": "CHAPTER ONE"},
+
+    {"kind": "table", "s": [9, 10], "tag": "DELAWARE, OHIO",
+     "items": [{"type": "photo", "text": "BIG EAR"}],
+     "labels": [{"text": "3 FOOTBALL FIELDS", "at": "three", "color": "beam"}]},
+
+    {"kind": "icon", "s": [11, 12],
+     "icons": [{"name": "lock", "label": "CAN'T TURN", "at": "turn"}, {"name": "clock", "label": "EARTH SPINS", "at": "Earth"}],
+     "chars": [{"id": "newt", "x": 1660, "expr": "thinking"}]},
+
+    {"kind": "walk", "s": [13, 14], "set": "void", "time": "night",
+     "chars": [{"id": "newt", "walk": [260, 1660], "expr": "calm"}],
+     "labels": [{"text": "LIKE A SCANNER", "at": "scanner", "color": "glow"}, {"text": "72 SECONDS", "at": "seventy-two", "color": "beam"}]},
+
+    {"kind": "closeup", "s": [15], "who": "newt", "side": "right", "set": "void", "time": "day", "expr": "curious",
+     "labels": [{"text": "LISTENING", "at": "listening", "color": "glow"}]},
+
+    {"kind": "table", "s": [16], "hand": "ehman",
+     "items": [{"type": "letter", "title": "BIG EAR PRINTOUT", "text": "1 1 2 1 1 2 1 1 2 1"}],
+     "labels": [{"text": "CHECKED BY EYE", "at": "eye", "color": "beam"}]},
+
+    {"kind": "wide", "s": [17], "set": "office", "era": "old", "time": "night", "calendar": "AUG 1977", "tag": "BIG EAR · 1977",
+     "chars": [{"id": "ehman", "x": 760, "emotion": "calm", "pose": "hold"},
+               {"id": "newt", "x": 1420, "expr": "pointing", "face": -1}],
+     "lower_third": {"name": "JERRY EHMAN", "sub": "PROFESSOR, BIG EAR VOLUNTEER", "at": "Ehman"}},
+
+    {"kind": "closeup", "s": [18, 20], "who": "ehman", "side": "left", "set": "office", "time": "night", "emotion": "tired",
+     "beats": [{"who": "ehman", "at": "column", "emotion": "shocked"}],
+     "labels": [{"text": "AUG 15, 1977", "at": "August", "color": "beam"}, {"text": "1 1 2 1 2 1", "at": "ones", "color": "glow"}]},
+
+    {"kind": "title", "s": [21, 26], "text": "6EQUJ5", "size": 230},
+
+    {"kind": "closeup", "s": [27, 28], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "insight",
+     "stamp": {"text": "NOT A MESSAGE", "at": "message", "color": "red"}},
+
+    {"kind": "icon", "s": [29],
+     "icons": [{"name": "clock", "label": "EVERY 12 SECONDS", "at": "twelve"}],
+     "chars": [{"id": "newt", "x": 1640, "expr": "pointing", "face": -1}]},
+
+    {"kind": "versus", "s": [30, 31], "colors": ["#CFE3FF", "#F6D77A"],
+     "left": {"title": "1 TO 9: NUMBERS", "at": "nine"},
+     "right": {"title": "A = 10, B = 11", "at": "ten"}},
+
+    {"kind": "chart", "s": [32, 39], "board": "chalk",
+     "chart": {"type": "bar", "values": [6, 14, 26, 30, 19, 5], "labels": ["6", "E", "Q", "U", "J", "5"],
+               "title": "SIGNAL STRENGTH", "highlight": 3, "show_values": true, "at": "climbed"},
+     "labels": [{"text": "30× THE BACKGROUND", "at": "stronger", "color": "beam"}]},
+
+    {"kind": "crowd", "s": [40], "count": 16, "emotion": "calm", "highlight": "reader", "at": "talking"},
+
+    {"kind": "closeup", "s": [41, 42], "who": "newt", "side": "right", "set": "void", "time": "day", "expr": "surprised",
+     "beats": [{"who": "newt", "at": "silence", "expr": "calm"}],
+     "labels": [{"text": "JUST OVER A MINUTE", "at": "minute", "color": "beam"}]},
+
+    {"kind": "title", "text": "WHY IT LOOKED REAL", "sub": "CHAPTER TWO"},
+
+    {"kind": "closeup", "s": [43], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "curious",
+     "labels": [{"text": "WHY TAKE IT SERIOUSLY?", "at": "seriously", "color": "glow"}]},
+
+    {"kind": "list", "s": [44, 45], "number": 1, "text": "THE FREQUENCY", "who": "newt", "emotion": "excited"},
+
+    {"kind": "counter", "s": [46],
+     "value": {"from": 0, "to": 1420, "suffix": " MHz", "at": "fourteen"},
+     "caption": "VERY CLOSE TO"},
+
+    {"kind": "icon", "s": [47, 48],
+     "icons": [{"name": "target", "label": "HYDROGEN", "at": "hydrogen"}, {"name": "bulb", "label": "THE HYDROGEN LINE", "at": "line"}],
+     "chars": [{"id": "newt", "x": 1660, "expr": "insight"}]},
+
+    {"kind": "table", "s": [49], "tag": "1959",
+     "items": [{"type": "letter", "title": "NATURE · 1959", "text": "COCCONI & MORRISON"}],
+     "labels": [{"text": "LISTEN AT 1420 MHz", "at": "pick", "color": "beam"}]},
+
+    {"kind": "closeup", "s": [50], "who": "newt", "side": "right", "set": "void", "time": "day", "expr": "insight",
+     "labels": [{"text": "ANYONE WOULD KNOW IT", "at": "know", "color": "beam"}]},
+
+    {"kind": "list", "s": [51], "number": 2, "text": "A PROTECTED FREQUENCY", "who": "newt", "emotion": "confident"},
+
+    {"kind": "icon", "s": [52, 53],
+     "icons": [{"name": "warning", "label": "NO TRANSMITTING", "at": "Transmitting"}, {"name": "phone", "label": "OUR GADGETS", "at": "gadgets"}]},
+
+    {"kind": "list", "s": [54, 55], "number": 3, "text": "THE SHAPE", "who": "newt", "emotion": "thinking"},
+
+    {"kind": "chart", "s": [56], "board": "white",
+     "chart": {"type": "line", "values": [6, 14, 26, 30, 19, 5], "labels": ["6", "E", "Q", "U", "J", "5"],
+               "title": "RISE, PEAK, FADE", "show_values": false, "at": "exactly"}},
+
+    {"kind": "versus", "s": [57, 58], "colors": ["#EDE7DA", "#CFE3FF"],
+     "left": {"title": "MOST SOURCES: SPREAD WIDE", "at": "wide"},
+     "right": {"who": "newt", "title": "WOW: NARROW", "expr": "insight", "at": "narrow"}},
+
+    {"kind": "closeup", "s": [59], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "calm",
+     "labels": [{"text": "ONE CLEAR NOTE", "at": "note", "color": "beam"}]},
+
+    {"kind": "icon", "s": [60, 61],
+     "icons": [{"name": "chart_up", "label": "STRONG", "at": "strong"}, {"name": "target", "label": "SPECIAL FREQUENCY", "at": "frequency"},
+               {"name": "clock", "label": "SKY-SHAPED", "at": "shaped"}],
+     "stamp": {"text": "BOXES TICKED", "at": "ticked", "color": "red"}},
+
+    {"kind": "title", "s": [62], "text": "BUT HERE'S THE STRANGE PART."},
+
+    {"kind": "versus", "s": [63, 64], "colors": ["#CFE3FF", "#CFE3FF"],
+     "left": {"title": "FEED HORN 1", "at": "one"},
+     "right": {"title": "FEED HORN 2", "at": "other"},
+     "labels": [{"text": "3 MINUTES APART", "at": "three", "color": "beam"}]},
+
+    {"kind": "closeup", "s": [65, 66], "who": "newt", "side": "right", "set": "void", "time": "day", "expr": "thinking",
+     "stamp": {"text": "ONLY ONCE", "at": "only", "color": "red"},
+     "labels": [{"text": "WHICH HORN?", "at": "which", "color": "glow"}]},
+
+    {"kind": "icon", "s": [67],
+     "icons": [{"name": "target", "label": "SAGITTARIUS?", "at": "Sagittarius"}],
+     "chars": [{"id": "newt", "x": 1640, "expr": "curious", "face": -1}]},
+
+    {"kind": "counter", "s": [68],
+     "value": {"from": 0, "to": 3, "prefix": "UNDER ", "suffix": " MIN", "at": "three"},
+     "icon": "hourglass", "caption": "SWITCHED OFF?"},
+
+    {"kind": "title", "s": [69], "text": "THEY LISTENED AGAIN."},
+
+    {"kind": "counter", "s": [70, 71],
+     "value": {"from": 0, "to": 50, "suffix": "+", "at": "fifty"},
+     "icon": "calendar", "caption": "RETURN VISITS",
+     "compare": {"text": "NOTHING", "icon": "warning", "at": "Nothing"}},
+
+    {"kind": "wide", "s": [72], "set": "home", "time": "dusk", "tag": "1980s ONWARD",
+     "chars": [{"id": "gray", "x": 760, "emotion": "thinking", "pose": "think"},
+               {"id": "newt", "x": 1420, "expr": "curious", "face": -1}],
+     "lower_third": {"name": "ROBERT GRAY", "sub": "DATA ANALYST, CHICAGO", "at": "Gray"},
+     "labels": [{"text": "DECADES OF SEARCHING", "at": "decades", "color": "beam"}]},
+
+    {"kind": "map", "s": [73, 74], "vehicle": "plane", "at": "Others",
+     "places": [{"name": "NEW MEXICO"}, {"name": "CALIFORNIA"}, {"name": "WEST VIRGINIA"}, {"name": "TASMANIA"}],
+     "stamp": {"text": "NOTHING", "at": "Nothing", "color": "red"}},
+
+    {"kind": "table", "s": [75, 76],
+     "items": [{"type": "photo", "text": "BIG EAR", "stamp": {"text": "TORN DOWN 1998", "at": "torn"}}]},
+
+    {"kind": "icon", "s": [77],
+     "icons": [{"name": "target", "label": "GOLF COURSE", "at": "golf"}, {"name": "house", "label": "NEW HOMES", "at": "homes"}],
+     "chars": [{"id": "newt", "x": 1660, "expr": "thinking"}]},
+
+    {"kind": "table", "s": [78, 79],
+     "items": [{"type": "newspaper", "title": "BIG EAR · AUG 1977", "text": "6EQUJ5", "ring_at": "survived"}],
+     "labels": [{"text": "OHIO HISTORY CONNECTION", "at": "Ohio", "color": "glow"}]},
+
+    {"kind": "title", "text": "SO WHAT WAS IT?", "sub": "FOUR IDEAS"},
+
+    {"kind": "list", "s": [80, 82], "number": 1, "text": "SOMETHING FROM EARTH", "who": "newt", "emotion": "thinking"},
+
+    {"kind": "icon", "s": [83, 84],
+     "icons": [{"name": "phone", "label": "STRAY SIGNAL", "at": "stray"}, {"name": "warning", "label": "SPACE JUNK?", "at": "junk"}],
+     "labels": [{"text": "MANY ASTRONOMERS' PICK", "at": "likely", "color": "beam"}]},
+
+    {"kind": "closeup", "s": [85], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "thinking",
+     "stamp": {"text": "NO SOURCE FOUND", "at": "found", "color": "red"}},
+
+    {"kind": "list", "s": [86, 87], "number": 2, "text": "A COMET", "who": "newt", "emotion": "embarrassed"},
+
+    {"kind": "table", "s": [88], "tag": "2016",
+     "items": [{"type": "letter", "title": "COMET IDEA · 2016", "text": "COMET 266P/CHRISTENSEN"}],
+     "lower_third": {"name": "ANTONIO PARIS", "sub": "ASTRONOMER", "at": "Paris"},
+     "labels": [{"text": "DISCOVERED 2006", "at": "knew", "color": "beam"}]},
+
+    {"kind": "icon", "s": [89],
+     "icons": [{"name": "target", "label": "HYDROGEN CLOUDS", "at": "clouds"}, {"name": "chart_up", "label": "HE REPORTED SIGNALS", "at": "reported"}],
+     "chars": [{"id": "newt", "x": 1660, "expr": "calm"}]},
+
+    {"kind": "closeup", "s": [90], "who": "ehman", "side": "right", "set": "office", "time": "night", "emotion": "thinking", "pose": "arms_crossed",
+     "labels": [{"text": "NOT CONVINCED", "at": "convinced", "color": "beam"}]},
+
+    {"kind": "versus", "s": [91, 92], "colors": ["#CFE3FF", "#EDE7DA"],
+     "left": {"title": "A COMET: BOTH HORNS", "at": "both"},
+     "right": {"title": "WOW: ONLY ONE", "at": "strong"},
+     "labels": [{"text": "TOO STRONG?", "at": "strong", "color": "red"}]},
+
+    {"kind": "list", "s": [93, 94], "number": 3, "text": "SOMETHING RARE IN NATURE", "who": "newt", "emotion": "thinking"},
+
+    {"kind": "table", "s": [95], "tag": "PUERTO RICO · 2024",
+     "items": [{"type": "letter", "title": "ARECIBO WOW! · 2024", "text": "OLD ARECIBO DATA"}],
+     "lower_third": {"name": "ABEL MÉNDEZ", "sub": "LED THE 2024 STUDY", "at": "Mendez"}},
+
+    {"kind": "chart", "s": [96], "board": "white",
+     "chart": {"type": "bar", "values": [100, 1], "labels": ["WOW! 1977", "ARECIBO FINDS"], "title": "HOW BRIGHT?",
+               "highlight": 0, "show_values": false, "at": "fainter"},
+     "labels": [{"text": "100× FAINTER", "at": "hundred", "color": "red"}]},
+
+    {"kind": "wide", "s": [97, 98], "set": "void", "time": "night",
+     "chars": [{"id": "newt", "x": 1380, "expr": "calm", "face": -1,
+                "beats": [{"at": "burst", "expr": "surprised"}, {"at": "flash", "expr": "insight"}]}],
+     "labels": [{"text": "BURST OF ENERGY", "at": "burst", "color": "beam"}, {"text": "COLD HYDROGEN CLOUD", "at": "cold", "color": "glow"},
+                {"text": "FLASH!", "at": "flash", "color": "beam"}]},
+
+    {"kind": "icon", "s": [99, 100],
+     "icons": [{"name": "bulb", "label": "LASER: LIGHT", "at": "laser"}, {"name": "target", "label": "MASER: MICROWAVES", "at": "maser"}]},
+
+    {"kind": "closeup", "s": [101, 102], "who": "newt", "side": "left", "set": "void", "time": "night", "expr": "curious",
+     "beats": [{"who": "newt", "at": "magnetar", "expr": "surprised"}],
+     "labels": [{"text": "MAGNETAR", "at": "magnetar", "color": "beam"}, {"text": "A SUPER-MAGNETIC NEUTRON STAR", "at": "magnetic", "color": "glow"}]},
+
+    {"kind": "wide", "s": [103, 104], "set": "home", "time": "day",
+     "chars": [{"id": "newt", "x": 1100, "expr": "calm", "face": -1}],
+     "labels": [{"text": "DISTANT COUSIN", "at": "cousin", "color": "glow"}]},
+
+    {"kind": "table", "s": [105, 107],
+     "items": [{"type": "letter", "title": "ARECIBO WOW! · 2024", "text": "HYDROGEN MASER FLARE?",
+                "stamp": {"text": "NOT CONFIRMED", "at": "confirmed"}}],
+     "labels": [{"text": "NEVER SEEN IN SPACE", "at": "seen", "color": "beam"}]},
+
+    {"kind": "list", "s": [108, 109], "number": 4, "text": "SOMEBODY OUT THERE", "who": "newt", "emotion": "thinking"},
+
+    {"kind": "closeup", "s": [110], "who": "ehman", "side": "left", "set": "office", "time": "night", "emotion": "calm", "pose": "explain",
+     "labels": [{"text": "NEVER CLAIMED ALIENS", "at": "claimed", "color": "beam"}]},
+
+    {"kind": "icon", "s": [111],
+     "icons": [{"name": "brain", "label": "POTENTIAL", "at": "potential"}, {"name": "hourglass", "label": "NO CONCLUSION", "at": "conclusion"}],
+     "chars": [{"id": "newt", "x": 1660, "expr": "thinking"}]},
+
+    {"kind": "title", "s": [112], "text": "SO HOW COULD WE FIND OUT?"},
+
+    {"kind": "wide", "s": [113], "set": "home", "time": "dusk", "tag": "2022",
+     "chars": [{"id": "gray", "x": 760, "emotion": "confident", "pose": "explain"},
+               {"id": "newt", "x": 1420, "expr": "curious", "face": -1}],
+     "labels": [{"text": "KIPPING & GRAY", "at": "Kipping", "color": "glow"}, {"text": "REPEATS AT RANDOM?", "at": "random", "color": "beam"}]},
+
+    {"kind": "counter", "s": [114],
+     "value": {"from": 0, "to": 62, "suffix": " DAYS", "at": "sixty-two"},
+     "icon": "calendar", "caption": "OF WATCHING COULD TEST IT"},
+
+    {"kind": "closeup", "s": [115], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "calm",
+     "beats": [{"who": "newt", "at": "strong", "expr": "insight"}],
+     "labels": [{"text": "WE KNOW", "at": "know", "color": "beam"}, {"text": "STRONG, NARROW, 1420", "at": "narrow", "color": "glow"}]},
+
+    {"kind": "icon", "s": [116],
+     "icons": [{"name": "target", "label": "WHERE?", "at": "where"}, {"name": "hourglass", "label": "WHY GONE?", "at": "back"},
+               {"name": "brain", "label": "WHAT?", "at": "made"}]},
+
+    {"kind": "title", "s": [117, 118], "text": "NOT YES. NOT NO. NOT YET."},
+
+    {"kind": "wide", "s": [119, 120], "set": "void", "time": "night",
+     "chars": [{"id": "newt", "x": 960, "s": 1.2, "expr": "calm",
+                "beats": [{"at": "pointed", "expr": "insight"}, {"at": "red", "expr": "calm"}]}],
+     "labels": [{"text": "THE RIGHT MOMENT", "at": "moment", "color": "beam"}]},
+
+    {"kind": "closeup", "s": [121, 122], "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "calm",
+     "labels": [{"text": "NEXT WEEK: SUPERSONIC", "at": "Next", "color": "glow"}],
+     "polaroid": {"at": "stopped", "who": "newt", "caption": "NOT YES. NOT NO. NOT YET."}}
+  ]
+}
