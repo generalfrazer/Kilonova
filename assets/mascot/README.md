@@ -49,3 +49,7 @@ All files use the same 300 x 300 canvas, so they line up exactly when swapped mi
 - Blush cheeks, eyelashes or oversized baby eyes (makes the channel read as made for kids).
 - A lab coat, glasses or a "Dr." title.
 - Hats or props that cover the beam caps.
+
+## PNG renders for the video engine
+
+`png/newt-<expression>.png` are 1200 x 1200 renders of these SVGs (body centre at 600, 640; radius 328). The video engine draws Newt from them (see `tools/kilonova-engine/README.md`). If an SVG changes, re-render its PNG.

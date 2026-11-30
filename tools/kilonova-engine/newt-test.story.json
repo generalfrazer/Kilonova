@@ -1,0 +1,30 @@
+{
+  "title": "Newt engine test",
+  "mood": "calm",
+  "cast": {
+    "newt": {"kind": "newt"},
+    "ehman": {"skin": "light", "outfit": "sweater", "color": "#5A6E8C", "hair": "short", "hair_col": "#6B5B4B", "glasses": true}
+  },
+  "shots": [
+    {"kind": "wide", "set": "board", "time": "day", "s": [0, 8],
+     "chars": [{"id": "newt", "x": 960, "expr": "calm"}],
+     "labels": [{"text": "WOW!", "at": "Wow", "color": "beam"}]},
+    {"kind": "closeup", "who": "newt", "side": "left", "set": "void", "time": "day", "expr": "curious", "s": [9, 20],
+     "labels": [{"text": "BIG EAR", "at": "Big", "color": "glow"}]},
+    {"kind": "wide", "set": "office", "era": "old", "time": "night", "s": [21, 42],
+     "chars": [{"id": "ehman", "x": 640, "emotion": "shocked", "pose": "present"},
+               {"id": "newt", "x": 1350, "expr": "pointing", "face": -1}],
+     "lower_third": {"name": "JERRY EHMAN", "sub": "ASTRONOMER, BIG EAR", "at": "Six"}},
+    {"kind": "title", "text": "WHY IT LOOKED REAL", "sub": "CHAPTER TWO"},
+    {"kind": "icon", "time": "day", "s": [43, 59],
+     "icons": [{"name": "bulb", "label": "HYDROGEN LINE", "at": "hydrogen"}],
+     "chars": [{"id": "newt", "x": 1650, "expr": "insight"}]},
+    {"kind": "counter", "time": "day", "s": [60, 71],
+     "value": {"from": 0, "to": 50, "suffix": "+", "at": "fifty"}, "caption": "SEARCHES. NOTHING."},
+    {"kind": "list", "s": [72, 90], "number": 1, "text": "SOMETHING FROM EARTH", "who": "newt", "emotion": "thinking"},
+    {"kind": "chart", "board": "chalk", "s": [91, 107], "who": "newt",
+     "chart": {"type": "bar", "values": [1, 100], "labels": ["ARECIBO 2020", "WOW! 1977"], "title": "HOW BRIGHT?", "show_values": false}},
+    {"kind": "closeup", "who": "newt", "side": "right", "set": "void", "time": "night", "emotion": "shocked", "s": [108, 122],
+     "polaroid": {"at": "subscribe", "who": "newt", "caption": "NOT YET."}}
+  ]
+}
