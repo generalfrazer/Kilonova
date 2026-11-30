@@ -155,7 +155,7 @@ Topic
 - **Checkpoint 1** is where the safety rules are enforced: every fact sourced, no accusations, no off-limits topics, both sides shown, writing rules followed. Shorts lines are chosen from the approved script here.
 - **Checkpoint 2** re-checks the finished video, title, thumbnail and description against the same rules, plus the AI-use declaration.
 - **Creation log per video:** keep script drafts, the source list and approval notes from both checkpoints, as evidence of human authorship for YPP review or appeals.
-- **Pilot engine for Phase 1:** ReachMora 2D long-form skill. Limits: **16:9 only**, and it **needs a voiceover file** as input. (How 9:16 Shorts get produced is an open question.)
+- **Video engine (decided 30 Nov 2026):** Phase 1 pilot uses the ReachMora 2D long-form skill (local copy in `tools/reachmora/`, not in Git; Kilonova changes in `tools/kilonova-engine/`). Limits: **16:9 only**, and it **needs a voiceover file** as input. **From Phase 2, the engine moves to Remotion**, starting with E04's three 9:16 Shorts.
 
 ---
 
@@ -235,7 +235,7 @@ Topic
 | 2 | **Voiceover: Kokoro vs ElevenLabs** | **DECIDED: Kokoro**, recipe C = 70% bm_george + 30% bm_fable, British pronunciation (lang_code b), speed 0.9, no pitch shift. Recipe: `tools/voice/newt_voice.json`; voice lab: `tools/voice/newt_voice_lab.ipynb`. Kokoro needs Python 3.10-3.12 (run it in its own 3.12 environment). Style: calm, warm British narrator; never an imitation of a real person. AI voice → declare at upload (rule 8). |
 | 3 | **Handle and trademark** | **DONE.** US, UK and India trademark checks completed with no blocking marks (creator checked UK and India on 30 Nov 2026). Confirm @KilonovaStories is claimed in YouTube Studio. |
 | 4 | **Tone of voice** | TBD. Not yet defined beyond the mascot's calm-analyst personality and the writing rules in section 4. |
-| 5 | **How Shorts are produced** | TBD. The ReachMora pilot engine is 16:9 only, so the 9:16 Shorts need a separate method. |
+| 5 | **How Shorts are produced** | Decided 30 Nov 2026: in Remotion (Phase 2), starting with E04's three Shorts. ReachMora is 16:9 only. |
 
 ---
 

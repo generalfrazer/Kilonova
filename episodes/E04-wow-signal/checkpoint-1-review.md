@@ -93,6 +93,39 @@ Each one uses only lines and facts from this approved script, stands on its own,
 2. **"The frequency you're not allowed to transmit on."** Hook: *"There's one radio frequency nobody on Earth is supposed to transmit on. In 1977, a telescope heard a signal right next to it."* → hydrogen line + 1959 idea + protected band → "So what was it? Four ideas, in the full story." Fair on its own: must include "nobody knows what made it". Sources F13–F15.
 3. **"The telescope that heard it was torn down."** Hook: *"The telescope behind the most famous signal in the search for alien life was torn down for a golf course."* → Big Ear, 72 seconds, 50+ follow-up searches, 1998 demolition, the printout survives. Sources F21, F24, F7.
 
+## Shorts scripts v1 (30 Nov): awaiting creator OK
+
+Each one: a hook in the first 2 seconds → a complete answer (no cliffhanger) → one line pointing to the full video. Built from the approved script's facts, at Newt's pace of 145 words/min. Every Short's description carries its sources, plus an on-screen source tag on the key claim (brief §3.2).
+
+**Short 1: "6EQUJ5 isn't a message"** (115 words, ~48 s) `[F6, F8–F11, F21]`
+These six characters are the most famous thing a radio telescope ever printed. And they're not a message.
+In nineteen seventy-seven, Ohio's Big Ear telescope printed its readings as numbers. Ones and twos meant the usual background hiss. Past nine, it switched to letters. A meant ten, B meant eleven.
+So six, E, Q, U, J, five means the signal climbed all the way to thirty. About thirty times stronger than the background. Then it faded. All in seventy-two seconds.
+That's why an astronomer circled it in red pen, and wrote one word next to it. Wow.
+It has never been heard again. What could it have been? The full story is on the channel.
+*Payoff: the viewer leaves knowing exactly how to read 6EQUJ5.*
+
+**Short 2: "The frequency we keep quiet"** (130 words, ~54 s) `[F13–F15, F25, F27]`
+There's one radio frequency we keep quiet on purpose. In nineteen seventy-seven, a telescope heard a signal right next to it.
+Fourteen hundred and twenty megahertz is the natural frequency of hydrogen, the most common element in the universe. Astronomers listen there, so it's set aside for radio astronomy, and transmitting on it isn't allowed.
+In nineteen fifty-nine, two physicists suggested that anyone trying to be heard across space might pick it too.
+The Wow signal sat right by that line. Strong, narrow, and gone after seventy-two seconds.
+So was it aliens? Nobody knows. Many astronomers think it was interference from Earth that was never traced. Others suggest a rare natural flash from a cloud of hydrogen. Neither has been confirmed.
+Four ideas, side by side, in the full video.
+*Payoff: why that frequency matters, plus the two leading explanations, so it's fair on its own (no "aliens" insinuation).*
+
+**Short 3: "Torn down for a golf course"** (~126 words, ~52 s) `[F1, F2, F6, F21–F24, F7]`
+The telescope that caught the most famous signal in the search for alien life? It was torn down. Its land went to a golf course.
+It was called Big Ear. A radio telescope in Ohio, bigger than three football fields.
+In nineteen seventy-seven, it picked up a signal so strong that an astronomer wrote Wow next to it. It was heard for just seventy-two seconds.
+Its team went back to that patch of sky more than fifty times. Other telescopes kept trying for decades. Nothing.
+In nineteen ninety-eight, Big Ear was torn down. Its land went to expand a golf course and build new homes.
+The printout survived, though. It's kept by the Ohio History Connection.
+What could the signal have been? The full story is on the channel.
+*Payoff: the whole arc of the telescope, ending on the surviving printout.*
+
+Production: after Checkpoint 2 (final video approved), per CLAUDE.md. They will be built in Remotion, the Phase 2 video engine (decided 30 Nov 2026), because ReachMora is 16:9 only.
+
 ## Visual plan (for the storyboard, after approval)
 
 - **Cast:** Newt (narrator, on screen). "Jerry Ehman" as a generic drawn figure with a name tag, never a likeness. Optional generic figures for Gray, Paris and Mendez on the ideas board.
@@ -121,6 +154,6 @@ Listen for these in the first voice run: **Ehman** (check the correct pronunciat
 
 - [x] Script approved as is
 - [ ] Approved with these changes:
-- Shorts picked: not yet (choose before Checkpoint 2)
+- Shorts picked: all three (creator, 30 Nov 2026, 13:51 IST). Creator rule: every Short must give a real answer, not a cliffhanger. Short scripts v1 are below and need the creator's OK.
 - Voiceover length: 7:22 (Kokoro recipe C, speed 0.9; 145 words/min). Kept as is by the creator on 30 Nov 2026, ~11:50 IST (options offered: cut the Kipping paragraph, also cut the recap line, speed 0.95). Finished video will be about 7:29 with 4 chapter cards.
 - Approved by / date: creator, 30 Nov 2026, 10:34 IST. Words: "It's approved from my side. I don't see any issues."
