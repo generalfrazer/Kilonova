@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Make Newt's voiceover for one Kilonova episode.
+
+Run from the repo root, inside the voice environment (Windows PowerShell):
+    tools\\voice\\.venv\\Scripts\\python tools\\voice\\make_voiceover.py episodes\\E04-wow-signal
+
+Reads
+    <episode>/script.txt           one paragraph per line; lines starting with "#" are
+                                   silent chapter cards and are skipped
+    tools/voice/newt_voice.json    Newt's voice recipe (mix, speed, lang_code, pitch)
+    <episode>/pronunciations.json  optional, e.g. {"Ehman": "ˈimən"}: fixes how a word is said
+Writes
+    <episode>/voice.wav            24 kHz mono 16-bit; the video engine (ReachMora) reads this
+    <episode>/voice-report.txt     length, pace and seconds per paragraph
+
+Safety: refuses to run until <episode>/checkpoint-1-review.md has its script approval
+box ticked (CLAUDE.md, human checkpoint 1). --force skips that check.
+"""
+import argparse
+import json
+import re
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+
+SR = 24000            # Kokoro's sample rate
+PARA_GAP = 0.45       # seconds of silence between paragraphs
+CHAPTER_GAP = 0.9     # before a new chapter (the silent card itself is added by the video engine)
+TARGET_MIN, TARGET_MAX = 6 * 60, 7 * 60 + 15   # brief: 6-7 minutes, never padded
+
+HERE = Path(__file__).resolve().parent
+DEFAULT_RECIPE = HERE / "newt_voice.json"
+
+
+def read_script(path):
+    """Return [(paragraph, starts_new_chapter)] from a ReachMora-style script.txt."""
+    paras, pending_chapter = [], False
+    for line in path.read_text(encoding="utf-8").splitlines():
+        text = line.strip()
+        if not text:
+            continue
+        if text.startswith("#"):
+            pending_chapter = True
+            continue
+        paras.append((text, pending_chapter and bool(paras)))
+        pending_chapter = False
+    return paras
+
+
+def is_approved(episode):
+    review = episode / "checkpoint-1-review.md"
+    if not review.exists():
+        return False
+    text = review.read_text(encoding="utf-8")
+    return bool(re.search(r"-\s*\[[xX]\]\s*(Script approved|Approved with)", text))
+
+
+def apply_pronunciations(text, pron):
+    """Kokoro's text engine (misaki) accepts [word](/phonemes/) to force a pronunciation."""
+    for word, phonemes in pron.items():
+        text = re.sub(rf"(?<![\w\[]){re.escape(word)}(?![\w\]])", f"[{word}](/{phonemes}/)", text)
+    return text
+
+
+def to_numpy(audio):
+    if hasattr(audio, "detach"):
+        audio = audio.detach().cpu().numpy()
+    return np.asarray(audio, dtype=np.float32).reshape(-1)
+
+
+def mmss(seconds):
+    return f"{int(seconds // 60)}:{int(round(seconds % 60)):02d}"
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Make Newt's voiceover from an episode's script.txt")
+    ap.add_argument("episode", help="episode folder, e.g. episodes/E04-wow-signal")
+    ap.add_argument("--recipe", default=str(DEFAULT_RECIPE), help="voice recipe JSON")
+    ap.add_argument("--out", default=None, help="output WAV (default: <episode>/voice.wav)")
+    ap.add_argument("--force", action="store_true", help="skip the checkpoint-1 approval check")
+    args = ap.parse_args()
+
+    episode = Path(args.episode).resolve()
+    script = episode / "script.txt"
+    if not script.exists():
+        sys.exit(f"STOP: no script.txt in {episode}")
+    if not args.force and not is_approved(episode):
+        sys.exit("STOP: the script isn't approved yet. Tick the approval box in "
+                 "checkpoint-1-review.md first (CLAUDE.md, human checkpoint 1).")
+
+    recipe = json.loads(Path(args.recipe).read_text(encoding="utf-8"))
+    mix, speed = recipe["mix"], float(recipe.get("speed", 1.0))
+    pitch = float(recipe.get("pitch_semitones", 0.0))
+    pron_file = episode / "pronunciations.json"
+    pron = json.loads(pron_file.read_text(encoding="utf-8")) if pron_file.exists() else {}
+
+    paras = read_script(script)
+    if not paras:
+        sys.exit("STOP: script.txt has no spoken paragraphs.")
+    words = sum(len(p.split()) for p, _ in paras)
+    print(f"Recipe {recipe.get('name', '?')}: {mix}, speed {speed}, pitch {pitch:+}")
+    print(f"{len(paras)} paragraphs, {words} words. Loading Kokoro "
+          "(the first run downloads the voice model, allow a few minutes)...", flush=True)
+
+    try:
+        from kokoro import KPipeline
+    except ImportError:
+        sys.exit("STOP: Kokoro isn't installed in this Python. Run it with "
+                 "tools\\voice\\.venv\\Scripts\\python (see tools/voice/README.md).")
+
+    pipe = KPipeline(lang_code=recipe.get("lang_code", "b"), repo_id="hexgrad/Kokoro-82M")
+    total = sum(mix.values())
+    voice = sum(pipe.load_voice(v) * (w / total) for v, w in mix.items())
+
+    pieces, rows = [], []
+    for i, (text, new_chapter) in enumerate(paras, 1):
+        chunks = [to_numpy(a) for _, _, a in pipe(apply_pronunciations(text, pron),
+                                                  voice=voice, speed=speed) if a is not None]
+        if not chunks:
+            sys.exit(f"STOP: paragraph {i} produced no audio: {text[:60]}")
+        audio = np.concatenate(chunks)
+        if pieces:
+            gap = CHAPTER_GAP if new_chapter else PARA_GAP
+            pieces.append(np.zeros(int(gap * SR), dtype=np.float32))
+        pieces.append(audio)
+        secs = len(audio) / SR
+        rows.append((i, secs, len(text.split()), text))
+        print(f"[{i:>2}/{len(paras)}] {secs:5.1f}s  {text[:60]}", flush=True)
+
+    full = np.concatenate(pieces)
+    if pitch:
+        try:
+            import librosa
+        except ImportError:
+            sys.exit("STOP: the recipe asks for a pitch shift but librosa isn't installed.")
+        full = librosa.effects.pitch_shift(full, sr=SR, n_steps=pitch).astype(np.float32)
+
+    out = Path(args.out) if args.out else episode / "voice.wav"
+    pcm = (np.clip(full, -1.0, 1.0) * 32767).astype("<i2")
+    with wave.open(str(out), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+
+    length = len(full) / SR
+    speech = sum(r[1] for r in rows)
+    wpm = words / (speech / 60)
+    if length > TARGET_MAX:
+        verdict = f"LONG: over {mmss(TARGET_MAX)}. Trim the script (see the review sheet) or try speed 0.95."
+    elif length < TARGET_MIN:
+        verdict = "Under 6:00. That's fine: the brief says never pad."
+    else:
+        verdict = "OK: inside the 6-7 minute target."
+
+    lines = [f"Voiceover report: {episode.name}",
+             f"Recipe: {recipe.get('name', '?')} {mix} speed {speed} pitch {pitch:+}",
+             f"Length: {mmss(length)} ({length:.1f} s), {words} words, {wpm:.0f} words/min while speaking",
+             f"Verdict: {verdict}",
+             "Note: silent chapter cards are added later by the video engine.",
+             "", "Seconds per paragraph (longest first, for trimming):"]
+    lines += [f"  #{i:>2}  {s:5.1f}s  {n:>3} words  {t[:70]}"
+              for i, s, n, t in sorted(rows, key=lambda r: -r[1])]
+    (episode / "voice-report.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    print(f"\nSaved {out}")
+    print(f"Length {mmss(length)} at {wpm:.0f} words/min. {verdict}")
+    print(f"Report: {episode / 'voice-report.txt'}")
+
+
+if __name__ == "__main__":
+    main()

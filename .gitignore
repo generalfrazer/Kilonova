@@ -1,1 +1,11 @@
 Claude outputs/
+
+# Newt voice environment (rebuild with tools/voice/README.md)
+tools/voice/.venv/
+
+# Generated media: rebuilt from script.txt + recipe, too big for Git
+episodes/**/*.wav
+episodes/**/*.mp3
+episodes/**/*.mp4
+episodes/**/work/
+episodes/**/out/
