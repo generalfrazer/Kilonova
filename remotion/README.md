@@ -46,6 +46,7 @@ npx remotion versions
    - A red **DRAFT** badge means there's no voice or timing yet, so the timings are guessed.
    - To check that nothing sits under YouTube's buttons, set `showSafeZone` to `true` in the props panel on the right. The red areas are what YouTube covers.
 3. **Render:** in `remotion\`, run `npm run render -- E04` (all of E04's Shorts) or `npm run render -- E04-S2` (just one). The first render downloads a small headless Chrome. Shorts without a voice are skipped unless you add `--draft`.
+   After each render, FFmpeg (it must be on PATH) brings the sound to YouTube loudness (-14 LUFS, true peak -1.5 dB). The picture isn't touched. Newt's voice alone is about -22 LUFS, which would play quietly next to other Shorts.
 
 If Kokoro's timings are ever missing, the ReachMora aligner writes the same `timing.json`. From `tools\reachmora`, run `.venv\Scripts\python -m engine align ..\..\episodes\E04-wow-signal\shorts\S1`.
 

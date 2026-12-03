@@ -14,7 +14,7 @@ const BAND = 104; // half-width of the protected band
 
 export const Freq: React.FC<VisualProps> = ({v, t, frame, fps}) => {
 	const p = v.params;
-	const enterA = appear(t, v.start, 0.35);
+	const enterA = v.start === 0 ? 1 : appear(t, v.start, 0.35); // frame 0 is the hook: no fade-in
 	const bandOn = bool(p, 'band');
 	const spikeT = v.times.spike ?? (bool(p, 'spike') ? v.start - 5 : undefined);
 	const spike = appear(t, spikeT, 0.25);
