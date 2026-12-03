@@ -9,7 +9,7 @@ import type {VisualProps} from './types';
 export const Ideas: React.FC<VisualProps> = ({v, t, frame, fps}) => {
 	const p = v.params;
 	const items = (Array.isArray(p.items) ? p.items : []) as {text: string; t: number}[];
-	const titleA = appear(t, v.start, 0.3);
+	const titleA = v.start === 0 ? 1 : appear(t, v.start, 0.3);
 	const answerA = appear(t, v.times.answer, 0.3);
 	return (
 		<>

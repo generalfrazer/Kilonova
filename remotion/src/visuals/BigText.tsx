@@ -12,7 +12,7 @@ export const BigText: React.FC<VisualProps> = ({v, t}) => {
 	const countTo = num(p, 'countTo');
 	const suffix = str(p, 'suffix') ?? '';
 	const sub = str(p, 'sub');
-	const a = appear(t, v.start, 0.35);
+	const a = v.start === 0 ? 1 : appear(t, v.start, 0.35);
 	const subA = sub ? appear(t, v.times.sub ?? v.start + 0.3, 0.35) : 0;
 	const count = countTo === undefined ? 0 : Math.round(countTo * easeOut((t - v.start) / 1.1));
 
