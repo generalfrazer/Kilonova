@@ -12,4 +12,4 @@ Checkpoint 2 (the rendered Short) is logged below once the creator has watched i
 
 ## Checkpoint 2 (rendered Short)
 
-- [ ] Rendered Short approved:
+- [x] Rendered Short approved (`out/E04-S2.mp4`, -14 LUFS): creator, 3 Dec 2026, 15:16 IST (VibeCode Guru chat: "I have checked the shorts, approved")
