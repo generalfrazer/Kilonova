@@ -1,0 +1,12 @@
+{
+  "name": "kilonova-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kilonova's vertical Shorts, made with Remotion (Phase 2 video engine).",
+  "scripts": {
+    "sync": "node scripts/sync-assets.mjs",
+    "dev": "node scripts/sync-assets.mjs && remotion studio",
+    "render": "node scripts/sync-assets.mjs && node scripts/render.mjs",
+    "check": "tsc --noEmit"
+  }
+}

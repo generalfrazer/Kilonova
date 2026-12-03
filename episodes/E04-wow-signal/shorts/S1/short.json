@@ -1,0 +1,44 @@
+{
+  "id": "E04-S1",
+  "title": "6EQUJ5 isn't a message",
+  "fullVideo": "Was It Aliens? The 72-Second Signal No One Has Explained",
+  "tail": 2.2,
+  "captionDisplay": [
+    ["nineteen seventy-seven", "1977"],
+    ["Ones and twos", "1s and 2s"],
+    ["Past nine", "Past 9"],
+    ["A meant ten", "A meant 10"],
+    ["B meant eleven", "B meant 11"],
+    ["six, E, Q, U, J, five", "6EQUJ5"],
+    ["thirty", "30"],
+    ["seventy-two seconds", "72 seconds"],
+    ["Wow", "Wow!"]
+  ],
+  "newt": [
+    {"at": "@start", "expr": "curious"},
+    {"at": "not a message", "expr": "insight"},
+    {"at": "In nineteen", "expr": "calm"},
+    {"at": "Ones and twos", "expr": "pointing"},
+    {"at": "So six", "expr": "thinking"},
+    {"at": "About thirty times", "expr": "surprised"},
+    {"at": "Then it faded", "expr": "calm"},
+    {"at": "circled it", "expr": "pointing"},
+    {"at": "Wow", "expr": "surprised"},
+    {"at": "never been heard", "expr": "thinking"},
+    {"at": "The full story", "expr": "insight", "place": "hero"}
+  ],
+  "visuals": [
+    {"at": "@start", "type": "printout", "glow": true, "stamp": "Not a message", "stampAt": "not a message"},
+    {"at": "In nineteen", "type": "telescope", "label": "BIG EAR · OHIO · 1977", "note": "Readings printed as numbers", "noteAt": "printed its readings"},
+    {"at": "Ones and twos", "type": "scale", "lettersAt": "Past nine"},
+    {"at": "So six", "type": "bars", "values": [6, 14, 26, 30, 19, 5], "labels": ["6", "E", "Q", "U", "J", "5"], "highlight": 3, "highlightAt": "to thirty", "baselineAt": "than the background", "noteAt": "seventy-two seconds", "note": "6 readings × 12 seconds = 72 seconds"},
+    {"at": "That's why", "type": "printout", "glow": true, "ringAt": "circled it", "wowAt": "Wow"},
+    {"at": "It has never", "type": "bigtext", "kicker": "SINCE 1977", "text": "Never heard again"},
+    {"at": "The full story", "type": "endcard"}
+  ],
+  "sources": [
+    {"at": "Ones and twos", "text": "NPR, 2010 · Wikipedia", "seconds": 5},
+    {"at": "About thirty times", "text": "NPR, 2010 · Universe Today", "seconds": 4},
+    {"at": "circled it", "text": "NPR, 2010", "seconds": 3.5}
+  ]
+}

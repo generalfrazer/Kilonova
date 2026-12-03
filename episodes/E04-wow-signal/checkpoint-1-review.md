@@ -93,7 +93,7 @@ Each one uses only lines and facts from this approved script, stands on its own,
 2. **"The frequency you're not allowed to transmit on."** Hook: *"There's one radio frequency nobody on Earth is supposed to transmit on. In 1977, a telescope heard a signal right next to it."* → hydrogen line + 1959 idea + protected band → "So what was it? Four ideas, in the full story." Fair on its own: must include "nobody knows what made it". Sources F13–F15.
 3. **"The telescope that heard it was torn down."** Hook: *"The telescope behind the most famous signal in the search for alien life was torn down for a golf course."* → Big Ear, 72 seconds, 50+ follow-up searches, 1998 demolition, the printout survives. Sources F21, F24, F7.
 
-## Shorts scripts v1 (30 Nov): awaiting creator OK
+## Shorts scripts v1 (30 Nov): APPROVED by the creator (3 Dec 2026)
 
 Each one: a hook in the first 2 seconds → a complete answer (no cliffhanger) → one line pointing to the full video. Built from the approved script's facts, at Newt's pace of 145 words/min. Every Short's description carries its sources, plus an on-screen source tag on the key claim (brief §3.2).
 
@@ -154,6 +154,7 @@ Listen for these in the first voice run: **Ehman** (check the correct pronunciat
 
 - [x] Script approved as is
 - [ ] Approved with these changes:
-- Shorts picked: all three (creator, 30 Nov 2026, 13:51 IST). Creator rule: every Short must give a real answer, not a cliffhanger. Short scripts v1 are below and need the creator's OK.
+- Shorts picked: all three (creator, 30 Nov 2026, 13:51 IST). Creator rule: every Short must give a real answer, not a cliffhanger. Short scripts v1 are above.
+- [x] Shorts scripts v1 approved as is: creator, 3 Dec 2026, ~13:25 IST (VibeCode Guru chat, answer: "All three approved"). Voice and animation may start (CLAUDE.md checkpoint 1).
 - Voiceover length: 7:22 (Kokoro recipe C, speed 0.9; 145 words/min). Kept as is by the creator on 30 Nov 2026, ~11:50 IST (options offered: cut the Kipping paragraph, also cut the recap line, speed 0.95). Finished video will be about 7:29 with 4 chapter cards.
 - Approved by / date: creator, 30 Nov 2026, 10:34 IST. Words: "It's approved from my side. I don't see any issues."

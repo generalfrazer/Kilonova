@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Make Newt's voiceover for one Kilonova episode.
+"""Make Newt's voiceover for one Kilonova episode or Short.
 
 Run from the repo root, inside the voice environment (Windows PowerShell):
     tools\\voice\\.venv\\Scripts\\python tools\\voice\\make_voiceover.py episodes\\E04-wow-signal
+    tools\\voice\\.venv\\Scripts\\python tools\\voice\\make_voiceover.py episodes\\E04-wow-signal\\shorts\\S1
 
 Reads
     <episode>/script.txt           one paragraph per line; lines starting with "#" are
@@ -12,6 +13,11 @@ Reads
 Writes
     <episode>/voice.wav            24 kHz mono 16-bit; the video engine (ReachMora) reads this
     <episode>/voice-report.txt     length, pace and seconds per paragraph
+    <episode>/timing.json          word timings straight from Kokoro (always for a Short, which the
+                                   Remotion captions need; for a full episode only with --timings,
+                                   because the ReachMora aligner writes that file there)
+
+A folder inside a "shorts" folder counts as a Short: shorter pauses and a 30-58 s target.
 
 Safety: refuses to run until <episode>/checkpoint-1-review.md has its script approval
 box ticked (CLAUDE.md, human checkpoint 1). --force skips that check.
@@ -29,6 +35,8 @@ SR = 24000            # Kokoro's sample rate
 PARA_GAP = 0.45       # seconds of silence between paragraphs
 CHAPTER_GAP = 0.9     # before a new chapter (the silent card itself is added by the video engine)
 TARGET_MIN, TARGET_MAX = 6 * 60, 7 * 60 + 15   # brief: 6-7 minutes, never padded
+SHORT_GAP = 0.3       # Shorts: tighter pauses between paragraphs
+SHORT_MIN, SHORT_MAX = 30, 58                  # brief 3.2: 30-60 s, leaving ~2 s for the end card
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_RECIPE = HERE / "newt_voice.json"
@@ -64,6 +72,32 @@ def apply_pronunciations(text, pron):
     return text
 
 
+def is_short(episode):
+    return "shorts" in [part.lower() for part in episode.parts]
+
+
+def norm(word):
+    return re.sub(r"[^a-z0-9]", "", word.lower())
+
+
+def group_words(tokens):
+    """Kokoro tokens (words and punctuation, each with start/end seconds) -> script words.
+    A word ends where the token is followed by a space, so "seventy-seven," stays one word."""
+    words, text, start, end = [], "", None, None
+    for tk_text, space, st, en in tokens:
+        text += tk_text
+        if st is not None and start is None:
+            start = st
+        if en is not None:
+            end = en
+        if space and text.strip():
+            words.append([text.strip(), start, end])
+            text, start, end = "", None, None
+    if text.strip():
+        words.append([text.strip(), start, end])
+    return words
+
+
 def to_numpy(audio):
     if hasattr(audio, "detach"):
         audio = audio.detach().cpu().numpy()
@@ -80,6 +114,8 @@ def main():
     ap.add_argument("--recipe", default=str(DEFAULT_RECIPE), help="voice recipe JSON")
     ap.add_argument("--out", default=None, help="output WAV (default: <episode>/voice.wav)")
     ap.add_argument("--force", action="store_true", help="skip the checkpoint-1 approval check")
+    ap.add_argument("--timings", action="store_true",
+                    help="also write timing.json for a full episode (always written for a Short)")
     args = ap.parse_args()
 
     episode = Path(args.episode).resolve()
@@ -96,6 +132,8 @@ def main():
     pron_file = episode / "pronunciations.json"
     pron = json.loads(pron_file.read_text(encoding="utf-8")) if pron_file.exists() else {}
 
+    short = is_short(episode)
+    para_gap = SHORT_GAP if short else PARA_GAP
     paras = read_script(script)
     if not paras:
         sys.exit("STOP: script.txt has no spoken paragraphs.")
@@ -114,17 +152,38 @@ def main():
     total = sum(mix.values())
     voice = sum(pipe.load_voice(v) * (w / total) for v, w in mix.items())
 
-    pieces, rows = [], []
+    pieces, rows, timed = [], [], []
+    cursor = 0  # samples written so far
+    missing_ts = 0
     for i, (text, new_chapter) in enumerate(paras, 1):
-        chunks = [to_numpy(a) for _, _, a in pipe(apply_pronunciations(text, pron),
-                                                  voice=voice, speed=speed) if a is not None]
+        chunks, tokens, offset = [], [], 0.0
+        for result in pipe(apply_pronunciations(text, pron), voice=voice, speed=speed):
+            a = result[2] if isinstance(result, tuple) else getattr(result, "audio", None)
+            if a is None:
+                continue
+            a = to_numpy(a)
+            for tk in (getattr(result, "tokens", None) or []):
+                st, en = getattr(tk, "start_ts", None), getattr(tk, "end_ts", None)
+                if st is None:
+                    missing_ts += 1
+                tokens.append((tk.text, getattr(tk, "whitespace", " "),
+                               None if st is None else offset + st,
+                               None if en is None else offset + en))
+            if tokens and not tokens[-1][1]:
+                tokens[-1] = (tokens[-1][0], " ") + tokens[-1][2:]  # a chunk always ends a word
+            offset += len(a) / SR
+            chunks.append(a)
         if not chunks:
             sys.exit(f"STOP: paragraph {i} produced no audio: {text[:60]}")
         audio = np.concatenate(chunks)
         if pieces:
-            gap = CHAPTER_GAP if new_chapter else PARA_GAP
+            gap = CHAPTER_GAP if new_chapter else para_gap
             pieces.append(np.zeros(int(gap * SR), dtype=np.float32))
+            cursor += int(gap * SR)
+        para_start = cursor / SR
         pieces.append(audio)
+        cursor += len(audio)
+        timed.append((i, text, para_start, len(audio) / SR, group_words(tokens)))
         secs = len(audio) / SR
         rows.append((i, secs, len(text.split()), text))
         print(f"[{i:>2}/{len(paras)}] {secs:5.1f}s  {text[:60]}", flush=True)
@@ -148,18 +207,28 @@ def main():
     length = len(full) / SR
     speech = sum(r[1] for r in rows)
     wpm = words / (speech / 60)
-    if length > TARGET_MAX:
+    timing_note = write_timings(episode, timed, length, words) if (short or args.timings) else ""
+    if short:
+        if length > SHORT_MAX:
+            verdict = f"LONG for a Short: over {SHORT_MAX} s. Trim the script or try speed 0.95."
+        elif length < SHORT_MIN:
+            verdict = f"Under {SHORT_MIN} s: short for a Short, but fine if the story is complete."
+        else:
+            verdict = f"OK: inside the {SHORT_MIN}-{SHORT_MAX} s Short target."
+    elif length > TARGET_MAX:
         verdict = f"LONG: over {mmss(TARGET_MAX)}. Trim the script (see the review sheet) or try speed 0.95."
     elif length < TARGET_MIN:
         verdict = "Under 6:00. That's fine: the brief says never pad."
     else:
         verdict = "OK: inside the 6-7 minute target."
 
-    lines = [f"Voiceover report: {episode.name}",
+    name = f"{episode.parent.parent.name}/shorts/{episode.name}" if short else episode.name
+    lines = [f"Voiceover report: {name}",
              f"Recipe: {recipe.get('name', '?')} {mix} speed {speed} pitch {pitch:+}",
              f"Length: {mmss(length)} ({length:.1f} s), {words} words, {wpm:.0f} words/min while speaking",
              f"Verdict: {verdict}",
-             "Note: silent chapter cards are added later by the video engine.",
+             "Note: silent chapter cards are added later by the video engine." if not short
+             else "Note: the Short's end card (about 2 s) is added by Remotion.",
              "", "Seconds per paragraph (longest first, for trimming):"]
     lines += [f"  #{i:>2}  {s:5.1f}s  {n:>3} words  {t[:70]}"
               for i, s, n, t in sorted(rows, key=lambda r: -r[1])]
@@ -168,6 +237,33 @@ def main():
     print(f"\nSaved {out}")
     print(f"Length {mmss(length)} at {wpm:.0f} words/min. {verdict}")
     print(f"Report: {episode / 'voice-report.txt'}")
+    if timing_note:
+        print(timing_note)
+    if missing_ts:
+        print(f"Note: {missing_ts} tokens had no time from Kokoro (punctuation usually; harmless).")
+
+
+def write_timings(episode, timed, length, script_words):
+    """timing.json in the same layout as the ReachMora aligner, so either can feed the captions."""
+    sentences, n_words = [], 0
+    for i, text, para_start, para_len, words in timed:
+        out, last_end = [], 0.0
+        for w, st, en in words:
+            st = last_end if st is None else st
+            en = st + 0.25 if en is None else en
+            out.append({"w": w, "n": norm(w), "t": round(para_start + st, 3), "e": round(para_start + max(en, st + 0.05), 3)})
+            last_end = en
+        n_words += len(out)
+        sentences.append({"i": i - 1, "text": text, "start": out[0]["t"] if out else round(para_start, 3),
+                          "end": out[-1]["e"] if out else round(para_start + para_len, 3), "words": out})
+    if n_words == 0:
+        return ("WARNING: Kokoro gave no word timings, so no timing.json was written. Make one with the "
+                "ReachMora aligner instead (see remotion/README.md).")
+    data = {"duration": round(length, 3), "method": "kokoro", "matched": 1.0, "sentences": sentences}
+    (episode / "timing.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    check = "" if n_words == script_words else (
+        f" (script has {script_words} words, timings have {n_words}: check the captions in the Studio)")
+    return f"Word timings: {episode / 'timing.json'}, {n_words} words{check}"
 
 
 if __name__ == "__main__":
