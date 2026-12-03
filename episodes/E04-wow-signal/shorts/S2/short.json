@@ -1,0 +1,38 @@
+{
+  "id": "E04-S2",
+  "title": "The frequency we keep quiet",
+  "fullVideo": "Was It Aliens? The 72-Second Signal No One Has Explained",
+  "tail": 2.2,
+  "captionDisplay": [
+    ["nineteen seventy-seven", "1977"],
+    ["nineteen fifty-nine", "1959"],
+    ["Fourteen hundred and twenty megahertz", "1,420 megahertz"],
+    ["seventy-two seconds", "72 seconds"],
+    ["Wow signal", "Wow! signal"]
+  ],
+  "newt": [
+    {"at": "@start", "expr": "curious"},
+    {"at": "heard a signal", "expr": "surprised"},
+    {"at": "Fourteen hundred", "expr": "pointing"},
+    {"at": "Astronomers listen", "expr": "calm"},
+    {"at": "In nineteen fifty-nine", "expr": "thinking"},
+    {"at": "The Wow signal", "expr": "pointing"},
+    {"at": "So was it aliens", "expr": "curious"},
+    {"at": "Nobody knows", "expr": "thinking"},
+    {"at": "Four ideas", "expr": "insight", "place": "hero"}
+  ],
+  "visuals": [
+    {"at": "@start", "type": "freq", "band": true, "bandLabel": "Kept quiet on purpose", "spikeAt": "heard a signal"},
+    {"at": "Fourteen hundred", "type": "freq", "band": true, "spike": true, "hydrogenAt": "natural frequency of hydrogen", "bandLabel": "Set aside for radio astronomy", "noTransmitAt": "transmitting on it"},
+    {"at": "In nineteen fifty-nine", "type": "bigtext", "kicker": "1959 · COCCONI & MORRISON", "text": "1,420 MHz", "sub": "Anyone trying to be heard across space might pick it too.", "subAt": "anyone trying"},
+    {"at": "The Wow signal", "type": "freq", "band": true, "bandLabel": "Set aside for radio astronomy", "spike": true, "spikeLabel": "Wow! signal", "notes": [{"at": "Strong", "text": "Strong"}, {"at": "narrow", "text": "Narrow"}, {"at": "gone after", "text": "Gone after 72 s"}]},
+    {"at": "So was it aliens", "type": "ideas", "title": "Was it aliens?", "answer": "Nobody knows.", "answerAt": "Nobody knows", "items": [{"at": "interference from Earth", "text": "Interference from Earth, never traced"}, {"at": "a rare natural flash", "text": "A rare flash from a hydrogen cloud"}], "stamp": "Neither confirmed", "stampAt": "Neither has been"},
+    {"at": "Four ideas", "type": "endcard"}
+  ],
+  "sources": [
+    {"at": "Fourteen hundred", "text": "SETI League", "seconds": 3},
+    {"at": "set aside", "text": "SETI League · arXiv, 2024", "seconds": 4.5},
+    {"at": "In nineteen fifty-nine", "text": "Cocconi & Morrison, Nature, 1959", "seconds": 6},
+    {"at": "Many astronomers", "text": "Méndez et al., 2024 · Nat Geo, 2026", "seconds": 7}
+  ]
+}

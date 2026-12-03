@@ -1,0 +1,12 @@
+# Installed packages: rebuilt with "npm install"
+node_modules/
+
+# Copied in by scripts/sync-assets.mjs on every "npm run dev" / "npm run render"
+public/
+
+# Renders and Remotion's caches
+out/
+.remotion/
+
+# Remotion agent skills (installed with "npx remotion skills add")
+.agents/

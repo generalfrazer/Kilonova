@@ -1,0 +1,44 @@
+{
+  "id": "E04-S3",
+  "title": "Torn down for a golf course",
+  "fullVideo": "Was It Aliens? The 72-Second Signal No One Has Explained",
+  "tail": 2.2,
+  "captionDisplay": [
+    ["three football fields", "3 football fields"],
+    ["nineteen seventy-seven", "1977"],
+    ["nineteen ninety-eight", "1998"],
+    ["seventy-two seconds", "72 seconds"],
+    ["more than fifty times", "more than 50 times"],
+    ["wrote Wow", "wrote Wow!"]
+  ],
+  "newt": [
+    {"at": "@start", "expr": "curious"},
+    {"at": "torn down", "expr": "surprised"},
+    {"at": "It was called", "expr": "calm"},
+    {"at": "bigger than", "expr": "pointing"},
+    {"at": "so strong", "expr": "surprised"},
+    {"at": "Its team", "expr": "calm"},
+    {"at": "Nothing", "expr": "thinking"},
+    {"at": "In nineteen ninety-eight", "expr": "calm"},
+    {"at": "The printout survived", "expr": "insight"},
+    {"at": "What could", "expr": "thinking"},
+    {"at": "The full story", "expr": "insight", "place": "hero"}
+  ],
+  "visuals": [
+    {"at": "@start", "type": "telescope", "label": "THE TELESCOPE BEHIND THE WOW! SIGNAL", "stamp": "Torn down", "stampAt": "torn down", "goneAt": "torn down", "flagAt": "golf course"},
+    {"at": "It was called", "type": "telescope", "label": "BIG EAR · OHIO", "note": "Bigger than 3 football fields", "noteAt": "bigger than"},
+    {"at": "In nineteen seventy-seven", "type": "printout", "glow": true, "ringAt": "an astronomer", "wowAt": "wrote Wow"},
+    {"at": "It was heard", "type": "bigtext", "kicker": "HEARD FOR JUST", "countTo": 72, "suffix": " seconds"},
+    {"at": "Its team", "type": "bigtext", "kicker": "BIG EAR'S TEAM WENT BACK", "countTo": 50, "suffix": "+ times", "sub": "Other telescopes kept trying for decades.", "subAt": "Other telescopes", "stamp": "Nothing", "stampAt": "Nothing"},
+    {"at": "In nineteen ninety-eight", "type": "telescope", "label": "BIG EAR · 1998", "goneAt": "torn down", "flagAt": "golf course", "housesAt": "new homes"},
+    {"at": "The printout survived", "type": "printout", "ring": true, "wow": true, "note": "Kept by the Ohio History Connection", "noteAt": "Ohio History"},
+    {"at": "What could", "type": "bigtext", "kicker": "THE WOW! SIGNAL", "text": "Still unexplained"},
+    {"at": "The full story", "type": "endcard"}
+  ],
+  "sources": [
+    {"at": "bigger than", "text": "Big Ear Radio Observatory", "seconds": 3.5},
+    {"at": "more than fifty", "text": "The Planetary Society", "seconds": 4},
+    {"at": "In nineteen ninety-eight", "text": "Big Ear Radio Observatory", "seconds": 5},
+    {"at": "Ohio History", "text": "Wikipedia: Wow! signal", "seconds": 3}
+  ]
+}

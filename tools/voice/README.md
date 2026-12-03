@@ -3,7 +3,7 @@
 Production voiceover for Kilonova. `newt_voice_lab.ipynb` was the Colab lab where the voice was chosen. This folder's script is what actually makes each episode's voice, on your PC.
 
 - **Recipe:** `newt_voice.json`. Kokoro recipe C: 70% bm_george + 30% bm_fable, British, speed 0.9.
-- **Script:** `make_voiceover.py`. Reads an episode's `script.txt` and writes `voice.wav` + `voice-report.txt` into the same folder.
+- **Script:** `make_voiceover.py`. Reads an episode's (or a Short's) `script.txt` and writes `voice.wav` + `voice-report.txt` into the same folder (plus `timing.json` for a Short).
 - It refuses to run until that episode's `checkpoint-1-review.md` has the approval box ticked (CLAUDE.md, human checkpoint 1).
 
 ## One-time setup (Windows 11, PowerShell, from the repo root)
@@ -24,6 +24,16 @@ tools\voice\.venv\Scripts\python tools\voice\make_voiceover.py episodes\E04-wow-
 ```
 
 The first run downloads the Kokoro model (~330 MB) from Hugging Face. A Windows warning about "symlinks" is harmless. Success looks like `Saved ...voice.wav` followed by the length and a verdict (`OK`, `LONG` or `Under 6:00`).
+
+## Make a Short's voice
+
+Each Short has its own folder with its own `script.txt` and approval file, e.g. `episodes/E04-wow-signal/shorts/S1/`:
+
+```powershell
+tools\voice\.venv\Scripts\python tools\voice\make_voiceover.py episodes\E04-wow-signal\shorts\S1
+```
+
+A folder inside `shorts` gets shorter pauses between paragraphs (0.3 s) and a 30-58 s target. The script also writes `timing.json` (each word's start and end, straight from Kokoro), which the Remotion captions need. To write `timing.json` for a full episode too, add `--timings` (normally the ReachMora aligner makes that file).
 
 ## Fixing a mispronounced word
 
