@@ -1,0 +1,12 @@
+Voiceover report: E04-wow-signal/shorts/S1
+Recipe: C_george70_fable30 {'bm_george': 0.7, 'bm_fable': 0.3} speed 0.9 pitch +0.0
+Length: 0:48 (47.6 s), 115 words, 149 words/min while speaking
+Verdict: OK: inside the 30-58 s Short target.
+Note: the Short's end card (about 2 s) is added by Remotion.
+
+Seconds per paragraph (longest first, for trimming):
+  # 2   14.3s   32 words  In nineteen seventy-seven, Ohio's Big Ear telescope printed its readin
+  # 3   12.2s   30 words  So six, E, Q, U, J, five means the signal climbed all the way to thirt
+  # 1    7.6s   18 words  These six characters are the most famous thing a radio telescope ever 
+  # 4    6.4s   17 words  That's why an astronomer circled it in red pen, and wrote one word nex
+  # 5    5.8s   18 words  It has never been heard again. What could it have been? The full story
