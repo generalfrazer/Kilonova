@@ -1,0 +1,13 @@
+Voiceover report: E04-wow-signal/shorts/S2
+Recipe: C_george70_fable30 {'bm_george': 0.7, 'bm_fable': 0.3} speed 0.9 pitch +0.0
+Length: 0:60 (59.5 s), 130 words, 134 words/min while speaking
+Verdict: LONG for a Short: over 58 s. Trim the script or try speed 0.95.
+Note: the Short's end card (about 2 s) is added by Remotion.
+
+Seconds per paragraph (longest first, for trimming):
+  # 2   15.1s   34 words  Fourteen hundred and twenty megahertz is the natural frequency of hydr
+  # 5   13.8s   33 words  So was it aliens? Nobody knows. Many astronomers think it was interfer
+  # 1    9.4s   21 words  There's one radio frequency we keep quiet on purpose. In nineteen seve
+  # 3    8.1s   18 words  In nineteen fifty-nine, two physicists suggested that anyone trying to
+  # 4    7.3s   15 words  The Wow signal sat right by that line. Strong, narrow, and gone after 
+  # 6    4.2s    9 words  Four ideas, side by side, in the full video.
