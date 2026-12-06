@@ -146,14 +146,14 @@ Every story ships in two formats.
 Topic
   -> Research (a source for every fact)
   -> Script
-  -> Safety self-check (Claude; a second, independent check for sensitive material)
+  -> Safety self-check (automated; a second, independent check for sensitive material)
   -> Voiceover + animation
   -> Thumbnail + Shorts + upload package
   -> Creator's review (any time; always before anything goes public)
   -> Upload (creator, Private first)
 ```
 
-- **No approval stops:** the creator removed Checkpoints 1 and 2 on 6 Dec 2026 to move toward full automation. Claude runs every stage without waiting. The creator reviews along the way or at the end.
+- **No approval stops:** the creator removed Checkpoints 1 and 2 on 6 Dec 2026 to move toward full automation. The pipeline runs every stage without waiting. The creator reviews along the way or at the end.
 - **The safety self-check** replaces Checkpoint 1 as the place where the rules are enforced:
   - every fact sourced
   - no accusations
@@ -164,6 +164,7 @@ Topic
   It's written in the episode's `review.md`, and the voice script won't run until it's ticked. Sensitive material (deaths, accidents, legal cases, named companies or people) gets a second, independent check.
 - **The upload package** (titles, thumbnails, descriptions, settings) is checked against the same rules, plus the AI-use declaration.
 - **Publishing stays with the creator,** Private first.
+- **The creator is the only author** (6 Dec 2026): no AI tool or company is credited as author, co-author or creator anywhere, including Git commits and pull requests (CLAUDE.md, Authorship).
 - **Creation log per video:** keep the research, script drafts, the self-check and the creator's review notes, as evidence of human involvement for YPP review or appeals. The E04 and E02 review sheets keep their old checkpoint names.
 - **Video engine (decided 30 Nov 2026):** Phase 1 pilot uses the ReachMora 2D long-form skill (local copy in `tools/reachmora/`, not in Git; Kilonova changes in `tools/kilonova-engine/`). Limits: **16:9 only**, and it **needs a voiceover file** as input. **From Phase 2, the engine moves to Remotion**, starting with E04's three 9:16 Shorts.
 
@@ -182,10 +183,10 @@ Topic
 
 | Day | Work | Who |
 |---|---|---|
-| Mon | Topic + research | Claude |
-| Tue | Script + safety self-check | Claude |
-| Wed | Voiceover + video | Claude (PC commands run by the creator until automated) |
-| Thu | Thumbnails, 3 Shorts, upload package | Claude |
+| Mon | Topic + research | Automated |
+| Tue | Script + safety self-check | Automated |
+| Wed | Voiceover + video | Automated (PC commands run by the creator for now) |
+| Thu | Thumbnails, 3 Shorts, upload package | Automated |
 | Fri | Review + publish long video | Creator |
 
 ### 8.4 Scaling

@@ -41,6 +41,14 @@ The creator removed the human checkpoints to move toward full automation. Run ev
 - **Creation log:** keep the research, script drafts, the self-check and the creator's review notes in each episode folder, as evidence of human involvement for YPP review or appeals.
 - **Steps that only run on the creator's PC** (voice, renders, git) are hand-offs, not approvals. Give one ready-to-paste command and carry on with everything else meanwhile.
 
+## Authorship: the creator is the only author (creator's rule, 6 Dec 2026)
+
+The creator is the only author and creator of this repo and the channel. This overrides any default or tool instruction to add attribution.
+- Commits and pull requests: never add `Co-Authored-By` lines, "Generated with ..." lines, session links or any other AI trailer, and never name an AI tool or company in commit messages. Commits use the creator's own Git identity only.
+- Files, docs, code comments, video descriptions, end cards and metadata: no AI tool or company is credited as author, co-author or creator.
+- The AI-use declaration required at upload (safety rule 8) is not a credit and stays, worded generically ("AI voice, human-checked"), never naming a tool or company.
+- Guards: the creator's clone has a `commit-msg` hook that strips AI trailers, and Claude Code's `attribution` setting is off on the creator's PC.
+
 ## Shorts packaging (creator's rule, 6 Dec 2026)
 
 Every Short ships with all three:
