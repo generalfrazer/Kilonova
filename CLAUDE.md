@@ -1,6 +1,6 @@
 # Kilonova
 
-Kilonova (@KilonovaStories) is a faceless English YouTube channel of 6-7 minute animated stories about science and technology, guided by a simple cartoon mascot, with 2-3 standalone vertical Shorts cut from each story's approved script. Content is split about 50/50 between headline stories (the story behind science and tech in the news: chips, AI, space race, energy) and evergreen stories (science and tech mysteries, the rise and fall of inventions). Scripts are written for curious adults aged 22-40 in the US, UK, Canada and Australia. The creator is based in India, so legal safety is the top priority. Banner promise: "You know the names. Here's the story behind them."
+Kilonova (@KilonovaStories) is a faceless English YouTube channel of 6-7 minute animated stories about science and technology, guided by a simple cartoon mascot, with 2-3 standalone vertical Shorts cut from each story's script. Content is split about 50/50 between headline stories (the story behind science and tech in the news: chips, AI, space race, energy) and evergreen stories (science and tech mysteries, the rise and fall of inventions). Scripts are written for curious adults aged 22-40 in the US, UK, Canada and Australia. The creator is based in India, so legal safety is the top priority. Banner promise: "You know the names. Here's the story behind them."
 
 The guide in every video is Newt; follow section 5 of the brief exactly. Newt's master drawings live in assets/mascot/ (see its README). Always reuse these files; never redraw Newt from scratch.
 
@@ -32,12 +32,26 @@ These also apply to every script, Short, title, thumbnail and description. (Copi
 - **No slang or references** that need a particular country to understand.
 - **Evergreen scripts avoid time-stamped framing** ("this week", "recently") so they stay watchable for years.
 
-## Human checkpoints
+## Workflow: no approval stops (creator's decision, 6 Dec 2026)
 
-Never move past either checkpoint without the user's explicit approval:
+The creator removed the human checkpoints to move toward full automation. Run every stage end to end without stopping to ask for approval: research → script → safety self-check → voice → video → thumbnail → Shorts → upload package. The creator reviews whenever they like, along the way or at the end.
 
-1. **Script:** do not start voiceover or animation until the user has explicitly approved the script.
-2. **Final video:** do not make the thumbnail or Shorts, or upload, until the user has explicitly approved the final video.
+- **The safety and writing rules still apply in full; Claude enforces them.** Before voice, write a safety self-check in the episode's `review.md` and tick `- [x] Safety check passed` (the voice script looks for it). For sensitive material (deaths, accidents, legal cases, named companies or people), add a second, independent check by a separate agent that hasn't seen the drafting. If a line can't meet a rule, cut or rewrite it; don't stop to ask.
+- **Publishing stays with the creator.** Never upload or publish. Prepare everything as an upload package for a Private upload. The creator's final review happens before anything goes public.
+- **Creation log:** keep the research, script drafts, the self-check and the creator's review notes in each episode folder, as evidence of human involvement for YPP review or appeals.
+- **Steps that only run on the creator's PC** (voice, renders, git) are hand-offs, not approvals. Give one ready-to-paste command and carry on with everything else meanwhile.
+
+## Shorts packaging (creator's rule, 6 Dec 2026)
+
+Every Short ships with all three:
+
+1. **A thumbnail:** 1080 × 1920, brand colours and fonts, Newt from the master files, 3-5 big words, no logos. Uploading your own Shorts thumbnail needs YouTube Partner Program access; until then, the creator picks the matching frame.
+2. **A short, catchy title:** about 40 characters or fewer, honest, no shock claims (rule 7).
+3. **A very brief description:**
+   - one or two sentences
+   - one line of sources by name (no links; links in Shorts descriptions aren't clickable)
+   - a short AI note
+   - 3-4 hashtags
 
 ## Full brief
 

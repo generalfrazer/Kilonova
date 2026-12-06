@@ -51,11 +51,12 @@ Every story ships in two formats.
 - **2-3 per story**, 30-60 seconds each, vertical **9:16**.
 - Each Short **stands on its own** with its own hook in the first 2 seconds. It is not a random cut of the long video.
 - Each covers **one fact, one surprise or one question** from the story, and **points to the full video** (YouTube's related-video link on the Short, plus a spoken or on-screen closing line).
-- Written from the **same approved script** - same sources, same safety rules.
+- Written from the **same script** - same sources, same safety rules.
 - Same mascot, colours and fonts, laid out for a vertical screen.
 - **Fair on its own:** if a claim only reads fairly with context or a caveat that lives in the long video, it does not become a Short.
 - **Hooks can surprise but never insinuate.** "How did one chip change everything?" is fine; "What was Company X hiding?" is not.
-- **Sources travel with the Short:** a source line in the Short's description, plus a small on-screen source tag on the key claim.
+- **Sources travel with the Short:** one line of sources (names) in the Short's description, plus a small on-screen source tag on the key claim.
+- **Packaging (6 Dec 2026):** every Short gets its own thumbnail (1080 × 1920), a short catchy title (about 40 characters or fewer) and a very brief description: one or two sentences, the source line, a short AI note and 3-4 hashtags. See CLAUDE.md, "Shorts packaging".
 - **Captions always burned in**, kept clear of the areas covered by YouTube's on-screen buttons and text.
 
 ### 3.3 Release order
@@ -139,22 +140,31 @@ Every story ships in two formats.
 
 ---
 
-## 7. Pipeline and human checkpoints
+## 7. Pipeline (no approval stops since 6 Dec 2026)
 
 ```
 Topic
   -> Research (a source for every fact)
   -> Script
-  -> CHECKPOINT 1: creator approves the script
+  -> Safety self-check (Claude; a second, independent check for sensitive material)
   -> Voiceover + animation
-  -> CHECKPOINT 2: creator approves the final video
-  -> Thumbnail + Shorts
-  -> Upload
+  -> Thumbnail + Shorts + upload package
+  -> Creator's review (any time; always before anything goes public)
+  -> Upload (creator, Private first)
 ```
 
-- **Checkpoint 1** is where the safety rules are enforced: every fact sourced, no accusations, no off-limits topics, both sides shown, writing rules followed. Shorts lines are chosen from the approved script here.
-- **Checkpoint 2** re-checks the finished video, title, thumbnail and description against the same rules, plus the AI-use declaration.
-- **Creation log per video:** keep script drafts, the source list and approval notes from both checkpoints, as evidence of human authorship for YPP review or appeals.
+- **No approval stops:** the creator removed Checkpoints 1 and 2 on 6 Dec 2026 to move toward full automation. Claude runs every stage without waiting. The creator reviews along the way or at the end.
+- **The safety self-check** replaces Checkpoint 1 as the place where the rules are enforced:
+  - every fact sourced
+  - no accusations
+  - no off-limits topics
+  - both sides shown
+  - writing rules followed
+
+  It's written in the episode's `review.md`, and the voice script won't run until it's ticked. Sensitive material (deaths, accidents, legal cases, named companies or people) gets a second, independent check.
+- **The upload package** (titles, thumbnails, descriptions, settings) is checked against the same rules, plus the AI-use declaration.
+- **Publishing stays with the creator,** Private first.
+- **Creation log per video:** keep the research, script drafts, the self-check and the creator's review notes, as evidence of human involvement for YPP review or appeals. The E04 and E02 review sheets keep their old checkpoint names.
 - **Video engine (decided 30 Nov 2026):** Phase 1 pilot uses the ReachMora 2D long-form skill (local copy in `tools/reachmora/`, not in Git; Kilonova changes in `tools/kilonova-engine/`). Limits: **16:9 only**, and it **needs a voiceover file** as input. **From Phase 2, the engine moves to Remotion**, starting with E04's three 9:16 Shorts.
 
 ---
@@ -170,13 +180,13 @@ Topic
 
 ### 8.3 Weekly production
 
-| Day | Work | Checkpoint |
+| Day | Work | Who |
 |---|---|---|
-| Mon | Topic + research | |
-| Tue | Script | Checkpoint 1 - creator approves |
-| Wed | Voiceover + video | |
-| Thu | Final review, thumbnail, cut 3 Shorts | Checkpoint 2 - creator approves |
-| Fri | Publish long video | |
+| Mon | Topic + research | Claude |
+| Tue | Script + safety self-check | Claude |
+| Wed | Voiceover + video | Claude (PC commands run by the creator until automated) |
+| Thu | Thumbnails, 3 Shorts, upload package | Claude |
+| Fri | Review + publish long video | Creator |
 
 ### 8.4 Scaling
 - Move to **2 long videos per week** only after **8 steady weeks** and a **mostly automated pipeline**.

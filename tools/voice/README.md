@@ -4,7 +4,7 @@ Production voiceover for Kilonova. `newt_voice_lab.ipynb` was the Colab lab wher
 
 - **Recipe:** `newt_voice.json`. Kokoro recipe C: 70% bm_george + 30% bm_fable, British, speed 0.9.
 - **Script:** `make_voiceover.py`. Reads an episode's (or a Short's) `script.txt` and writes `voice.wav` + `voice-report.txt` into the same folder (plus `timing.json` for a Short).
-- It refuses to run until that episode's `checkpoint-1-review.md` has the approval box ticked (CLAUDE.md, human checkpoint 1).
+- It refuses to run until that episode's `review.md` (or an older `checkpoint-1-review.md`) has `- [x] Safety check passed` ticked (CLAUDE.md, Workflow). Older approval lines also count.
 
 ## One-time setup (Windows 11, PowerShell, from the repo root)
 
@@ -27,7 +27,7 @@ The first run downloads the Kokoro model (~330 MB) from Hugging Face. A Windows 
 
 ## Make a Short's voice
 
-Each Short has its own folder with its own `script.txt` and approval file, e.g. `episodes/E04-wow-signal/shorts/S1/`:
+Each Short has its own folder with its own `script.txt` and `review.md` (safety check), e.g. `episodes/E04-wow-signal/shorts/S1/`:
 
 ```powershell
 tools\voice\.venv\Scripts\python tools\voice\make_voiceover.py episodes\E04-wow-signal\shorts\S1

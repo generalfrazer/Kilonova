@@ -1,6 +1,6 @@
 # E02 · Concorde: Checkpoint 1 (script review)
 
-**Status:** waiting for the creator's approval. Voiceover and animation must not start until it's given (CLAUDE.md, human checkpoint 1).
+**Status:** APPROVED by the creator on 3 Dec 2026, 15:45 IST (VibeCode Guru chat). Voiceover may start (CLAUDE.md, human checkpoint 1).
 **Draft:** v2, 3 Dec 2026. v1 was 1,244 words (about 9 min) and was cut to fit 6–7 min. It dropped the Soviet Tu-144, the engines and the 1996 record crossing (all still in `research.md`).
 **Length:** 987 words, 4 silent chapter cards. Estimate: about 7:05 at E04's measured pace (1,018 words → 7:22). The real length gets measured after the Kokoro run. If it runs past about 7:15, cut "Did it make money?" (−13 s) first, then "Companies are designing new supersonic airliners, too. None has carried a passenger yet." (−5 s).
 **Engine copy:** `script.txt`, one paragraph per line, `# ` lines are silent chapter cards, numbers written as words. Kokoro reads that file. This sheet is the reading copy.
@@ -89,9 +89,31 @@ Each one uses only lines and facts from this script, stands on its own, gives a 
 
 1. **"This plane grew longer every time it flew."** Hook: the stretch. Answer: Mach 2 heats the skin to about 127 °C (260 °F), the metal expands by more than 10 cm (4 in), plus the hinged nose. F9–F10.
 2. **"Why planes don't fly supersonic over land."** Hook: "Planes have been able to fly faster than sound for decades. So why don't airliners, over land?" Answer: the boom is a carpet, not one bang; the 1973 FAA ban; NASA's X-59 "thump"; the FAA's 2026 proposal. Ends on the open question. F13–F14, F33–F34.
-3. **"Land before you took off."** Hook: "Leave London at five. Land in New York at three thirty, the same afternoon." Answer: Mach 2 and five time zones; why that stopped in 2003 (the airlines' stated reasons). F1, F4, F30.
+3. ~~"Land before you took off."~~ Dropped by the creator (3 Dec).
 
 Not a Short: the crash. It needs the full context and can't be fair or respectful in 50 seconds.
+
+## Shorts scripts v1 (3 Dec): waiting for the creator's OK
+
+Each one: hook in the first 2 seconds → a complete answer (no cliffhanger) → one line pointing to the full video. Built only from approved-script facts, at Newt's pace (about 145 words/min). Made in Remotion after Checkpoint 2, each with its own folder (`shorts/S1`, `shorts/S2`).
+
+**Short 1: "This plane grew longer every time it flew"** (125 words, ~54 s) `[F4, F9, F10]`
+This plane grew longer every time it flew. Then it shrank back as it came down.
+It's Concorde, the passenger jet that crossed the Atlantic at more than twice the speed of sound.
+At that speed, the air rushing over the plane heated its skin. The tip of the nose reached about one hundred and twenty-seven degrees Celsius, two hundred and sixty Fahrenheit.
+The metal expanded, and the whole plane stretched by more than ten centimeters, four inches.
+Its nose had a trick, too. Flying slowly, Concorde had to point its nose up, so high the pilots couldn't see the runway. So the nose had a hinge, and drooped down for takeoff and landing.
+Why Concorde stopped flying? The full story is on the channel.
+*Payoff: the viewer leaves knowing why a jet stretches at Mach 2, plus the droop nose.*
+
+**Short 2: "Why planes don't fly supersonic over land"** (134 words, ~57 s) `[F4, F13, F14, F15, F33, F34]`
+Concorde could fly at twice the speed of sound. Over the United States, it wasn't allowed to.
+The reason: noise. Faster than sound, the pressure waves a plane pushes ahead of it pile up into shock waves. On the ground, they hit as a sonic boom, like thunder.
+It's not one bang, but a carpet of noise, dozens of kilometers wide, dragged along for as long as the plane stays supersonic.
+So in nineteen seventy-three, America's aviation regulator, the FAA, banned civilian supersonic flight over land. Concorde saved its speed for the sea.
+In twenty twenty-six, NASA's X fifty-nine went supersonic, shaped to turn the boom into a soft thump. And the FAA proposed replacing the ban with a noise limit. It isn't final yet.
+The full story of Concorde is on the channel.
+*Payoff: what a sonic boom actually is, why the rule exists, and where it's heading, without predicting the outcome.*
 
 ## Visual plan (for the storyboard, after approval)
 
@@ -140,7 +162,8 @@ Listen for these in the first voice run:
 
 ## Approval (creation log)
 
-- [ ] Script approved as is
+- [x] Script approved as is (v2, 987 words)
 - [ ] Approved with these changes:
-- Shorts picked:
-- Approved by / date:
+- Shorts picked: 1 ("grew longer every time it flew") and 2 ("why planes don't fly supersonic over land"); 3 dropped. Creator, 3 Dec 2026, 15:45 IST.
+- Approved by / date: creator, 3 Dec 2026, 15:45 IST. Words: "i approve the script and choose shorts 1 and 2, drop 3"
+- [ ] Shorts scripts v1 (above) approved:

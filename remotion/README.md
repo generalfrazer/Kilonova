@@ -14,8 +14,8 @@ Remotion is free for individuals and teams of up to 3 people, commercial use inc
 
 | What | Where |
 |---|---|
-| A Short's words | `episodes/<ep>/shorts/S1/script.txt` (approved text only) |
-| Its approval | `episodes/<ep>/shorts/S1/checkpoint-1-review.md` (the voice script checks it) |
+| A Short's words | `episodes/<ep>/shorts/S1/script.txt` |
+| Its safety check | `episodes/<ep>/shorts/S1/review.md` with `- [x] Safety check passed` (the voice script checks it; E04 uses older `checkpoint-1-review.md` files) |
 | Its storyboard | `episodes/<ep>/shorts/S1/short.json` (see below) |
 | Voice + word timings | `voice.wav` + `timing.json` in the same folder, from `tools/voice/make_voiceover.py` (not in Git) |
 | Which Shorts exist | `remotion/src/shorts.json` |
@@ -37,7 +37,7 @@ npx remotion versions
 
 ## Every Short
 
-1. **Voice** (only after the script is approved), from the repo root:
+1. **Voice** (once the safety check is ticked), from the repo root:
    ```powershell
    tools\voice\.venv\Scripts\python tools\voice\make_voiceover.py episodes\E04-wow-signal\shorts\S1
    ```
@@ -80,13 +80,13 @@ If Kokoro's timings are ever missing, the ReachMora aligner writes the same `tim
 The rules from CLAUDE.md apply to every word on screen:
 - Charts use real data only.
 - Source tags name real sources from the research pack.
-- Stamps and labels add no claims that the approved script doesn't make.
+- Stamps and labels add no claims that the script doesn't make.
 
 ## Adding a Short
 
 1. Make the folder `episodes/<ep>/shorts/S1/` with:
-   - `script.txt` (the approved text)
-   - `checkpoint-1-review.md` with `- [x] Script approved: ...`
+   - `script.txt`
+   - `review.md` with `- [x] Safety check passed: ...`
    - `short.json`
 2. Add a line to `src/shorts.json`.
 

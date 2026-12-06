@@ -19,8 +19,9 @@ Writes
 
 A folder inside a "shorts" folder counts as a Short: shorter pauses and a 30-58 s target.
 
-Safety: refuses to run until <episode>/checkpoint-1-review.md has its script approval
-box ticked (CLAUDE.md, human checkpoint 1). --force skips that check.
+Safety: refuses to run until the episode's review.md (or an older checkpoint-1-review.md)
+records a passed safety self-check: "- [x] Safety check passed" (CLAUDE.md, Workflow).
+Older approval lines ("- [x] Script approved") also count. --force skips that check.
 """
 import argparse
 import json
@@ -58,11 +59,13 @@ def read_script(path):
 
 
 def is_approved(episode):
-    review = episode / "checkpoint-1-review.md"
-    if not review.exists():
-        return False
-    text = review.read_text(encoding="utf-8")
-    return bool(re.search(r"-\s*\[[xX]\]\s*(Script approved|Approved with)", text))
+    """True when the review file records a passed safety self-check (or an older approval)."""
+    for name in ("review.md", "checkpoint-1-review.md"):
+        review = episode / name
+        if review.exists() and re.search(r"-\s*\[[xX]\]\s*(Safety check passed|Script approved|Approved with)",
+                                         review.read_text(encoding="utf-8")):
+            return True
+    return False
 
 
 def apply_pronunciations(text, pron):
@@ -113,7 +116,7 @@ def main():
     ap.add_argument("episode", help="episode folder, e.g. episodes/E04-wow-signal")
     ap.add_argument("--recipe", default=str(DEFAULT_RECIPE), help="voice recipe JSON")
     ap.add_argument("--out", default=None, help="output WAV (default: <episode>/voice.wav)")
-    ap.add_argument("--force", action="store_true", help="skip the checkpoint-1 approval check")
+    ap.add_argument("--force", action="store_true", help="skip the safety self-check gate")
     ap.add_argument("--timings", action="store_true",
                     help="also write timing.json for a full episode (always written for a Short)")
     args = ap.parse_args()
@@ -123,8 +126,8 @@ def main():
     if not script.exists():
         sys.exit(f"STOP: no script.txt in {episode}")
     if not args.force and not is_approved(episode):
-        sys.exit("STOP: the script isn't approved yet. Tick the approval box in "
-                 "checkpoint-1-review.md first (CLAUDE.md, human checkpoint 1).")
+        sys.exit("STOP: no passed safety self-check for this script. It's recorded as "
+                 "'- [x] Safety check passed' in review.md (CLAUDE.md, Workflow).")
 
     recipe = json.loads(Path(args.recipe).read_text(encoding="utf-8"))
     mix, speed = recipe["mix"], float(recipe.get("speed", 1.0))

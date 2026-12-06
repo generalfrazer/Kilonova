@@ -20,73 +20,56 @@ Release order (brief §3.3, §8): the full video goes out first; the three Short
 | Visibility | **Private** until launch, then scheduled | Brief §8.1 |
 | Related video | The full E04 video, "Was It Aliens? The 72-Second Signal No One Has Explained" | Brief §3.2. Set it in YouTube Studio → Content → the Short → **Related video**, once the full video is uploaded. |
 | Captions | Already burned in. | |
+| Thumbnail | `S1/thumbnail.png`, `S2/thumbnail.png`, `S3/thumbnail.png` (1080 × 1920, made 5 Dec) | Uploading your own Shorts thumbnail is for YouTube Partner Program channels. Until Kilonova is in it, pick a frame instead (the opening frames work well). |
 
-Links in Shorts descriptions aren't clickable on YouTube, so the source lines are there as a record (rule 2). The clickable path to the full video is the Related video.
+**Updated 6 Dec 2026 to the new Shorts packaging rule** (CLAUDE.md): short catchy titles, a very brief description with one line of sources by name, and a thumbnail for each Short. Full source links stay in the main video's description. The clickable path to the full video is the Related video.
 
 ---
 
 ## S1: "6EQUJ5 isn't a message"
 
-**Title:** 6EQUJ5 Isn't a Message. Here's What It Means
+**Title:** 6EQUJ5 Isn't a Message
+
+**Thumbnail:** `S1/thumbnail.png`
 
 **Description:**
 ```
-The most famous printout in the search for alien life isn't a message. Here's how to read 6EQUJ5, the "Wow!" signal from 1977.
+The most famous printout in the search for alien life isn't a message. Here's how to read it.
 
-Full story: "Was It Aliens? The 72-Second Signal No One Has Explained" on Kilonova.
-
-Sources
-NPR, "Aliens Found In Ohio? The 'Wow!' Signal" (2010): https://www.npr.org/blogs/krulwich/2010/05/28/126510251/aliens-found-in-ohio-the-wow-signal
-Wikipedia, "Wow! signal": https://en.wikipedia.org/wiki/Wow!_signal
-Universe Today, "35 Years Later, the 'Wow!' Signal Still Tantalizes": https://www.universetoday.com/93754/35-years-later-the-wow-signal-still-tantalizes/
-Méndez et al., "Arecibo Wow! II" (2025 preprint): https://arxiv.org/abs/2508.10657
-Big Ear Radio Observatory: https://bigear.org/
-
-Newt's voice is synthetic (an AI text-to-speech voice) and the animation is drawn in code. Researched and written with AI assistance, checked and approved by a human.
+Sources: NPR (2010), Big Ear Radio Observatory, Wikipedia
+AI voice, human-checked.
 
 #Shorts #WowSignal #Space #SETI
 ```
 
 ## S2: "The frequency we keep quiet"
 
-**Title:** The One Radio Frequency We Keep Quiet On Purpose
+**Title:** The Frequency We Keep Quiet
+
+**Thumbnail:** `S2/thumbnail.png`
 
 **Description:**
 ```
-1,420 megahertz is hydrogen's own radio frequency, and it's kept quiet for astronomers. In 1977 a telescope heard a signal right next to it. What made it? Nobody knows yet.
+Hydrogen's own radio frequency is kept quiet for astronomers. In 1977, a telescope heard a signal right next to it.
 
-Full story, with all four ideas side by side: "Was It Aliens? The 72-Second Signal No One Has Explained" on Kilonova.
-
-Sources
-SETI League, on the hydrogen line: https://setileague.org/askdr/hydrogen.htm
-arXiv 2411.09790 (2024): https://arxiv.org/abs/2411.09790
-Cocconi & Morrison, Nature (1959), via Linda Hall Library: https://lindahall.org/about/news/scientist-of-the-day/giuseppe-cocconi
-Méndez et al., "Arecibo Wow! I" (2024 preprint): https://arxiv.org/abs/2408.08513
-National Geographic (30 Jun 2026): https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery
-
-Newt's voice is synthetic (an AI text-to-speech voice) and the animation is drawn in code. Researched and written with AI assistance, checked and approved by a human.
+Sources: SETI League, Cocconi & Morrison (Nature, 1959), Méndez et al. (2024)
+AI voice, human-checked.
 
 #Shorts #WowSignal #Space #SETI
 ```
 
 ## S3: "Torn down for a golf course"
 
-**Title:** The Wow! Signal's Telescope Was Torn Down for a Golf Course
+**Title:** Torn Down for a Golf Course
+
+**Thumbnail:** `S3/thumbnail.png`
 
 **Description:**
 ```
-Big Ear, the Ohio radio telescope behind the famous 1977 "Wow!" signal, was demolished in 1998. Its land went to a golf course and new homes. The printout survived.
+The telescope behind the Wow! signal was demolished in 1998. The printout survived.
 
-Full story: "Was It Aliens? The 72-Second Signal No One Has Explained" on Kilonova.
-
-Sources
-Big Ear Radio Observatory: https://bigear.org/
-Delaware Gazette, via Big Ear Radio Observatory: https://bigear.org/flatdown.htm
-NPR, "Aliens Found In Ohio? The 'Wow!' Signal" (2010): https://www.npr.org/blogs/krulwich/2010/05/28/126510251/aliens-found-in-ohio-the-wow-signal
-The Planetary Society, review of "The Elusive Wow": https://www.planetary.org/articles/3346
-Wikipedia, "Wow! signal": https://en.wikipedia.org/wiki/Wow!_signal
-
-Newt's voice is synthetic (an AI text-to-speech voice) and the animation is drawn in code. Researched and written with AI assistance, checked and approved by a human.
+Sources: Big Ear Radio Observatory, The Planetary Society
+AI voice, human-checked.
 
 #Shorts #WowSignal #Space #SETI
 ```
@@ -94,7 +77,7 @@ Newt's voice is synthetic (an AI text-to-speech voice) and the animation is draw
 ---
 
 Rule checks:
-- Titles only repeat claims from the approved scripts (rule 7: no shock claims, no "aliens found").
+- Titles only repeat claims from the scripts (rule 7: no shock claims, no "aliens found").
 - Every source is from `../research.md`.
 - No logos (rule 12).
 
