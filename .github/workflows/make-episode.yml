@@ -1,0 +1,119 @@
+name: Make episode
+
+# Makes an episode's voice, full video and Shorts on GitHub's machines.
+# Starts by itself when a script or storyboard is pushed to main, or from the
+# Actions tab with "Run workflow". Results go to a DRAFT release, which only
+# people who can edit this repo can see. Nothing is ever uploaded or published.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name, e.g. E02-concorde"
+        required: true
+        default: "E02-concorde"
+      res:
+        description: "Full video quality (720 is a faster draft)"
+        type: choice
+        options: ["1080", "720"]
+        default: "1080"
+  push:
+    branches: [main]
+    paths:
+      - "episodes/**/script.txt"
+      - "episodes/**/story.json"
+      - "episodes/**/short.json"
+      - "episodes/**/pronunciations.json"
+
+permissions:
+  contents: read
+
+jobs:
+  pick:
+    runs-on: ubuntu-24.04
+    outputs:
+      episodes: ${{ steps.list.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: list
+        env:
+          ASKED: ${{ inputs.episode }}
+          BEFORE: ${{ github.event.before }}
+        run: python3 tools/cloud/changed_episodes.py >> "$GITHUB_OUTPUT"
+
+  make:
+    needs: pick
+    if: needs.pick.outputs.episodes != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    permissions:
+      contents: write   # needed only to save the draft release
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        episode: ${{ fromJSON(needs.pick.outputs.episodes) }}
+    concurrency:
+      group: make-${{ matrix.episode }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+
+      - name: Restore voice and speech models
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/models
+          key: models-v1
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libfontconfig1
+          pipx install uv
+          uv venv --seed --python 3.12 "$RUNNER_TEMP/voice"
+          uv pip install --python "$RUNNER_TEMP/voice/bin/python" --torch-backend cpu -r tools/cloud/requirements-voice.txt
+          uv venv --seed --python 3.12 "$RUNNER_TEMP/video"
+          uv pip install --python "$RUNNER_TEMP/video/bin/python" -r tools/cloud/requirements-video.txt
+
+      - name: Get the speech model
+        run: |
+          NAME=sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8
+          if [ ! -f "$HOME/models/$NAME/encoder.int8.onnx" ]; then
+            mkdir -p "$HOME/models" && cd "$HOME/models"
+            curl -fsSL --retry 4 -o model.tar.bz2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$NAME.tar.bz2"
+            tar xjf model.tar.bz2 && rm model.tar.bz2
+          fi
+
+      - name: Make the episode
+        env:
+          EPISODE: ${{ matrix.episode }}
+          RES: ${{ inputs.res || '1080' }}
+        run: |
+          export VOICE_PYTHON="$RUNNER_TEMP/voice/bin/python" VIDEO_PYTHON="$RUNNER_TEMP/video/bin/python"
+          python3 tools/cloud/make_episode.py "$EPISODE"
+
+      - name: Save the results as a draft release
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EPISODE: ${{ matrix.episode }}
+          TAG: ${{ matrix.episode }}-run${{ github.run_number }}-${{ github.run_attempt }}
+        run: |
+          [ -f cloud-out/summary.md ] || { echo "Nothing was made."; exit 0; }
+          cat cloud-out/summary.md >> "$GITHUB_STEP_SUMMARY"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --title "$EPISODE (run $GITHUB_RUN_NUMBER)" \
+            --notes-file cloud-out/summary.md
+          find cloud-out -type f ! -name summary.md -print0 | xargs -0 -r gh release upload "$TAG" --repo "$GITHUB_REPOSITORY"

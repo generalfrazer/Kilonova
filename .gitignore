@@ -19,3 +19,6 @@ episodes/_engine-test/
 
 # Python bytecode caches
 __pycache__/
+
+# Cloud pipeline output folder
+cloud-out/
