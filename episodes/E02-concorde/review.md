@@ -1,6 +1,6 @@
 # E02 · Concorde: storyboard notes and safety self-check
 
-Script: `script.txt`, v3 of 23 Dec 2026. The creator approved v2 on 3 Dec 2026 (log in `checkpoint-1-review.md`) and the voice of v2 on 23 Dec 2026 ("Voice is good"). The v3 lines below were changed after that by the safety check, and the creator hasn't heard them yet. Storyboard: `story.json` (53 shots).
+Script: `script.txt`, v3 of 23 Dec 2026. The creator approved v2 on 3 Dec 2026 (log in `checkpoint-1-review.md`) and the voice of v2 on 23 Dec 2026 ("Voice is good"). The v3 lines below were changed after that by the safety check. The creator then approved the finished v3 videos the same day (below). Storyboard: `story.json` (53 shots).
 
 ## Safety self-check (23 Dec 2026)
 
@@ -29,5 +29,9 @@ A second reviewer who hadn't seen the drafting checked every line. Changes from 
 | S2 "It isn't final yet." | Shown on screen as "A proposal, not a rule (as of 2026)" | Would go out of date (F40) |
 
 - [x] Safety check passed: self-check plus an independent second check, 23 Dec 2026 (script v3, storyboard, both Shorts, upload package).
+
+## Creator's review
+
+Creator, 23 Dec 2026, after watching the finished video and both Shorts (v3 script, GitHub run 2): "I checked the videos out they are good to go".
 
 Before publishing: check whether the US rule has changed (F34, F40).

@@ -17,6 +17,12 @@ GitHub → **Releases** → the newest **Draft**. Only people who can edit this 
 
 Each draft holds the videos, voices, word timings, contact sheets and a summary with any warnings.
 
+If the episode has `thumbnail.json` files and an `upload-package.md`, the draft also holds the thumbnails and the package with the real chapter times filled in.
+
+## Checking an episode before pushing
+
+`python tools/cloud/check_episode.py E03-antikythera` checks lengths, cues, the safety tick and credits, and draws contact sheets into `cloud-out/check/`. The full recipe is in `docs/episode-loop.md`.
+
 ## Pausing
 
 Actions → Make episode → **⋯** → **Disable workflow**. Enable it the same way.

@@ -9,6 +9,8 @@ What it makes depends on what is in episodes/<episode>/:
     script.txt + story.json             -> also the full video
     shorts/S*/script.txt                -> that Short's voice + word timings
     shorts/S*/script.txt + short.json   -> also that Short's video (it must be in remotion/src/shorts.json)
+    thumbnail.json (episode or Short)   -> that thumbnail
+    upload-package.md                   -> copied, with {{CHAPTERS}} replaced by the real chapter times
 
 The voice script still refuses any script without a passed safety check.
 Finished files are gathered in cloud-out/, with a plain-English summary.md.
@@ -100,9 +102,20 @@ def engine(command, ep, *extra):
     return run([VIDEO_PY, "-m", "engine", command, ep, *extra], cwd=ENGINE, capture=True)
 
 
+def make_thumbnails(ep, label):
+    specs = [(ep / "thumbnail.json", label)] + [(p, f"{label}-{p.parent.name}") for p in sorted(ep.glob("shorts/*/thumbnail.json"))]
+    specs = [(p, name) for p, name in specs if p.exists()]
+    if specs:
+        run([VIDEO_PY, "tools/cloud/thumbnails.py", ep.name])
+        for p, name in specs:
+            keep(p.with_suffix(".png"), f"{name}-thumbnail.png")
+        note(f"{label} thumbnails: {len(specs)} drawn")
+
+
 def make_full_video(ep, label):
     run([sys.executable, "tools/cloud/fetch_engine.py"], tries=3)
     run([VIDEO_PY, "tools/kilonova-engine/apply.py"])
+    make_thumbnails(ep, label)
     if not (os.environ.get("REUSE_VOICE") and (ep / "timing.json").exists()):
         out = engine("align", ep)
         if "method=fallback" in out:
@@ -126,6 +139,11 @@ def make_full_video(ep, label):
                                 for k, n in names.items() if n and k in starts]
     if len(chapters) > 1:
         note(f"{label} chapters for the description: " + " | ".join(chapters))
+    package = ep / "upload-package.md"
+    if package.exists():
+        OUT.mkdir(exist_ok=True)
+        (OUT / f"{label}-upload-package.md").write_text(
+            package.read_text(encoding="utf-8").replace("{{CHAPTERS}}", "\n".join(chapters)), encoding="utf-8")
     engine("stills", ep)
     for sheet in sorted((ep / "work").glob("sheet_*.jpg")):
         keep(sheet, f"{label}-{sheet.name}")

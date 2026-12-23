@@ -1,0 +1,52 @@
+{
+ "lines": [
+  [
+   "WHY DID",
+   "white"
+  ],
+  [
+   "IT STOP?",
+   "beam"
+  ]
+ ],
+ "note": "Twice the speed of sound. Retired in 2003.",
+ "back": [
+  {
+   "line": [
+    1225,
+    470,
+    -74,
+    -280
+   ],
+   "w": 14,
+   "color": "beam",
+   "a": 210
+  },
+  {
+   "line": [
+    1225,
+    470,
+    -74,
+    1220
+   ],
+   "w": 14,
+   "color": "beam",
+   "a": 210
+  },
+  {
+   "jet": "side",
+   "x": 790,
+   "y": 462,
+   "s": 0.82,
+   "heat": 1
+  }
+ ],
+ "front": [
+  {
+   "newt": "curious",
+   "x": 1130,
+   "y": 140,
+   "s": 0.72
+  }
+ ]
+}
