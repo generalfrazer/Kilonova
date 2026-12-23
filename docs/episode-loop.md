@@ -12,9 +12,10 @@ This is the whole recipe. Follow it in order, without stopping for approval. The
 ## 0. Should I make one now?
 
 1. Get the latest `main` of `github.com/generalfrazer/Kilonova`.
-2. Open `docs/episodes.md`. If 4 episodes are `ready`, stop and tell the creator the buffer is full.
-3. If there's a `work/...` branch, or an episode is `writing` or `rendering`, finish that one from where it stopped. Otherwise take the first `queued` one.
-4. If fewer than 3 are `queued` afterward, add new ideas that pass every safety rule, alternating headline (H) and evergreen (E) stories, and list them in your message to the creator.
+2. Open `docs/episodes.md`. If an episode is `rendering`, do section 9 for it first. That only takes a few minutes, so then carry on with the steps below in the same run.
+3. If 4 episodes are `ready`, stop and tell the creator the buffer is full.
+4. Pick the episode. If one that `main`'s board shows as `queued` or `writing` has a `work/...` branch, finish it from where it stopped. Otherwise take the first `queued` one. Ignore the `work/...` branch of an episode that `main` shows as `rendering`, `ready` or `published`: that work is finished and the branch is a leftover.
+5. If fewer than 3 are `queued` afterward, add new ideas that pass every safety rule, alternating headline (H) and evergreen (E) stories, and list them in your message to the creator.
 
 ## 1. Research → `research.md`
 
@@ -69,7 +70,7 @@ Copy the layout of `episodes/E02-concorde/upload-package.md`: titles, descriptio
 1. `python tools/cloud/check_episode.py <folder>`. Fix every PROBLEM.
 2. **Look at every picture** in `cloud-out/check/`: overlapping or cut-off words, empty shots, anything the script doesn't support. Fix and repeat.
 3. On the board, set the episode to `rendering`.
-4. Merge the work branch into `main` as one commit, push `main`, then delete the work branch:
+4. Merge the work branch into `main` as one commit, push `main`, then delete the work branch. If you aren't allowed to delete it, leave it: it's harmless, and the creator doesn't need to do anything about it.
    - Use the creator's own Git name and email, as in `git log -1`. No co-author lines, "generated with" lines, session links or AI names, in any commit (CLAUDE.md, Authorship). Check with `git log -1 --format=full` before pushing.
    - Only touch the episode's own folder, `remotion/src/shorts.json`, `docs/episodes.md`, and new drawing code if the story needed it. Never force-push, and never change the safety rules, the voice or the workflow.
    - The push starts the voice, video, Shorts and thumbnails on GitHub (about 30 minutes).
