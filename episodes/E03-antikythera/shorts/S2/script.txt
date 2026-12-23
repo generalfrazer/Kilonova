@@ -1,7 +1,7 @@
-How do you make a wheel speed up and slow down, when the wheel driving it turns steadily?
-About two thousand years ago, someone in the Greek world found a way.
+How do you make a wheel speed up and slow down, when its driver turns steadily?
+About two thousand years ago, someone in the Greek world built a machine that did it.
 Seen from Earth, the Moon doesn't move at a steady pace. It goes a little faster, then a little slower.
 The Antikythera mechanism, an ancient bronze machine, copied that. One gear carries a small pin. The pin sits in a slot on a second gear. And the two gears turn around slightly different centers.
 The pin slides along the slot. So the second gear speeds up, then slows down, like the Moon.
-No motor. No electronics. Just a pin, a slot and a handle.
+No motor. No electronics. Just a pin, a slot and a turning hand.
 What was this machine built to do? The full story is on the channel.

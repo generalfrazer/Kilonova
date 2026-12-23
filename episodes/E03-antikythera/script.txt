@@ -1,44 +1,44 @@
-In a museum in Athens, there's a machine that was built to predict eclipses. It's made of bronze. And it's about two thousand years old.
-It's called the Antikythera mechanism, after the Greek island where it was found. It had gears, dials and a handle, and it packed the sky into a box.
-I'm Newt. I'm a neutron star, so I know a little about spinning. Let's turn the handle, see what each dial did, and ask what the whole thing was for.
+In a museum in Athens, there's a machine that could work out when eclipses were possible. It's made of bronze. And it's about two thousand years old.
+It's called the Antikythera mechanism, after the Greek island where it was found. It had gears and dials, probably turned by hand, and it packed the sky into a box.
+I'm Newt. I'm a neutron star, so I know a little about spinning. Let's turn the handle, see what each dial did, and ask what it was all for.
 # The Lump in the Museum
-In nineteen hundred, sponge divers sheltering near Antikythera found an ancient shipwreck, about forty-five meters down. That's roughly one hundred and fifty feet.
-With help from the Greek navy, they brought up statues, glass, jewelry and coins. They also brought up some corroded scraps of bronze that nobody could identify.
-Then, in May nineteen hundred and two, a visitor to the museum, Spyridon Stais, noticed something in those scraps. He could see gear wheels, and Greek letters.
-A gear is a wheel with teeth. When one turns, it pushes the next. Choose the number of teeth carefully, and you control exactly how fast each wheel goes.
-That's the secret of this machine. Its gears do arithmetic.
-Today it's in eighty-two fragments. Researchers think only about a third of it survives, including thirty bronze gears.
-So how do you read a machine you can't open? You look through it.
-In two thousand and five, a team brought an eight-ton X-ray machine to the museum. It worked like a hospital CT scanner, taking X-rays from many angles to build a picture in three dimensions.
+In nineteen hundred, sponge divers sheltering near Antikythera found an ancient shipwreck, about forty-five meters down, or one hundred and fifty feet.
+With help from the Greek navy, they brought up statues, glassware and other treasures. They also brought up corroded scraps of bronze that nobody had identified.
+Then, in May nineteen hundred and two, a visitor to the museum in Athens, Spyridon Stais, noticed something in them: gear wheels, and Greek letters.
+A gear is a wheel with teeth. When one turns, it pushes the next. Choose the number of teeth, and you control how fast each wheel goes.
+That's the secret of this machine: its gears do arithmetic.
+Today it's in eighty-two fragments. Only about a third of it is thought to survive, including thirty bronze gears.
+So how do you read a machine you can't open?
+In two thousand and five, a team brought an eight-ton X-ray machine to the museum. It worked like a hospital CT scanner, taking X-rays from many angles to build a three-dimensional picture.
 Inside the corrosion, they could see gears, and Greek text that had been hidden for two thousand years.
 # Turn the Handle
-Picture it whole. A box about as tall as a sheet of paper, with a dial on the front, two big spiral dials on the back, and a handle on the side.
+Picture a box a little taller than a sheet of paper, with a dial on the front, two big spiral dials on the back and, researchers think, a handle on the side.
 Turn the handle, and you're moving time.
 On the front, pointers move around two rings. One is a calendar. The other is the zodiac, the band of sky the Sun travels through. They show where the Sun and the Moon should be.
 But the Moon is awkward. Seen from Earth, it speeds up and slows down as it goes around.
-So the maker did something clever. One gear carries a small pin. The pin sits in a slot on a second gear, and the two gears turn around slightly different centers. As the pin slides, the second gear speeds up and slows down. Just like the Moon.
-Now look at the back. The upper spiral is a calendar covering nineteen years. That's almost exactly two hundred and thirty-five cycles of the Moon, so after nineteen years, the Moon's phases fall on the same dates again.
+The maker's answer was clever. One gear carries a small pin. The pin sits in a slot on a second gear, and the two gears turn around slightly different centers. As the pin slides, the second gear speeds up and slows down. Just like the Moon.
+Now look at the back. The upper spiral is a calendar covering nineteen years. That's almost exactly two hundred and thirty-five cycles of the Moon, so after nineteen years, its phases fall on the same dates again.
 Near it, a small dial follows a four-year cycle of athletic games, including the ones at Olympia. It's an ancient calculator with a sports calendar.
 # Predicting the Dark
 The lower spiral is the eclipse dial.
-Ancient astronomers in Babylon had noticed a pattern. Eclipses tend to repeat after two hundred and twenty-three cycles of the Moon, a little over eighteen years.
+Astronomers in ancient Babylon had noticed that eclipses tend to repeat after two hundred and twenty-three cycles of the Moon, a little over eighteen years.
 To follow that pattern, the machine has one large gear. It's damaged, but researchers worked out that it had two hundred and twenty-three teeth. The pointer travels around a spiral, one space for each month.
 Some spaces are marked with tiny symbols. One letter means the Moon may go dark. Another means the Sun may. There's even an hour of the day.
-It couldn't promise an eclipse you would see. It showed when one was possible. And the times it gave could be hours out.
+It couldn't promise an eclipse you would see. It showed when one was possible. And the times it gave could be off by hours.
 # The Missing Pieces
-What about the planets? The text on the machine names the five the Greeks knew. But no gears that clearly drove them have been found.
+What about the planets? The damaged text appears to name all five the Greeks knew. But no gears that clearly drove them have been found.
 In twenty twenty-one, a team at University College London published a design with rings for the Sun, the Moon and all five planets. They say it fits the evidence. In twenty twenty-six, another team argued the front showed only the Sun and the Moon.
-Even the calendar ring is debated. It was long read as a year of three hundred and sixty-five days. But in twenty twenty-four, researchers in Glasgow studied the holes beneath it, and found three hundred and fifty-four or three hundred and fifty-five was far more likely. That's a year counted by the Moon.
-When was it made? Its eclipse dial fits a cycle starting in two hundred and five BC. But a start date isn't a birthday, and some experts think the machine is younger. The ship that carried it probably sank around sixty BC.
-And did it work well? In twenty twenty-five, two researchers in Argentina shared a computer simulation, using gear errors measured from the fragments. In it, gears could jam or slip apart.
-But they added a caution. After two thousand years of corrosion, the errors we measure today may be bigger than the ones it started with.
+Even the calendar ring is still debated. It was long read as three hundred and sixty-five days. But in twenty twenty-four, researchers in Glasgow studied the holes beneath it, and calculated that three hundred and fifty-four or three hundred and fifty-five was far more likely. That would fit a year counted by the Moon.
+When was it made? Its eclipse dial fits a cycle starting in two hundred and five BC. But a start date isn't a birthday, and some experts think the machine may be younger. The ship that carried it probably sank around sixty BC.
+And did it work well? In twenty twenty-five, two researchers in Argentina shared an early study, not yet checked by other experts. In their computer simulation, using errors measured from the fragments, the gears tended to jam or slip apart.
+But they caution that after two thousand years of corrosion, those errors may be bigger than the ones it started with.
 # What Was It For?
 So what was it built to do?
-Early on, some thought it helped sailors navigate. That idea was dropped.
+Early on, some thought it helped sailors navigate. That idea has been dropped.
 The best clue may be the writing. When the hidden text was published in twenty sixteen, one of the researchers said it was less like a manual, and more like a long label in a museum.
-The historian Alexander Jones has argued that it was for teaching, a way to show people how the sky works. Others have suggested astrology, reading fortunes from the sky. Nobody has found a note from its maker.
+The historian Alexander Jones has argued that it was for teaching, a way to show people how the sky works. Others see hints of astrology, reading fortunes from the sky. Nobody has found a note from its maker.
 It may not have been the only one. The Roman writer Cicero described a bronze device by Archimedes that showed the movements of the Sun, the Moon and five planets.
-That one has never been found. Bronze was often melted down and used again. This machine may have survived because it sank.
-So here's what we know. About two thousand years ago, someone turned the patterns of the sky into numbers, and the numbers into teeth on a wheel.
+No trace of that one is known. Bronze was often melted down and used again. This machine may have survived because it sank.
+Over two thousand years ago, someone turned the patterns of the sky into numbers, and the numbers into teeth on a wheel.
 Turn the handle forward, and you could look into the future. Not by magic. By counting.
 If you like stories like this, subscribe. Next time, two video tapes, one living room, and how a format war was decided.
