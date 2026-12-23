@@ -1,0 +1,115 @@
+{
+  "id": "E03-S1",
+  "title": "Why This Ancient Gear Had 223 Teeth",
+  "fullVideo": "What Was the Antikythera Mechanism For? A 2,000-Year-Old Machine",
+  "tail": 2.0,
+  "captionDisplay": [
+    [
+      "two hundred and twenty-three",
+      "223"
+    ],
+    [
+      "eighteen years",
+      "18 years"
+    ]
+  ],
+  "newt": [
+    {
+      "at": "@start",
+      "expr": "curious"
+    },
+    {
+      "at": "It's from",
+      "expr": "pointing"
+    },
+    {
+      "at": "The gear is damaged",
+      "expr": "thinking"
+    },
+    {
+      "at": "Astronomers in",
+      "expr": "insight"
+    },
+    {
+      "at": "So the maker",
+      "expr": "pointing"
+    },
+    {
+      "at": "Symbols marked",
+      "expr": "insight"
+    },
+    {
+      "at": "It couldn't",
+      "expr": "calm"
+    },
+    {
+      "at": "The full story",
+      "expr": "insight",
+      "place": "hero"
+    }
+  ],
+  "visuals": [
+    {
+      "at": "@start",
+      "type": "gearwheel",
+      "label": "teeth, probably"
+    },
+    {
+      "at": "It's from",
+      "type": "bigtext",
+      "kicker": "THE ANTIKYTHERA MECHANISM",
+      "text": "2,000 years old",
+      "sub": "A Greek machine of bronze gears",
+      "subAt": "Greek"
+    },
+    {
+      "at": "The gear is damaged",
+      "type": "gearwheel",
+      "countAt": "worked out",
+      "label": "teeth"
+    },
+    {
+      "at": "Astronomers in",
+      "type": "cycle",
+      "againAt": "tend to repeat",
+      "yearsAt": "That's a little"
+    },
+    {
+      "at": "So the maker",
+      "type": "eclipsedial",
+      "goAt": "Turn the handle",
+      "marksAt": "Symbols marked",
+      "note": "Eclipse possible",
+      "noteAt": "eclipse was possible"
+    },
+    {
+      "at": "It couldn't",
+      "type": "bigtext",
+      "kicker": "NOT A PROMISE",
+      "text": "Which months to watch",
+      "sub": "Some eclipses happen out of sight",
+      "subAt": "watch"
+    },
+    {
+      "at": "The full story",
+      "type": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "at": "researchers worked",
+      "text": "Freeth et al., Nature, 2006",
+      "seconds": 4
+    },
+    {
+      "at": "Astronomers in",
+      "text": "Scientific American, 2009",
+      "seconds": 5
+    },
+    {
+      "at": "Symbols marked",
+      "text": "Freeth, PLOS ONE, 2014",
+      "seconds": 5
+    }
+  ]
+}

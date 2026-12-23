@@ -1,0 +1,42 @@
+{
+ "lines": [
+  [
+   "WHAT WAS",
+   "white"
+  ],
+  [
+   "THIS FOR?",
+   "beam"
+  ]
+ ],
+ "note": "A 2,000-year-old machine from a shipwreck.",
+ "max_width": 720,
+ "back": [
+  {
+   "icon": "gear",
+   "x": 930,
+   "y": 360,
+   "s": 2.0
+  },
+  {
+   "icon": "gear",
+   "x": 1190,
+   "y": 150,
+   "s": 0.85
+  },
+  {
+   "icon": "scrap",
+   "x": 560,
+   "y": 470,
+   "s": 1.05
+  }
+ ],
+ "front": [
+  {
+   "newt": "curious",
+   "x": 1130,
+   "y": 575,
+   "s": 0.75
+  }
+ ]
+}

@@ -19,7 +19,6 @@ But the Moon is awkward. Seen from Earth, it speeds up and slows down as it goes
 The maker's answer was clever. One gear carries a small pin. The pin sits in a slot on a second gear, and the two gears turn around slightly different centers. As the pin slides, the second gear speeds up and slows down. Just like the Moon.
 Now look at the back. The upper spiral is a calendar covering nineteen years. That's almost exactly two hundred and thirty-five cycles of the Moon, so after nineteen years, its phases fall on the same dates again.
 Near it, a small dial follows a four-year cycle of athletic games, including the ones at Olympia. It's an ancient calculator with a sports calendar.
-# Predicting the Dark
 The lower spiral is the eclipse dial.
 Astronomers in ancient Babylon had noticed that eclipses tend to repeat after two hundred and twenty-three cycles of the Moon, a little over eighteen years.
 To follow that pattern, the machine has one large gear. It's damaged, but researchers worked out that it had two hundred and twenty-three teeth. The pointer travels around a spiral, one space for each month.

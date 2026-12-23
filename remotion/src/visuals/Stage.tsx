@@ -9,6 +9,7 @@ import {EndCard} from './EndCard';
 import {Boom, Carpet, Jet, Ocean} from './Flight';
 import {Freq} from './Freq';
 import {Ideas} from './Ideas';
+import {Cycle, EclipseDial, GearWheel, MoonPace, PinSlot} from './Mechanism';
 import {Printout} from './Printout';
 import {Scale} from './Scale';
 import {Telescope} from './Telescope';
@@ -27,6 +28,11 @@ export const VISUALS: Record<string, React.FC<VisualProps>> = {
 	boom: Boom,
 	carpet: Carpet,
 	ocean: Ocean,
+	gearwheel: GearWheel,
+	eclipsedial: EclipseDial,
+	cycle: Cycle,
+	pinslot: PinSlot,
+	moonpace: MoonPace,
 	endcard: EndCard,
 };
 

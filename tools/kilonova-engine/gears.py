@@ -22,7 +22,7 @@ moon       the Moon's changing speed around Earth           slow_at
 pinslot    a pin in a slot, two centers (real geometry)     pin_at, slot_at, center_at
 spiral     a spiral dial                                    turns, cells, eclipses: true, go_at, center: true, x
 games      the four-year games dial                         olympia_at
-saros      eclipse, 223 moons, eclipse                      again_at, years_at
+saros      eclipse, 223 moons, eclipse                      again_at, years_at, body: moon, text, sub
 wheel      the damaged 223-tooth gear                       count_at
 glyph      month cells with eclipse signs                   moon_at, sun_at, hour_at
 sky        an eclipse over the horizon                      dark_at, cloud_at
@@ -33,7 +33,7 @@ sphere     a bronze model of the sky                        planets_at
 melt       bronze melted down                               pour_at
 starwheel  stars turning into the teeth of a gear           gear_at
 
-New icons for icon/counter/props: gear, scrap, jar, statue, ring, coins2, boat, handle, zodiac, darksun, tape, tv.
+New icons for icon/counter/props: gear, gear223, scrap, jar, statue, ring, coins2, boat, handle, zodiac, darksun, tape, tv.
 """
 import math
 import random
@@ -182,7 +182,8 @@ def dial(c, x, y, r, cal=1.0, zod=1.0, holes=0, holes_k=0.0):
     circ(c, x, y, r, BRIGHT, LW * 1.3)
     ro, rm, ri = r - 12, r * .82, r * .63
     if holes and holes_k > 0:
-        for i in range(int(holes * holes_k)): q = -math.pi / 2 + TAU * i / holes; c.drawCircle(x + (r * .905) * math.cos(q), y + (r * .905) * math.sin(q), 2.7 * r / 400 + .6, fp(INK))
+        p = skia.Path(); p.addCircle(x, y, r - 7); p.addCircle(x, y, rm); p.setFillType(skia.PathFillType.kEvenOdd); c.drawPath(p, fp(DEEP))
+        for i in range(int(holes * holes_k)): q = -math.pi / 2 + TAU * i / holes; c.drawCircle(x + (r * .905) * math.cos(q), y + (r * .905) * math.sin(q), 2.9 * r / 400, fp(BONE))
     else:
         for i in range(120): q = TAU * i / 120; k = .5 if i % 10 else 1; line(c, x + ro * math.cos(q), y + ro * math.sin(q), x + (ro - (ro - rm) * k) * math.cos(q), y + (ro - (ro - rm) * k) * math.sin(q), 3 if i % 10 else 5, DEEP, 255 * cal)
     c.drawCircle(x, y, rm, ink(LW, DEEP, 255 * max(cal, .25)))
@@ -247,7 +248,7 @@ def _ic_tv(c, t, o):
 def _ic_zodiac(c, t, o): dial(c, 0, 0, 150, .6, 1.0)
 
 
-ICONS.update(gear=lambda c, t, o: gear(c, 0, 0, 145, 24, t * .5), scrap=lambda c, t, o: lump(c, 0, 0, .7), jar=_ic_jar, statue=_ic_statue, ring=_ic_ring, coins2=_ic_coins2, boat=_ic_boat,
+ICONS.update(gear223=lambda c, t, o: gear(c, 0, 0, 150, 223, 0, depth=5, lw=3), gear=lambda c, t, o: gear(c, 0, 0, 145, 24, t * .5), scrap=lambda c, t, o: lump(c, 0, 0, .7), jar=_ic_jar, statue=_ic_statue, ring=_ic_ring, coins2=_ic_coins2, boat=_ic_boat,
              handle=_ic_handle, tape=_ic_tape, tv=_ic_tv, zodiac=_ic_zodiac, darksun=lambda c, t, o: darksun(c, 0, 0, 100, 1.0), smoon=lambda c, t, o: moon(c, 0, 0, 120), ssun=lambda c, t, o: sun(c, 0, 0, 96))
 
 
@@ -313,8 +314,8 @@ def make_kind(Shot, Actor):
 
         def d_museum(self, c, t):
             e = self.on("eclipse", t, 1.4, 0)
-            if e > 0: c.save(); c.translate(960, 330); c.scale(e, e); darksun(c, 0, 0, 150, ease(K(t, self.q["eclipse"], 2.2))); c.restore()
-            x = self.spec.get("x", 960); y = 610 if "eclipse" in self.q else 520
+            if e > 0: c.save(); c.translate(960, 220); c.scale(e, e); darksun(c, 0, 0, 105, ease(K(t, self.q["eclipse"], 2.2))); c.restore()
+            x = self.spec.get("x", 960); y = 650 if "eclipse" in self.q else 520
             rect(c, x - 190, y + 210, x + 190, 1010, STONE, LW); rect(c, x - 230, y + 168, x + 230, y + 220, BONE, LW, r=4)
             lump(c, x, y + 10, .82); c.drawRect(skia.Rect(x - 215, y - 180, x + 215, y + 166), fp('#FFFFFF', 34)); c.drawRect(skia.Rect(x - 215, y - 180, x + 215, y + 166), ink(LW, '#5B6B70')); line(c, x - 180, y - 20, x - 100, y - 150, 9, '#FFFFFF', 130)
 
@@ -359,10 +360,10 @@ def make_kind(Shot, Actor):
             for sg in (-1, 1): line(c, sg * 30, 24, sg * 62, 48 + 10 * math.sin(t * 3 + sg), LW * 2.4); line(c, sg * 14, 82, sg * 20, 124 + 6 * math.sin(t * 3 - sg), LW * 2.8)
             c.restore()
             for i in range(6): yy = dy - 70 - (t * 120 + i * 60) % max(60, dy - 280); c.drawCircle(x + 78 + 10 * math.sin(t * 3 + i), yy, 6 + i % 3 * 2, ink(3, '#FFFFFF', 170))
-            gx = 1230; line(c, gx, 190, gx, 846, 9, BONE)
+            gx = 1130; line(c, gx, 190, gx, 846, 9, BONE)
             for i in range(10): line(c, gx, 190 + i * 72.9, gx + (46 if i % 3 == 0 else 26), 190 + i * 72.9, 7, BONE)
             line(c, gx - 60, dy, gx + 60, dy, 10, SUN)
-            if self.spec.get("depth_text"): note(c, self.spec["depth_text"], gx + 80, 800, 96, SUN, K(t, self.q.get("dive", self.t0) + 2.0, .4), align='left', max_w=560, stroke=14)
+            if self.spec.get("depth_text"): note(c, self.spec["depth_text"], gx + 80, 800, 96, SUN, K(t, self.q.get("dive", self.t0) + 2.0, .4), align='left', max_w=500, stroke=14)
 
         # --- scrap
         def d_scrap(self, c, t):
@@ -414,9 +415,9 @@ def make_kind(Shot, Actor):
             w = 1 - .22 * abs(math.sin(math.radians(a) * .5)) * (1 - rv); c.save(); c.translate(x, y); c.scale(w * 1.25, 1.25)
             c.saveLayerAlpha(None, int(255 * (1 - .8 * rv))); lump(c, 0, 0, 1.0); c.restore()
             if rv > 0:
-                for gx, gy, r, n, sp in ((-60, -10, 118, 48, .3), (66, 48, 66, 27, -.53), (74, -72, 56, 23, -.6), (-90, 90, 44, 18, .8)):
+                for gx, gy, r, n, sp in ((-60, -10, 118, 48, .3), (66, 48, 66, 27, -.53), (74, -72, 56, 23, -.6), (-108, -112, 40, 18, .8)):
                     c.save(); c.translate(gx, gy); c.rotate(math.degrees(t * sp)); p = gear_path(r, n, 11); p.close(); c.drawPath(p, fp('#9CE0FF', 60 * rv)); c.drawPath(p, ink(5, '#DDF6FF', 255 * rv)); c.drawCircle(0, 0, 10, ink(5, '#DDF6FF', 255 * rv)); c.restore()
-            if tx > 0: letters(c, -150, 104, 160, 2, 26, SUN, 11, 255 * tx, 5, 1.5)
+            if tx > 0: letters(c, -140, 122, 150, 2, 24, SUN, 11, 255 * tx, 5, 1.5)
             c.restore()
 
         # --- whole
@@ -424,10 +425,10 @@ def make_kind(Shot, Actor):
             f, b, h, pa = self.on("front", t, .5), self.on("back", t, .5), self.on("handle", t, .5), self.on("paper", t, .5, 0); y = 500
             xs = 960 if "back" not in self.q and "front" not in self.q else 640
             if pa > 0:
-                x = 220; c.save(); c.translate(x, y + 34); rect(c, -170, -255 * 1.0, 170, 255, '#FFFFFF', LW, r=2)
+                x = 300; c.save(); c.translate(x, y + 34); rect(c, -170, -255 * 1.0, 170, 255, '#FFFFFF', LW, r=2)
                 for i in range(9): line(c, -120, -190 + i * 44, 120 - (i % 3) * 40, -190 + i * 44, 6, '#B9C3CC')
                 c.restore(); note(c, "SHEET OF PAPER", x, 880, 52, BONE, pa, stroke=9, max_w=400)
-            for x, on, back_ in ((700, f, False), (1330, b, True)):
+            for x, on, back_ in ((770, f, False), (1380, b, True)):
                 case(c, x, y, 330, 566)
                 if not back_:
                     if on > 0: c.save(); c.translate(x, y); c.scale(on, on); dial(c, 0, 0, 158); pointer(c, 0, 0, 104, t * .6, SUN, 8, None); pointer(c, 0, 0, 92, t * 2.1, MOON, 8, None); c.restore()
@@ -437,7 +438,7 @@ def make_kind(Shot, Actor):
                         circ(c, x, yy, 134, BRIGHT, LW * .8); spiral(c, x, yy, 50, 122, tn, cells, DEEP, 4, False); pointer(c, x, yy, 112, t * (.5 if tn == 5 else -.6), RED, 7)
                 note(c, "BACK" if back_ else "FRONT", x, 880, 74, BONE, on, stroke=12)
             if h > 0:
-                hx0 = 887; c.save(); c.translate(hx0, y); rect(c, 0, -13, 56, 13, DARK, LW, r=4); k = math.cos(t * 2); rect(c, 46, min(0, 96 * k), 72, max(0, 96 * k), BRIGHT, LW, r=6); circ(c, 59, 96 * k, 24, '#6E4A2A', LW); c.restore(); note(c, "HANDLE", 958, 296, 60, SUN, h, stroke=11, max_w=260)
+                hx0 = 957; c.save(); c.translate(hx0, y); rect(c, 0, -13, 56, 13, DARK, LW, r=4); k = math.cos(t * 2); rect(c, 46, min(0, 96 * k), 72, max(0, 96 * k), BRIGHT, LW, r=6); circ(c, 59, 96 * k, 24, '#6E4A2A', LW); c.restore(); note(c, "HANDLE", 1070, 296, 60, SUN, h, stroke=11, max_w=260)
 
         # --- front
         def d_front(self, c, t):
@@ -511,12 +512,12 @@ def make_kind(Shot, Actor):
         def b_saros(self, c): bg_night(c, False)
 
         def d_saros(self, c, t):
-            a = self.on("again", t, 1.8, 0); y = 420; darksun(c, 330, y, 120, 1.0)
+            a = self.on("again", t, 1.8, 0); y = 420; body = self.spec.get("body"); B = (lambda: moon(c, 330, y, 105)) if body == "moon" else (lambda: darksun(c, 330, y, 120, 1.0)); B()
             n = int(60 * a)
             for i in range(n): x = 500 + i * 15.6; c.drawCircle(x, y, 6.5 if i % 2 else 5, fp(MOON if i % 2 else '#7C86A8'))
             k = K(t, self.q.get("again", self.t0) + 1.7, .4)
-            if k > 0: c.save(); c.translate(1590, y); c.scale(back(k, 1.3), back(k, 1.3)); darksun(c, 0, 0, 120, 1.0); c.restore()
-            note(c, "223 CYCLES OF THE MOON", 960, y - 110, 92, BONE, a, stroke=14, max_w=940); yr = self.on("years", t, .4, 0); note(c, "A LITTLE OVER 18 YEARS", 960, y + 170, 92, SUN, yr, stroke=14, max_w=1000)
+            if k > 0: c.save(); c.translate(1590, y); c.scale(back(k, 1.3), back(k, 1.3)); moon(c, 0, 0, 105) if body == "moon" else darksun(c, 0, 0, 120, 1.0); c.restore()
+            note(c, self.spec.get("text", "223 CYCLES OF THE MOON"), 960, y - 110, 92, BONE, a, stroke=14, max_w=840); yr = self.on("years", t, .4, 0); note(c, self.spec.get("sub", "A LITTLE OVER 18 YEARS"), 960, y + 210, 92, SUN, yr, stroke=14, max_w=1000)
 
         # --- wheel
         def d_wheel(self, c, t):
