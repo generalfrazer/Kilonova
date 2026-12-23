@@ -12,6 +12,7 @@ Changes:
   2. Kilonova palette: ink #141413; label lime -> beam gold #F6D77A; cream -> paper #EDE7DA;
      gold -> forged gold #E8B84A; sky -> glow blue #9CC8FF; new colour names
      neutron, glow, forged, beam, paper, space, ink
+  3. Flight scenes and aircraft icons ("kind": "flight"), from flight.py
 """
 import shutil
 import subprocess
@@ -47,6 +48,10 @@ PATCHES = {
          "    def draw(self, c, t):\n"
          "        if self.look.get(\"kind\") == \"newt\": return NEWT.actor_draw(self, c, t)  # kilonova: mascot\n"
          "        st, prev, tb = self.state(t); t0, t1 = self.sh.t0, self.sh.t1"),
+        ("             counter=Counter, icon=Icon, list=ListItem, versus=Versus, crowd=Crowd)",
+         "             counter=Counter, icon=Icon, list=ListItem, versus=Versus, crowd=Crowd)\n"
+         "from . import flight as FLIGHT  # kilonova: flight scenes\n"
+         "KINDS[\"flight\"] = FLIGHT.make_kind(Shot, Actor)"),
     ],
 }
 
@@ -76,8 +81,9 @@ def apply():
     missing = [e for e in EXPRESSIONS if not (SPRITES / f"newt-{e}.png").exists()]
     if missing:
         stop(f"Newt drawings missing in {SPRITES}: {', '.join(missing)}")
-    shutil.copy2(HERE / "newt.py", ENGINE / "newt.py")
-    print("newt.py   installed")
+    for name in ("newt.py", "flight.py"):
+        shutil.copy2(HERE / name, ENGINE / name)
+        print(f"{name:<9} installed")
     for name, pairs in PATCHES.items():
         n = patch(name, pairs)
         print(f"{name:<9} {'patched (' + str(n) + ' changes)' if n else 'already up to date'}")

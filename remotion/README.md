@@ -75,6 +75,10 @@ If Kokoro's timings are ever missing, the ReachMora aligner writes the same `tim
 | `bigtext` | `kicker`, `text` or `countTo` + `suffix`, `sub`, `stamp`, `stampX`, `stampY` | `subAt`, `stampAt` |
 | `freq` | `band`, `bandLabel`, `spike`, `spikeLabel`, `notes` [{text, at}] | `spikeAt`, `hydrogenAt`, `noTransmitAt` |
 | `ideas` | `title`, `answer`, `items` [{text, at}], `stamp` | `answerAt`, `stampAt` |
+| `jet` | `craft` ("x59"), `label`, `note`, `hotText`, `stretchText` | `hotAt`, `hotTextAt`, `stretchAt`, `stretchTextAt`, `noseUpAt`, `seeAt`, `droopAt`, `noteAt` |
+| `boom` | (none) | `superAt` |
+| `carpet` | `widthText` | `widthAt` |
+| `ocean` | `banText` | `banAt`, `routeAt` |
 | `endcard` | (uses `fullVideo`) | |
 
 The rules from CLAUDE.md apply to every word on screen:

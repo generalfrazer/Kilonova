@@ -7,6 +7,8 @@ The ReachMora engine copy in `tools/reachmora/` isn't in Git (it has no license 
 1. **Newt as a cast member.** `"cast": {"newt": {"kind": "newt"}}`. Drawn from the master drawings (`assets/mascot/png/newt-<expression>.png`, rendered from the SVGs), never redrawn. Per shot: `"expr": "calm | insight | curious | thinking | surprised | pointing"` and beats like `{"at": "hydrogen", "expr": "insight"}`. The pointing beam aims right; `"face": -1` mirrors Newt so it aims left. Newt floats, so `enter`/`exit`/`walk` glide. Chart and list shots map pose/emotion to an expression (`point` → pointing, `thinking` → thinking, `shocked` → surprised, `excited` → insight).
 2. **Kilonova palette.** Ink `#141413`. Label lime → beam gold `#F6D77A`, cream → paper `#EDE7DA`, gold → forged gold `#E8B84A`, sky → glow blue `#9CC8FF`. New colour names for labels: `neutron glow forged beam paper space ink`.
 
+3. **Flight scenes.** `{"kind": "flight", "scene": "waves"}` and new icons (`jet jettop x59 tire fuel ticket seat`). Scenes: fly, clocks, speedbar, delta, nose, heat, waves, carpet, ocean, fleet, card, chain. The fields are listed at the top of `flight.py`.
+
 ## Commands (repo root, PowerShell)
 
 ```powershell

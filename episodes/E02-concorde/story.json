@@ -1,0 +1,1104 @@
+{
+ "title": "Concorde",
+ "mood": "dramatic",
+ "cast": {
+  "newt": {
+   "kind": "newt"
+  }
+ },
+ "shots": [
+  {
+   "kind": "flight",
+   "scene": "clocks",
+   "s": [
+    0,
+    2
+   ],
+   "left": {
+    "name": "LONDON",
+    "h": 5,
+    "m": 0,
+    "text": "5:00 PM",
+    "at": "five"
+   },
+   "right": {
+    "name": "NEW YORK",
+    "h": 3,
+    "m": 30,
+    "text": "3:30 PM",
+    "at": "half"
+   },
+   "labels": [
+    {
+     "text": "THE SAME AFTERNOON",
+     "at": "same",
+     "color": "glow",
+     "y": 1000,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    3
+   ],
+   "sky": "high",
+   "fly_in": true,
+   "labels": [
+    {
+     "text": "27 YEARS OF SERVICE",
+     "at": "twenty-seven",
+     "color": "beam",
+     "y": 230
+    },
+    {
+     "text": "2× THE SPEED OF SOUND",
+     "at": "twice",
+     "color": "glow",
+     "y": 930
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4,
+    5
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "expr": "surprised",
+   "labels": [
+    {
+     "text": "STOPPED IN 2003",
+     "at": "three",
+     "color": "beam",
+     "size": 104
+    }
+   ],
+   "beats": [
+    {
+     "who": "newt",
+     "at": "No",
+     "expr": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    6,
+    8
+   ],
+   "sky": "day",
+   "x": 1130,
+   "y": 330,
+   "size": 0.85,
+   "chars": [
+    {
+     "id": "newt",
+     "x": 430,
+     "y": 930,
+     "s": 1.15,
+     "expr": "calm",
+     "beats": [
+      {
+       "at": "speed",
+       "expr": "insight"
+      },
+      {
+       "at": "look",
+       "expr": "curious"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "NEWT, A NEUTRON STAR",
+     "at": "neutron",
+     "color": "glow",
+     "x": 1180,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "TWICE THE SPEED OF SOUND",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "flight",
+   "scene": "speedbar",
+   "s": [
+    9,
+    10
+   ],
+   "mach": 1.0,
+   "max": 2.4,
+   "go_at": "sound",
+   "sound_text": "1,200 km/h · 750 mph",
+   "labels": [
+    {
+     "text": "FASTER = SUPERSONIC",
+     "at": "faster",
+     "color": "forged",
+     "y": 250
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "speedbar",
+   "s": [
+    11,
+    13
+   ],
+   "go_at": "cruised",
+   "sound_text": "slower up high: 1,060 km/h · 660 mph",
+   "jet_text": "2,180 km/h · 1,350 mph",
+   "labels": [
+    {
+     "text": "MACH 2",
+     "at": "mach",
+     "color": "forged",
+     "y": 250,
+     "x": 700
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    14
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "AGREEMENT",
+     "text": "BRITAIN + FRANCE"
+    }
+   ],
+   "labels": [
+    {
+     "text": "1962",
+     "at": "nineteen",
+     "color": "beam",
+     "size": 170
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    15
+   ],
+   "sky": "day",
+   "ground": true,
+   "y": 490,
+   "pitch": 9,
+   "size": 1.0,
+   "labels": [
+    {
+     "text": "FIRST FLIGHT: MARCH 1969",
+     "at": "flew",
+     "color": "beam",
+     "y": 215,
+     "x": 960,
+     "size": 100
+    },
+    {
+     "text": "PASSENGERS: JANUARY 1976",
+     "at": "carrying",
+     "color": "glow",
+     "y": 790,
+     "x": 960,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    16
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "STRANGE PROBLEMS",
+     "at": "strange",
+     "color": "glow"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "delta",
+   "s": [
+    17,
+    18
+   ],
+   "wing_at": "triangle-shaped",
+   "labels": [
+    {
+     "text": "DELTA WING",
+     "at": "delta",
+     "color": "beam",
+     "x": 960,
+     "y": 930
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "nose",
+   "s": [
+    19,
+    20
+   ],
+   "see_at": "high",
+   "labels": [
+    {
+     "text": "NOSE UP",
+     "at": "nose",
+     "color": "glow",
+     "x": 420,
+     "y": 200
+    },
+    {
+     "text": "CAN'T SEE THE RUNWAY",
+     "at": "couldn't",
+     "color": "red",
+     "x": 1310,
+     "y": 790,
+     "size": 92
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "nose",
+   "s": [
+    21,
+    23
+   ],
+   "see_at": "+0.0",
+   "down_at": "drooped",
+   "up_at": "lifted",
+   "labels": [
+    {
+     "text": "A HINGED NOSE",
+     "at": "hinge",
+     "color": "beam",
+     "x": 700,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "heat",
+   "s": [
+    24,
+    27
+   ],
+   "hot_at": "rushing",
+   "hot_text": "127 °C / 260 °F",
+   "labels": [
+    {
+     "text": "HOTTER THAN BOILING WATER",
+     "at": "Hotter",
+     "color": "forged",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "heat",
+   "s": [
+    28
+   ],
+   "stretch_at": "grew",
+   "stretch_text": "+10 cm / +4 in"
+  },
+  {
+   "kind": "title",
+   "text": "THE BOOM",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    29
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "AND THE NOISE?",
+     "at": "noise",
+     "color": "glow"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "waves",
+   "s": [
+    30,
+    31
+   ],
+   "super_at": "faster",
+   "labels": [
+    {
+     "text": "PRESSURE WAVES",
+     "at": "pressure",
+     "color": "glow",
+     "x": 420,
+     "y": 170,
+     "size": 90
+    },
+    {
+     "text": "SHOCK WAVES",
+     "at": "shock",
+     "color": "beam",
+     "x": 420,
+     "y": 980,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "waves",
+   "s": [
+    32
+   ],
+   "ground": true,
+   "labels": [
+    {
+     "text": "SONIC BOOM",
+     "at": "sonic",
+     "color": "beam",
+     "x": 520,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "carpet",
+   "s": [
+    33,
+    35
+   ],
+   "width_at": "wide",
+   "width_text": "80 KM / 50 MILES",
+   "labels": [
+    {
+     "text": "NOT ONE BANG",
+     "at": "one",
+     "color": "glow",
+     "y": 170
+    },
+    {
+     "text": "A CARPET OF NOISE",
+     "at": "carpet",
+     "color": "beam",
+     "y": 960
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "ocean",
+   "s": [
+    36
+   ],
+   "ban_at": "banned",
+   "labels": [
+    {
+     "text": "1973: BANNED OVER US LAND",
+     "at": "banned",
+     "color": "forged",
+     "x": 1040,
+     "y": 930,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "ocean",
+   "s": [
+    37,
+    38
+   ],
+   "ban_at": "+0.0",
+   "route_at": "routes"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    39
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "CUSTOMERS LEAVING",
+     "at": "customers",
+     "color": "glow"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fleet",
+   "s": [
+    40
+   ],
+   "count": 74,
+   "cols": 19,
+   "top": 230,
+   "lit": [
+    {
+     "n": 74,
+     "color": "#E8B84A",
+     "text": "74 OPTIONS TO BUY",
+     "at": "options"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    41,
+    42
+   ],
+   "icons": [
+    {
+     "name": "jettop",
+     "label": "OPTIONS DROPPED",
+     "at": "go"
+    },
+    {
+     "name": "moneybag",
+     "label": "WOULD IT PROFIT?",
+     "at": "doubted"
+    }
+   ],
+   "tag": "EARLY 1973",
+   "chars": [
+    {
+     "id": "newt",
+     "x": 1780,
+     "s": 0.52,
+     "expr": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    43
+   ],
+   "icons": [
+    {
+     "name": "fuel",
+     "label": "1973 OIL CRISIS",
+     "at": "oil"
+    },
+    {
+     "name": "chart_up",
+     "label": "FUEL PRICES",
+     "at": "fuel"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fleet",
+   "s": [
+    44,
+    46
+   ],
+   "count": 20,
+   "cols": 10,
+   "top": 360,
+   "lit": [
+    {
+     "n": 7,
+     "color": "#9CC8FF",
+     "text": "BRITISH AIRWAYS: 7",
+     "at": "fourteen"
+    },
+    {
+     "n": 7,
+     "color": "#E8B84A",
+     "text": "AIR FRANCE: 7",
+     "at": "carried"
+    }
+   ],
+   "labels": [
+    {
+     "text": "20 BUILT, 14 CARRIED PASSENGERS",
+     "at": "built",
+     "color": "glow",
+     "y": 170,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "FUEL AND FARES",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    47,
+    48
+   ],
+   "value": {
+    "from": 0,
+    "to": 25000,
+    "suffix": "+ LITERS",
+    "at": "twenty-five",
+    "color": "#B5761A"
+   },
+   "caption": "OF FUEL AN HOUR (ABOUT 6,800 US GALLONS)"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    49
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     6771,
+     3638
+    ],
+    "labels": [
+     "CONCORDE: ~100 SEATS",
+     "747-100: ~420 SEATS"
+    ],
+    "title": "FUEL PER HOUR (US GALLONS)",
+    "highlight": 0,
+    "color": "gold",
+    "at": "Nearly"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    50,
+    51
+   ],
+   "value": {
+    "from": 0,
+    "to": 7000,
+    "prefix": "~$",
+    "at": "seven",
+    "color": "#B5761A"
+   },
+   "caption": "LONDON TO NEW YORK, ONE WAY, 2003"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    52
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "DID IT MAKE MONEY?",
+     "at": "money",
+     "color": "beam"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    53,
+    54
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "BUILDING IT: NEVER REPAID",
+     "at": "development"
+    },
+    {
+     "name": "jet",
+     "label": "FLYING IT: SOME PROFITS",
+     "at": "flying"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "card",
+   "s": [
+    55,
+    56
+   ],
+   "chapter": "The July 2000 accident",
+   "text": "July 25, 2000",
+   "sub": "113 people were killed.",
+   "sub_at": "killed"
+  },
+  {
+   "kind": "flight",
+   "scene": "chain",
+   "s": [
+    57,
+    59
+   ],
+   "tag": "FINDINGS OF THE BEA, FRANCE'S AIR ACCIDENT INVESTIGATORS",
+   "steps": [
+    {
+     "pic": "strip",
+     "text": "Metal strip on the runway",
+     "at": "strip"
+    },
+    {
+     "pic": "tire",
+     "text": "Tire runs over it and bursts",
+     "at": "tire"
+    },
+    {
+     "pic": "wing",
+     "text": "Tire pieces strike the wing",
+     "at": "struck"
+    },
+    {
+     "pic": "tank",
+     "text": "Fuel tank ruptures, fire breaks out",
+     "at": "tank"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "card",
+   "s": [
+    60
+   ],
+   "text": "The only fatal accident in 27 years of service"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    61,
+    62
+   ],
+   "icons": [
+    {
+     "name": "fuel",
+     "label": "KEVLAR-LINED TANKS",
+     "at": "Kevlar"
+    },
+    {
+     "name": "tire",
+     "label": "TOUGHER TIRES",
+     "at": "tougher"
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    63
+   ],
+   "sky": "dusk",
+   "labels": [
+    {
+     "text": "BACK IN SERVICE: NOV 2001",
+     "at": "November",
+     "color": "beam",
+     "y": 200
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    64,
+    65
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "AIR TRAVEL FELL",
+     "at": "shaken"
+    },
+    {
+     "name": "seat",
+     "label": "FEWER PREMIUM FLYERS",
+     "at": "expensive"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "WHY IT STOPPED",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "table",
+   "s": [
+    66
+   ],
+   "tag": "APRIL 2003",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "APRIL 2003",
+     "text": "CONCORDE TO RETIRE",
+     "ring_at": "retire"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    67,
+    68
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "LESS REVENUE",
+     "at": "revenue",
+     "x": 340
+    },
+    {
+     "name": "moneybag",
+     "label": "COSTLIER UPKEEP",
+     "at": "maintenance",
+     "x": 960
+    },
+    {
+     "name": "warning",
+     "label": "MORE MAINTENANCE",
+     "at": "enhanced",
+     "x": 1580
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    69,
+    70
+   ],
+   "sky": "dusk",
+   "ground": true,
+   "y": 430,
+   "pitch": 5,
+   "size": 1.1,
+   "labels": [
+    {
+     "text": "LAST PASSENGERS: OCT 2003",
+     "at": "last",
+     "color": "beam",
+     "y": 180
+    },
+    {
+     "text": "HOME TO FILTON: NOV 2003",
+     "at": "Filton",
+     "color": "glow",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    71
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "SO WHY?",
+     "at": "why",
+     "color": "glow",
+     "size": 170
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    72,
+    74
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "THE BOOM",
+     "at": "boom"
+    },
+    {
+     "name": "fuel",
+     "label": "THE FUEL",
+     "at": "fuel"
+    },
+    {
+     "name": "seat",
+     "label": "FEW SEATS",
+     "at": "seats"
+    }
+   ],
+   "tag": "THE PHYSICS"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    75,
+    76
+   ],
+   "icons": [
+    {
+     "name": "jettop",
+     "label": "2 AIRLINES, 14 JETS",
+     "at": "airlines"
+    },
+    {
+     "name": "calendar",
+     "label": "JUL 2000 TO SEP 2001",
+     "top": "14",
+     "text": "MONTHS",
+     "at": "crash"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    77
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "COULD IT COME BACK?",
+     "at": "back",
+     "color": "beam",
+     "size": 92
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    78,
+    79
+   ],
+   "craft": "x59",
+   "sky": "high",
+   "fly_in": true,
+   "labels": [
+    {
+     "text": "NASA X-59: EXPERIMENTAL",
+     "at": "experimental",
+     "color": "glow",
+     "y": 190
+    },
+    {
+     "text": "DESIGNED TO THUMP",
+     "at": "thump",
+     "color": "beam",
+     "x": 1120,
+     "y": 870,
+     "size": 104
+    }
+   ],
+   "tag": "SUPERSONIC: JUNE 2026"
+  },
+  {
+   "kind": "flight",
+   "scene": "ocean",
+   "s": [
+    80
+   ],
+   "ban_at": "+0.0",
+   "labels": [
+    {
+     "text": "PROPOSED: A NOISE LIMIT",
+     "at": "noise",
+     "color": "glow",
+     "x": 1060,
+     "y": 560,
+     "size": 104
+    },
+    {
+     "text": "STILL A PROPOSAL IN 2026",
+     "at": "limit",
+     "color": "beam",
+     "x": 1060,
+     "y": 760,
+     "size": 92
+    }
+   ]
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    81,
+    82
+   ],
+   "sky": "day",
+   "x": 1130,
+   "y": 360,
+   "size": 0.85,
+   "chars": [
+    {
+     "id": "newt",
+     "x": 430,
+     "y": 930,
+     "s": 1.1,
+     "expr": "thinking"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO PASSENGERS AS OF 2026",
+     "at": "none",
+     "color": "beam",
+     "x": 1180,
+     "y": 780
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    83,
+    84
+   ],
+   "icons": [
+    {
+     "name": "fuel",
+     "label": "LESS FUEL?",
+     "at": "fuel",
+     "x": 340
+    },
+    {
+     "name": "ticket",
+     "label": "CHEAPER TICKETS?",
+     "at": "charge"
+    },
+    {
+     "name": "seat",
+     "label": "ENOUGH PEOPLE?",
+     "at": "people",
+     "x": 1580
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    85,
+    86
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     8,
+     3.5
+    ],
+    "labels": [
+     "TODAY",
+     "CONCORDE"
+    ],
+    "title": "LONDON TO NEW YORK (HOURS)",
+    "highlight": 1,
+    "color": "gold",
+    "at": "eight"
+   }
+  },
+  {
+   "kind": "flight",
+   "scene": "fly",
+   "s": [
+    87,
+    88
+   ],
+   "sky": "high",
+   "x": 1150,
+   "y": 330,
+   "size": 0.8,
+   "chars": [
+    {
+     "id": "newt",
+     "x": 470,
+     "y": 960,
+     "s": 1.25,
+     "expr": "calm",
+     "beats": [
+      {
+       "at": "machine",
+       "expr": "curious"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "NEXT: A SHIPWRECK MYSTERY",
+     "at": "Next",
+     "color": "glow",
+     "x": 1230,
+     "y": 760,
+     "size": 90
+    }
+   ],
+   "polaroid": {
+    "at": "built",
+    "who": "newt",
+    "caption": "LONDON TO NEW YORK IN 3½ HOURS"
+   }
+  }
+ ]
+}

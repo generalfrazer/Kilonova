@@ -6,6 +6,7 @@ import type {ShortData} from '../lib/types';
 import {Bars} from './Bars';
 import {BigText} from './BigText';
 import {EndCard} from './EndCard';
+import {Boom, Carpet, Jet, Ocean} from './Flight';
 import {Freq} from './Freq';
 import {Ideas} from './Ideas';
 import {Printout} from './Printout';
@@ -22,6 +23,10 @@ export const VISUALS: Record<string, React.FC<VisualProps>> = {
 	bigtext: BigText,
 	freq: Freq,
 	ideas: Ideas,
+	jet: Jet,
+	boom: Boom,
+	carpet: Carpet,
+	ocean: Ocean,
 	endcard: EndCard,
 };
 

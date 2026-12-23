@@ -1,0 +1,127 @@
+{
+  "id": "E02-S1",
+  "title": "This Jet Grew Longer in Flight",
+  "fullVideo": "Why Did Concorde Stop Flying? The Price of Twice the Speed of Sound",
+  "tail": 2.2,
+  "captionDisplay": [
+    [
+      "one hundred and twenty-seven degrees Celsius",
+      "127 degrees Celsius"
+    ],
+    [
+      "two hundred and sixty Fahrenheit",
+      "260 Fahrenheit"
+    ],
+    [
+      "ten centimeters",
+      "10 centimeters"
+    ],
+    [
+      "four inches",
+      "4 inches"
+    ]
+  ],
+  "newt": [
+    {
+      "at": "@start",
+      "expr": "surprised"
+    },
+    {
+      "at": "It's Concorde",
+      "expr": "pointing"
+    },
+    {
+      "at": "At that speed",
+      "expr": "curious"
+    },
+    {
+      "at": "The tip",
+      "expr": "surprised"
+    },
+    {
+      "at": "The metal expanded",
+      "expr": "insight"
+    },
+    {
+      "at": "Its nose",
+      "expr": "curious"
+    },
+    {
+      "at": "So the nose",
+      "expr": "insight"
+    },
+    {
+      "at": "Why did",
+      "expr": "insight",
+      "place": "hero"
+    }
+  ],
+  "visuals": [
+    {
+      "at": "@start",
+      "type": "jet",
+      "stretchAt": "grew longer",
+      "stretchText": "It grew longer"
+    },
+    {
+      "at": "It's Concorde",
+      "type": "jet",
+      "label": "CONCORDE · 1976 TO 2003",
+      "note": "2× the speed of sound",
+      "noteAt": "twice"
+    },
+    {
+      "at": "At that speed",
+      "type": "jet",
+      "hotAt": "heated",
+      "hotText": "127 °C / 260 °F",
+      "hotTextAt": "one hundred"
+    },
+    {
+      "at": "The metal expanded",
+      "type": "jet",
+      "hotAt": "@start",
+      "stretchAt": "stretched",
+      "stretchText": "+10 cm / +4 in",
+      "stretchTextAt": "ten centimeters"
+    },
+    {
+      "at": "Its nose",
+      "type": "jet",
+      "noseUpAt": "point its nose",
+      "seeAt": "couldn't see",
+      "droopAt": "drooped down"
+    },
+    {
+      "at": "Why did",
+      "type": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "at": "grew longer",
+      "text": "Airliner World, 2021",
+      "seconds": 3
+    },
+    {
+      "at": "more than twice",
+      "text": "Britannica",
+      "seconds": 3
+    },
+    {
+      "at": "The tip",
+      "text": "PBS NOVA",
+      "seconds": 5
+    },
+    {
+      "at": "stretched",
+      "text": "PBS NOVA · HowStuffWorks",
+      "seconds": 3
+    },
+    {
+      "at": "hinge",
+      "text": "PBS NOVA",
+      "seconds": 3
+    }
+  ]
+}

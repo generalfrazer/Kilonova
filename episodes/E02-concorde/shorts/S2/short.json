@@ -1,0 +1,144 @@
+{
+  "id": "E02-S2",
+  "title": "The Jet Too Loud for Land",
+  "fullVideo": "Why Did Concorde Stop Flying? The Price of Twice the Speed of Sound",
+  "tail": 2.0,
+  "captionDisplay": [
+    [
+      "nineteen seventy-three",
+      "1973"
+    ],
+    [
+      "twenty twenty-six",
+      "2026"
+    ],
+    [
+      "X fifty-nine",
+      "X-59"
+    ],
+    [
+      "eighty kilometers",
+      "80 kilometers"
+    ],
+    [
+      "fifty miles",
+      "50 miles"
+    ]
+  ],
+  "newt": [
+    {
+      "at": "@start",
+      "expr": "curious"
+    },
+    {
+      "at": "it wasn't allowed",
+      "expr": "surprised"
+    },
+    {
+      "at": "The reason",
+      "expr": "pointing"
+    },
+    {
+      "at": "sonic boom",
+      "expr": "surprised"
+    },
+    {
+      "at": "It's not one bang",
+      "expr": "insight"
+    },
+    {
+      "at": "So in nineteen",
+      "expr": "calm"
+    },
+    {
+      "at": "Concorde saved",
+      "expr": "pointing"
+    },
+    {
+      "at": "In twenty",
+      "expr": "curious"
+    },
+    {
+      "at": "And the FAA",
+      "expr": "thinking"
+    },
+    {
+      "at": "The full story",
+      "expr": "insight",
+      "place": "hero"
+    }
+  ],
+  "visuals": [
+    {
+      "at": "@start",
+      "type": "ocean",
+      "banAt": "wasn't allowed",
+      "banText": "Not over US land"
+    },
+    {
+      "at": "The reason",
+      "type": "boom",
+      "superAt": "Faster than sound"
+    },
+    {
+      "at": "It's not one bang",
+      "type": "carpet",
+      "widthAt": "eighty",
+      "widthText": "80 km / 50 miles"
+    },
+    {
+      "at": "So in nineteen",
+      "type": "ocean",
+      "banAt": "banned",
+      "banText": "1973: banned over US land",
+      "routeAt": "Concorde saved"
+    },
+    {
+      "at": "In twenty",
+      "type": "jet",
+      "craft": "x59",
+      "label": "NASA X-59 · EXPERIMENTAL",
+      "note": "Designed to thump",
+      "noteAt": "soft thump"
+    },
+    {
+      "at": "And the FAA",
+      "type": "bigtext",
+      "kicker": "PROPOSED IN 2026",
+      "text": "A noise limit instead",
+      "sub": "A proposal, not a rule (as of 2026)",
+      "subAt": "noise limit"
+    },
+    {
+      "at": "The full story",
+      "type": "endcard"
+    }
+  ],
+  "sources": [
+    {
+      "at": "pressure waves",
+      "text": "NASA · US Air Force",
+      "seconds": 5
+    },
+    {
+      "at": "eighty",
+      "text": "NASA",
+      "seconds": 3.5
+    },
+    {
+      "at": "FAA banned",
+      "text": "Federal Register, 1973",
+      "seconds": 4
+    },
+    {
+      "at": "NASA's X",
+      "text": "NASA, 2026",
+      "seconds": 4
+    },
+    {
+      "at": "proposed",
+      "text": "FAA proposal, 2026",
+      "seconds": 4
+    }
+  ]
+}

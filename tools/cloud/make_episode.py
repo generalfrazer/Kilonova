@@ -117,6 +117,15 @@ def make_full_video(ep, label):
     warnings = [l[9:].strip() for l in plan.splitlines() if l.startswith("WARNING:")]
     for w in warnings:
         note(f"{label} storyboard warning: {w}")
+    shots = json.loads((ep / "story.json").read_text(encoding="utf-8"))["shots"]
+    starts = {int(k): float(t) for k, t in re.findall(r"^#\s*(\d+) \w+\s+(?:[a-z]\S*\s+)?([\d.]+)-", plan, re.M)}
+    # A chapter starts at every silent title card, or at any shot with a "chapter" name.
+    names = {k: s.get("chapter") or (s["text"].capitalize() if s["kind"] == "title" and not s.get("s") else None)
+             for k, s in enumerate(shots)}
+    chapters = ["0:00 Intro"] + [f"{int(starts[k] // 60)}:{int(starts[k] % 60):02d} {n}"
+                                for k, n in names.items() if n and k in starts]
+    if len(chapters) > 1:
+        note(f"{label} chapters for the description: " + " | ".join(chapters))
     engine("stills", ep)
     for sheet in sorted((ep / "work").glob("sheet_*.jpg")):
         keep(sheet, f"{label}-{sheet.name}")
