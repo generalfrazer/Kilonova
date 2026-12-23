@@ -438,7 +438,7 @@ def make_kind(Shot, Actor):
                         circ(c, x, yy, 134, BRIGHT, LW * .8); spiral(c, x, yy, 50, 122, tn, cells, DEEP, 4, False); pointer(c, x, yy, 112, t * (.5 if tn == 5 else -.6), RED, 7)
                 note(c, "BACK" if back_ else "FRONT", x, 880, 74, BONE, on, stroke=12)
             if h > 0:
-                hx0 = 957; c.save(); c.translate(hx0, y); rect(c, 0, -13, 56, 13, DARK, LW, r=4); k = math.cos(t * 2); rect(c, 46, min(0, 96 * k), 72, max(0, 96 * k), BRIGHT, LW, r=6); circ(c, 59, 96 * k, 24, '#6E4A2A', LW); c.restore(); note(c, "HANDLE", 1070, 296, 60, SUN, h, stroke=11, max_w=260)
+                hx0 = 957; c.save(); c.translate(hx0, y); rect(c, 0, -13, 56, 13, DARK, LW, r=4); k = math.cos(t * 2); rect(c, 46, min(0, 96 * k), 72, max(0, 96 * k), BRIGHT, LW, r=6); circ(c, 59, 96 * k, 24, '#6E4A2A', LW); c.restore(); note(c, "HANDLE?", 1070, 296, 60, SUN, h, stroke=11, max_w=260)
 
         # --- front
         def d_front(self, c, t):

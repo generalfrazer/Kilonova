@@ -31,6 +31,7 @@ Szigety and Arenas (2025), preprint: https://arxiv.org/abs/2504.00327
 CBC/AP (2016), the inscriptions: https://www.cbc.ca/news/science/antikythera-mechanism-1.3628648
 Woods Hole Oceanographic Institution, the shipwreck: https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/
 Cicero on Archimedes' sphere: https://math.nyu.edu/~crorres/Archimedes/Sphere/SphereSources.html
+Current World Archaeology, early theories: https://the-past.com/feature/the-antikythera-mechanism/
 Getty, ancient bronzes: https://www.getty.edu/projects/large-scale-bronzes-from-antiquity
 
 About this channel
@@ -45,10 +46,10 @@ AI voice, human-checked. The animation is drawn in code; the gears and dials are
 
 ## Shorts
 
-**S1 title:** Why This Ancient Gear Had 223 Teeth
+**S1 title:** Why Would a Gear Have 223 Teeth?
 **Thumbnail:** `shorts/S1/thumbnail.png`
 ```
-One damaged gear in a 2,000-year-old machine probably had 223 teeth. The number comes from the sky.
+One damaged gear in a 2,000-year-old machine probably had 223 teeth. The number matches the sky.
 
 Sources: Nature (2006), Scientific American (2009), PLOS ONE (2014)
 AI voice, human-checked.

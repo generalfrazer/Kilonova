@@ -477,12 +477,12 @@
    "icons": [
     {
      "name": "ssun",
-     "label": "WHERE THE SUN IS",
+     "label": "SUN SHOULD BE HERE",
      "at": "show"
     },
     {
      "name": "smoon",
-     "label": "WHERE THE MOON IS",
+     "label": "MOON SHOULD BE HERE",
      "at": "Moon"
     }
    ]
@@ -836,7 +836,7 @@
    "glow_at": "text",
    "labels": [
     {
-     "text": "5 PLANETS NAMED",
+     "text": "5 PLANETS NAMED?",
      "at": "five",
      "color": "beam",
      "x": 1450,
@@ -897,6 +897,15 @@
      "x": 1500,
      "y": 600,
      "size": 90
+    },
+    {
+     "text": "our simplified drawing",
+     "at": "design",
+     "color": "white",
+     "x": 1500,
+     "y": 790,
+     "size": 48,
+     "rot": 0
     }
    ],
    "tag": "UNIVERSITY COLLEGE LONDON · 2021"
@@ -917,6 +926,15 @@
      "x": 420,
      "y": 470,
      "size": 80
+    },
+    {
+     "text": "our simplified drawing",
+     "at": "argued",
+     "color": "white",
+     "x": 420,
+     "y": 640,
+     "size": 48,
+     "rot": 0
     }
    ],
    "tag": "ANOTHER TEAM · 2026"
@@ -1068,8 +1086,8 @@
    "tag": "ARGENTINA · 2025",
    "labels": [
     {
-     "text": "NOT YET CHECKED BY OTHER EXPERTS",
-     "at": "checked",
+     "text": "BEFORE FORMAL REVIEW",
+     "at": "formal",
      "color": "cream",
      "y": 130,
      "size": 72,
@@ -1104,7 +1122,7 @@
    ],
    "labels": [
     {
-     "text": "MAYBE JUST CORROSION?",
+     "text": "MAYBE PARTLY CORROSION?",
      "at": "corrosion",
      "color": "cream",
      "x": 1420,
@@ -1185,9 +1203,9 @@
      "text": "MORE A MUSEUM LABEL",
      "at": "label",
      "color": "beam",
-     "x": 1450,
+     "x": 1470,
      "y": 600,
-     "size": 80
+     "size": 66
     }
    ],
    "tag": "PUBLISHED 2016"
@@ -1270,8 +1288,8 @@
      "size": 82
     },
     {
-     "text": "NO TRACE KNOWN",
-     "at": "trace",
+     "text": "KNOWN FROM WRITING",
+     "at": "only",
      "color": "beam",
      "x": 1480,
      "y": 600,

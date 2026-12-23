@@ -29,7 +29,7 @@ What about the planets? The damaged text appears to name all five the Greeks kne
 In twenty twenty-one, a team at University College London published a design with rings for the Sun, the Moon and all five planets. They say it fits the evidence. In twenty twenty-six, another team argued the front showed only the Sun and the Moon.
 Even the calendar ring is still debated. It was long read as three hundred and sixty-five days. But in twenty twenty-four, researchers in Glasgow studied the holes beneath it, and calculated that three hundred and fifty-four or three hundred and fifty-five was far more likely. That would fit a year counted by the Moon.
 When was it made? Its eclipse dial fits a cycle starting in two hundred and five BC. But a start date isn't a birthday, and some experts think the machine may be younger. The ship that carried it probably sank around sixty BC.
-And did it work well? In twenty twenty-five, two researchers in Argentina shared an early study, not yet checked by other experts. In their computer simulation, using errors measured from the fragments, the gears tended to jam or slip apart.
+And did it work well? In twenty twenty-five, two researchers in Argentina shared an early study, released before formal review by other experts. In their computer simulation, using errors measured from the fragments, the gears tended to jam or slip apart.
 But they caution that after two thousand years of corrosion, those errors may be bigger than the ones it started with.
 # What Was It For?
 So what was it built to do?
@@ -37,7 +37,7 @@ Early on, some thought it helped sailors navigate. That idea has been dropped.
 The best clue may be the writing. When the hidden text was published in twenty sixteen, one of the researchers said it was less like a manual, and more like a long label in a museum.
 The historian Alexander Jones has argued that it was for teaching, a way to show people how the sky works. Others see hints of astrology, reading fortunes from the sky. Nobody has found a note from its maker.
 It may not have been the only one. The Roman writer Cicero described a bronze device by Archimedes that showed the movements of the Sun, the Moon and five planets.
-No trace of that one is known. Bronze was often melted down and used again. This machine may have survived because it sank.
+That one is known only from writing. Bronze was often melted down and used again. This machine may have survived because it sank.
 Over two thousand years ago, someone turned the patterns of the sky into numbers, and the numbers into teeth on a wheel.
 Turn the handle forward, and you could look into the future. Not by magic. By counting.
 If you like stories like this, subscribe. Next time, two video tapes, one living room, and how a format war was decided.
