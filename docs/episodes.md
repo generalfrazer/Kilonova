@@ -8,7 +8,7 @@ The weekly loop (`docs/episode-loop.md`) reads this to decide what to make next,
 |---|---|---|---|
 | E04-wow-signal | The Wow! signal | ready | Finished 6 Dec 2026, 3 Shorts |
 | E02-concorde | Concorde | ready | Creator approved the video and Shorts on 23 Dec 2026. Before publishing, check the US supersonic rule (F34, F40 in research.md) |
-| E03-antikythera | The Antikythera mechanism: the 2,000-year-old machine from a shipwreck | writing | Teased at the end of Concorde, so it goes next. Topic E3 in the brief. Research and scripts drafted, but no source could be opened (network settings), so nothing is checked yet. Next steps are in its review.md |
+| E03-antikythera | The Antikythera mechanism: the 2,000-year-old machine from a shipwreck | writing | Teased at the end of Concorde, so it goes next. Topic E3 in the brief. Research checked against the opened sources; script rewritten. Next: safety check |
 | E01-betamax | Betamax vs VHS: how a format war was decided | queued | Topic E1 in the brief |
 | H01-euv | The machine behind every advanced chip | queued | Topic H1 in the brief |
 | H04-launch-windows | Why a rocket can't launch whenever it wants | queued | Topic H4 in the brief |
