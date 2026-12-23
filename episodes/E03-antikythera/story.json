@@ -1,0 +1,1436 @@
+{
+ "title": "Antikythera Mechanism",
+ "mood": "mystery",
+ "cast": {
+  "newt": {
+   "kind": "newt"
+  }
+ },
+ "shots": [
+  {
+   "kind": "gears",
+   "scene": "museum",
+   "s": [
+    0
+   ],
+   "eclipse_at": "+1.0",
+   "tag": "ATHENS, GREECE",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    1,
+    2
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "scrap",
+     "label": "BRONZE",
+     "at": "bronze"
+    },
+    {
+     "name": "hourglass",
+     "label": "2,000 YEARS OLD",
+     "at": "thousand"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "dive",
+   "s": [
+    3
+   ],
+   "seabed": true,
+   "labels": [
+    {
+     "text": "THE ANTIKYTHERA MECHANISM",
+     "at": "Antikythera",
+     "color": "beam",
+     "y": 220,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "skybox",
+   "s": [
+    4
+   ],
+   "open_at": "packed",
+   "labels": [
+    {
+     "text": "THE SKY IN A BOX",
+     "at": "box",
+     "color": "beam",
+     "y": 990,
+     "size": 80,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    5,
+    6
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "calm",
+   "labels": [
+    {
+     "text": "NEWT",
+     "at": "Newt",
+     "color": "glow",
+     "size": 170
+    },
+    {
+     "text": "A NEUTRON STAR",
+     "at": "neutron",
+     "color": "beam",
+     "size": 76,
+     "x": 1530
+    }
+   ],
+   "beats": [
+    {
+     "at": "spinning",
+     "expr": "insight"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "train",
+   "s": [
+    7
+   ],
+   "teeth": [
+    40,
+    20,
+    30
+   ],
+   "k": 7.6,
+   "y": 470,
+   "chars": [
+    {
+     "face": 0.6,
+     "id": "newt",
+     "x": 300,
+     "y": 980,
+     "s": 0.75,
+     "expr": "curious"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHAT WAS IT FOR?",
+     "at": "ask",
+     "color": "beam",
+     "x": 1150,
+     "y": 930,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The lump in the museum",
+   "sub": "1900",
+   "hold": 1.6,
+   "bg": "#0A2B34"
+  },
+  {
+   "kind": "gears",
+   "scene": "dive",
+   "s": [
+    8
+   ],
+   "dive_at": "found",
+   "depth_text": "45 M (150 FT)",
+   "tag": "ANTIKYTHERA · 1900"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    9
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "boat",
+     "label": "NAVY HELP",
+     "at": "help"
+    },
+    {
+     "name": "statue",
+     "label": "STATUES",
+     "at": "statues"
+    },
+    {
+     "name": "jar",
+     "label": "TREASURES",
+     "at": "glassware"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "scrap",
+   "s": [
+    10
+   ],
+   "x": 960,
+   "labels": [
+    {
+     "text": "UNIDENTIFIED",
+     "at": "identified",
+     "color": "white",
+     "y": 960,
+     "size": 90,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "scrap",
+   "s": [
+    11
+   ],
+   "x": 700,
+   "gear_at": "gear",
+   "letters_at": "letters",
+   "tag": "MUSEUM VISIT · MAY 1902",
+   "labels": [
+    {
+     "text": "GEAR WHEELS",
+     "at": "gear",
+     "color": "beam",
+     "x": 1480,
+     "y": 380,
+     "size": 100
+    },
+    {
+     "text": "GREEK LETTERS",
+     "at": "Greek",
+     "color": "cream",
+     "x": 1480,
+     "y": 600,
+     "size": 96
+    }
+   ],
+   "lower_third": {
+    "name": "SPYRIDON STAIS",
+    "sub": "VISITOR, MAY 1902",
+    "at": "Spyridon",
+    "x": 1180,
+    "y": 850
+   }
+  },
+  {
+   "kind": "gears",
+   "scene": "train",
+   "s": [
+    12
+   ],
+   "teeth": [
+    48
+   ],
+   "x": 1250,
+   "k": 7.6,
+   "chars": [
+    {
+     "face": 0.6,
+     "id": "newt",
+     "x": 420,
+     "y": 760,
+     "s": 1.0,
+     "expr": "pointing"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "train",
+   "s": [
+    13,
+    14
+   ],
+   "teeth": [
+    48,
+    24
+   ],
+   "k": 7.2,
+   "y": 410,
+   "count": true,
+   "speed": 0.7,
+   "sum": [
+    {
+     "text": "BIG GEAR TURNS ONCE, SMALL GEAR TWICE",
+     "at": "control",
+     "y": 1010,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    15
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "GEARS DO ARITHMETIC",
+     "at": "gears",
+     "color": "beam",
+     "size": 80,
+     "x": 400
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "pieces",
+   "s": [
+    16
+   ],
+   "count": 82,
+   "text": "82 FRAGMENTS"
+  },
+  {
+   "kind": "gears",
+   "scene": "survive",
+   "s": [
+    17
+   ],
+   "third_at": "third",
+   "gears_at": "thirty"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    18
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "HOW DO YOU READ IT?",
+     "at": "read",
+     "color": "beam",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "scan",
+   "s": [
+    19,
+    20
+   ],
+   "labels": [
+    {
+     "text": "8 TONS",
+     "at": "eight",
+     "color": "beam",
+     "x": 285,
+     "y": 250,
+     "size": 100,
+     "rot": 0
+    },
+    {
+     "text": "LIKE A HOSPITAL CT SCANNER",
+     "at": "hospital",
+     "color": "cream",
+     "y": 950,
+     "x": 1180,
+     "size": 84,
+     "rot": 0
+    }
+   ],
+   "tag": "ATHENS · 2005"
+  },
+  {
+   "kind": "gears",
+   "scene": "scan",
+   "s": [
+    21
+   ],
+   "reveal_at": "gears",
+   "text_at": "text",
+   "labels": [
+    {
+     "text": "HIDDEN FOR 2,000 YEARS",
+     "at": "hidden",
+     "color": "beam",
+     "y": 940,
+     "size": 90,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Turn the handle",
+   "sub": "WHAT EACH DIAL DID",
+   "hold": 1.6,
+   "bg": "#0A2B34"
+  },
+  {
+   "kind": "gears",
+   "scene": "whole",
+   "s": [
+    22
+   ],
+   "paper_at": "sheet",
+   "front_at": "front",
+   "back_at": "back",
+   "handle_at": "handle"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    23
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "handle",
+     "label": "TURN THE HANDLE",
+     "at": "Turn"
+    },
+    {
+     "name": "clock",
+     "label": "MOVE TIME",
+     "at": "moving"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "front",
+   "s": [
+    24,
+    26
+   ],
+   "cal_at": "calendar",
+   "zod_at": "zodiac",
+   "hands_at": "pointers",
+   "x": 720,
+   "labels": [
+    {
+     "text": "CALENDAR",
+     "at": "calendar",
+     "color": "beam",
+     "x": 1520,
+     "y": 330,
+     "size": 110
+    },
+    {
+     "text": "ZODIAC",
+     "at": "zodiac",
+     "color": "glow",
+     "x": 1520,
+     "y": 560,
+     "size": 110
+    },
+    {
+     "text": "THE SUN'S PATH",
+     "at": "travels",
+     "color": "cream",
+     "x": 1520,
+     "y": 700,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    27
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "ssun",
+     "label": "SUN SHOULD BE HERE",
+     "at": "show"
+    },
+    {
+     "name": "smoon",
+     "label": "MOON SHOULD BE HERE",
+     "at": "Moon"
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "moon",
+   "s": [
+    28,
+    29
+   ],
+   "slow_at": "speeds"
+  },
+  {
+   "kind": "gears",
+   "scene": "pinslot",
+   "s": [
+    30,
+    32
+   ],
+   "pin_at": "pin",
+   "slot_at": "slot",
+   "center_at": "centers",
+   "meter": false,
+   "x": 720,
+   "labels": [
+    {
+     "text": "PIN",
+     "at": "pin",
+     "color": "red",
+     "x": 1500,
+     "y": 300,
+     "size": 110
+    },
+    {
+     "text": "SLOT",
+     "at": "slot",
+     "color": "glow",
+     "x": 1500,
+     "y": 470,
+     "size": 110
+    },
+    {
+     "text": "TWO CENTERS",
+     "at": "centers",
+     "color": "beam",
+     "x": 1500,
+     "y": 660,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "pinslot",
+   "s": [
+    33
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    34
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "JUST LIKE THE MOON",
+     "at": "like",
+     "color": "glow",
+     "size": 80,
+     "x": 400
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "spiral",
+   "s": [
+    35,
+    36
+   ],
+   "turns": 5,
+   "cells": 235,
+   "x": 700,
+   "go_at": "nineteen",
+   "labels": [
+    {
+     "text": "BACK, TOP DIAL",
+     "at": "back",
+     "color": "cream",
+     "x": 1500,
+     "y": 280,
+     "size": 76
+    },
+    {
+     "text": "19 YEARS",
+     "at": "nineteen",
+     "color": "beam",
+     "x": 1500,
+     "y": 480,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "saros",
+   "s": [
+    37
+   ],
+   "body": "moon",
+   "again_at": "thirty",
+   "years_at": "after",
+   "text": "235 CYCLES OF THE MOON",
+   "sub": "= ALMOST EXACTLY 19 YEARS"
+  },
+  {
+   "kind": "gears",
+   "scene": "games",
+   "s": [
+    38
+   ],
+   "x": 700,
+   "olympia_at": "Olympia",
+   "labels": [
+    {
+     "text": "4-YEAR CYCLE",
+     "at": "four",
+     "color": "beam",
+     "x": 1500,
+     "y": 350,
+     "size": 96
+    },
+    {
+     "text": "ATHLETIC GAMES",
+     "at": "athletic",
+     "color": "cream",
+     "x": 1530,
+     "y": 560,
+     "size": 78
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    39
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "A SPORTS CALENDAR",
+     "at": "sports",
+     "color": "beam",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "spiral",
+   "s": [
+    40
+   ],
+   "turns": 4,
+   "cells": 223,
+   "eclipses": true,
+   "x": 700,
+   "labels": [
+    {
+     "text": "THE ECLIPSE DIAL",
+     "at": "eclipse",
+     "color": "beam",
+     "x": 1500,
+     "y": 430,
+     "size": 92
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "saros",
+   "s": [
+    41
+   ],
+   "again_at": "repeat",
+   "years_at": "little",
+   "tag": "ANCIENT BABYLON"
+  },
+  {
+   "kind": "gears",
+   "scene": "wheel",
+   "s": [
+    42,
+    43
+   ],
+   "x": 700,
+   "count_at": "worked",
+   "chars": [
+    {
+     "face": -0.6,
+     "id": "newt",
+     "x": 1520,
+     "y": 820,
+     "s": 1.0,
+     "expr": "curious",
+     "beats": [
+      {
+       "at": "teeth",
+       "expr": "insight"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "spiral",
+   "s": [
+    44,
+    45
+   ],
+   "turns": 4,
+   "cells": 223,
+   "eclipses": true,
+   "x": 700,
+   "labels": [
+    {
+     "text": "1 SPACE = 1 MONTH",
+     "at": "space",
+     "color": "beam",
+     "x": 1500,
+     "y": 400,
+     "size": 84
+    },
+    {
+     "text": "SYMBOLS",
+     "at": "symbols",
+     "color": "glow",
+     "x": 1500,
+     "y": 620,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "glyph",
+   "s": [
+    46,
+    48
+   ],
+   "moon_at": "Moon",
+   "sun_at": "Sun",
+   "hour_at": "hour"
+  },
+  {
+   "kind": "gears",
+   "scene": "sky",
+   "s": [
+    49
+   ],
+   "cloud_at": "promise",
+   "x": 1200,
+   "chars": [
+    {
+     "face": 0.6,
+     "id": "newt",
+     "x": 420,
+     "y": 900,
+     "s": 0.95,
+     "expr": "thinking"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO PROMISES",
+     "at": "promise",
+     "color": "cream",
+     "x": 1200,
+     "y": 800,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    50,
+    51
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "darksun",
+     "label": "POSSIBLE",
+     "at": "possible"
+    },
+    {
+     "name": "clock",
+     "label": "OFF BY HOURS",
+     "at": "times"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The missing pieces",
+   "sub": "WHAT IS STILL OPEN",
+   "hold": 1.6,
+   "bg": "#0A2B34"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    52
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "AND THE PLANETS?",
+     "at": "planets",
+     "color": "beam",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "plate",
+   "s": [
+    53
+   ],
+   "x": 660,
+   "glow_at": "text",
+   "labels": [
+    {
+     "text": "5 PLANETS NAMED?",
+     "at": "five",
+     "color": "beam",
+     "x": 1450,
+     "y": 380,
+     "size": 92
+    },
+    {
+     "text": "TEXT IS DAMAGED",
+     "at": "damaged",
+     "color": "cream",
+     "x": 1450,
+     "y": 600,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "survive",
+   "s": [
+    54
+   ],
+   "third_at": "+0.0",
+   "labels": [
+    {
+     "text": "NO CLEAR PLANET GEARS",
+     "at": "gears",
+     "color": "white",
+     "x": 1270,
+     "y": 470,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "front",
+   "s": [
+    55,
+    56
+   ],
+   "x": 700,
+   "r": 380,
+   "planets_at": "rings",
+   "labels": [
+    {
+     "text": "A DESIGN WITH PLANETS",
+     "at": "design",
+     "color": "beam",
+     "x": 1500,
+     "y": 400,
+     "size": 80
+    },
+    {
+     "text": "SUN, MOON + 5",
+     "at": "Sun",
+     "color": "cream",
+     "x": 1500,
+     "y": 600,
+     "size": 90
+    },
+    {
+     "text": "our simplified drawing",
+     "at": "design",
+     "color": "white",
+     "x": 1500,
+     "y": 790,
+     "size": 48,
+     "rot": 0
+    }
+   ],
+   "tag": "UNIVERSITY COLLEGE LONDON · 2021"
+  },
+  {
+   "kind": "gears",
+   "scene": "front",
+   "s": [
+    57
+   ],
+   "x": 1220,
+   "r": 380,
+   "labels": [
+    {
+     "text": "SUN AND MOON ONLY?",
+     "at": "only",
+     "color": "glow",
+     "x": 420,
+     "y": 470,
+     "size": 80
+    },
+    {
+     "text": "our simplified drawing",
+     "at": "argued",
+     "color": "white",
+     "x": 420,
+     "y": 640,
+     "size": 48,
+     "rot": 0
+    }
+   ],
+   "tag": "ANOTHER TEAM · 2026"
+  },
+  {
+   "kind": "gears",
+   "scene": "front",
+   "s": [
+    58,
+    59
+   ],
+   "x": 700,
+   "cal_at": "+0.0",
+   "labels": [
+    {
+     "text": "365 DAYS?",
+     "at": "sixty-five",
+     "color": "beam",
+     "x": 1500,
+     "y": 440,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "front",
+   "s": [
+    60
+   ],
+   "x": 700,
+   "holes": 354,
+   "holes_at": "holes",
+   "bare": true,
+   "labels": [
+    {
+     "text": "354 OR 355?",
+     "at": "fifty-four",
+     "color": "beam",
+     "x": 1500,
+     "y": 450,
+     "size": 120
+    }
+   ],
+   "tag": "GLASGOW · 2024"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    61
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "smoon",
+     "label": "A YEAR BY THE MOON",
+     "at": "That"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "WHEN WAS IT MADE?",
+     "at": "made",
+     "color": "beam",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "timeline",
+   "s": [
+    63,
+    65
+   ],
+   "start": -250,
+   "end": 0,
+   "marks": [
+    {
+     "year": -205,
+     "text": "205 BC: ECLIPSE CYCLE STARTS",
+     "at": "cycle",
+     "color": "#F6D77A",
+     "h": 170,
+     "size": 66
+    },
+    {
+     "year": -60,
+     "w": 10,
+     "text": "ABOUT 60 BC: SHIP SINKS",
+     "at": "ship",
+     "color": "#9CC8FF",
+     "up": true,
+     "h": 170,
+     "size": 66
+    }
+   ],
+   "labels": [
+    {
+     "text": "BUILT IN BETWEEN?",
+     "at": "younger",
+     "color": "cream",
+     "y": 900,
+     "size": 96,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    66
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "DID IT WORK WELL?",
+     "at": "work",
+     "color": "beam",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "jam",
+   "s": [
+    67,
+    68
+   ],
+   "jam_at": "tended",
+   "tag": "ARGENTINA · 2025",
+   "labels": [
+    {
+     "text": "BEFORE FORMAL REVIEW",
+     "at": "formal",
+     "color": "cream",
+     "y": 130,
+     "size": 72,
+     "rot": 0
+    },
+    {
+     "text": "IN A SIMULATION",
+     "at": "simulation",
+     "color": "beam",
+     "y": 960,
+     "size": 90,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "scrap",
+   "s": [
+    69
+   ],
+   "x": 700,
+   "chars": [
+    {
+     "face": -0.6,
+     "id": "newt",
+     "x": 1560,
+     "y": 800,
+     "s": 0.9,
+     "expr": "thinking"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MAYBE PARTLY CORROSION?",
+     "at": "corrosion",
+     "color": "cream",
+     "x": 1420,
+     "y": 940,
+     "size": 74,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What was it for?",
+   "sub": "THE BIG QUESTION",
+   "hold": 1.6,
+   "bg": "#0A2B34"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "BUILT TO DO WHAT?",
+     "at": "built",
+     "color": "beam",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    71,
+    72
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "boat",
+     "label": "FOR SAILORS?",
+     "at": "Early"
+    }
+   ],
+   "stamp": {
+    "text": "IDEA DROPPED",
+    "at": "dropped",
+    "x": 960,
+    "y": 400,
+    "size": 110
+   }
+  },
+  {
+   "kind": "gears",
+   "scene": "plate",
+   "s": [
+    73,
+    74
+   ],
+   "glow_at": "hidden",
+   "x": 660,
+   "labels": [
+    {
+     "text": "LESS A MANUAL",
+     "at": "manual",
+     "color": "cream",
+     "x": 1450,
+     "y": 360,
+     "size": 90
+    },
+    {
+     "text": "MORE A MUSEUM LABEL",
+     "at": "label",
+     "color": "beam",
+     "x": 1470,
+     "y": 600,
+     "size": 66
+    }
+   ],
+   "tag": "PUBLISHED 2016"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    75
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "book",
+     "label": "FOR TEACHING?",
+     "at": "historian"
+    }
+   ],
+   "lower_third": {
+    "name": "ALEXANDER JONES",
+    "sub": "HISTORIAN",
+    "at": "Alexander",
+    "x": 90,
+    "y": 130
+   }
+  },
+  {
+   "kind": "gears",
+   "scene": "sky",
+   "s": [
+    76
+   ],
+   "body": "moon",
+   "dark_at": "hints",
+   "labels": [
+    {
+     "text": "READING FORTUNES?",
+     "at": "fortunes",
+     "color": "beam",
+     "y": 800,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    77
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "calm",
+   "labels": [
+    {
+     "text": "NO NOTE FROM ITS MAKER",
+     "at": "note",
+     "color": "beam",
+     "size": 88
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "sphere",
+   "s": [
+    78,
+    80
+   ],
+   "planets_at": "planets",
+   "x": 720,
+   "labels": [
+    {
+     "text": "DESCRIBED BY CICERO",
+     "at": "Cicero",
+     "color": "cream",
+     "x": 1480,
+     "y": 330,
+     "size": 82
+    },
+    {
+     "text": "KNOWN FROM WRITING",
+     "at": "only from",
+     "color": "beam",
+     "x": 1480,
+     "y": 600,
+     "size": 92
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "melt",
+   "s": [
+    81
+   ],
+   "pour_at": "melted"
+  },
+  {
+   "kind": "gears",
+   "scene": "dive",
+   "s": [
+    82
+   ],
+   "seabed": true,
+   "labels": [
+    {
+     "text": "SAVED BY SINKING?",
+     "at": "survived",
+     "color": "beam",
+     "y": 230,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "starwheel",
+   "s": [
+    83
+   ],
+   "gear_at": "numbers",
+   "labels": [
+    {
+     "text": "SKY, NUMBERS, TEETH",
+     "at": "teeth",
+     "color": "beam",
+     "y": 950,
+     "size": 100,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "kind": "gears",
+   "scene": "train",
+   "s": [
+    84,
+    86
+   ],
+   "teeth": [
+    36,
+    24,
+    30
+   ],
+   "k": 7.4,
+   "y": 400,
+   "x": 1080,
+   "speed": 0.6,
+   "chars": [
+    {
+     "face": 0.6,
+     "id": "newt",
+     "x": 230,
+     "y": 960,
+     "s": 0.85,
+     "expr": "calm",
+     "beams": false,
+     "beats": [
+      {
+       "at": "counting",
+       "expr": "insight"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "BY COUNTING",
+     "at": "counting",
+     "color": "beam",
+     "x": 1180,
+     "y": 900,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    87
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#2C6A70",
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "SUBSCRIBE?",
+     "at": "subscribe",
+     "color": "beam",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    88
+   ],
+   "color": "#E7DCC2",
+   "icons": [
+    {
+     "name": "tape",
+     "label": "TAPE A",
+     "at": "tapes",
+     "x": 420
+    },
+    {
+     "name": "tv",
+     "label": "NEXT TIME",
+     "at": "Next",
+     "x": 960
+    },
+    {
+     "name": "tape",
+     "label": "TAPE B",
+     "at": "format",
+     "x": 1500,
+     "fill": "#5A2F2F"
+    }
+   ]
+  }
+ ]
+}

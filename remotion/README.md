@@ -79,6 +79,11 @@ If Kokoro's timings are ever missing, the ReachMora aligner writes the same `tim
 | `boom` | (none) | `superAt` |
 | `carpet` | `widthText` | `widthAt` |
 | `ocean` | `banText` | `banAt`, `routeAt` |
+| `gearwheel` | `label` | `countAt` |
+| `eclipsedial` | `note` | `goAt`, `marksAt`, `noteAt` |
+| `cycle` | (none) | `againAt`, `yearsAt` |
+| `pinslot` | (none) | `pinAt`, `slotAt`, `centersAt`, `meterAt` |
+| `moonpace` | (none) | `slowAt` |
 | `endcard` | (uses `fullVideo`) | |
 
 The rules from CLAUDE.md apply to every word on screen:

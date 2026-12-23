@@ -1,0 +1,38 @@
+{
+ "lines": [
+  [
+   "A GEAR",
+   "white"
+  ],
+  [
+   "COPIED",
+   "beam"
+  ],
+  [
+   "THE MOON",
+   "beam"
+  ]
+ ],
+ "back": [
+  {
+   "icon": "gear",
+   "x": 360,
+   "y": 1080,
+   "s": 2.0
+  },
+  {
+   "icon": "smoon",
+   "x": 800,
+   "y": 1080,
+   "s": 1.5
+  }
+ ],
+ "front": [
+  {
+   "newt": "insight",
+   "x": 540,
+   "y": 1560,
+   "s": 1.5
+  }
+ ]
+}

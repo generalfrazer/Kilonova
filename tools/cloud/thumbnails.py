@@ -68,7 +68,7 @@ def load_font(skia, name):
 
 def draw(spec, out, w, h):
     import skia
-    from engine import flight, newt
+    from engine import flight, gears, newt  # flight and gears also add their icons
     from engine.kit import circ, fp, hx, ink, line, linear, poly, sp
     from engine.props import ICONS
     bold, semi = load_font(skia, "InterDisplay-ExtraBold"), load_font(skia, "Inter-SemiBold")
