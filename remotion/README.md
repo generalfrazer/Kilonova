@@ -84,6 +84,13 @@ If Kokoro's timings are ever missing, the ReachMora aligner writes the same `tim
 | `cycle` | (none) | `againAt`, `yearsAt` |
 | `pinslot` | (none) | `pinAt`, `slotAt`, `centersAt`, `meterAt` |
 | `moonpace` | (none) | `slowAt` |
+| `cassettes` | | `betaAt`, `vhsAt`, `beta2At` |
+| `tapereel` | | `halfAt` |
+| `tapehours` | `steps` (`who`, `hours`, `at`), `beta0`, `vhs0` | |
+| `tapeyears` | `text`, `text2` | `bestAt`, `vhsAt` |
+| `tapeshare` | `items` (`year`, `beta`, `at`) | |
+| `tapeshelf` | `from`, `to` | `fillAt` |
+| `taperatio` | | `fillAt` |
 | `endcard` | (uses `fullVideo`) | |
 
 The rules from CLAUDE.md apply to every word on screen:

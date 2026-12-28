@@ -1,0 +1,1242 @@
+{
+ "title": "Betamax vs VHS",
+ "mood": "upbeat",
+ "cast": {
+  "newt": {
+   "kind": "newt"
+  },
+  "newt2": {
+   "kind": "newt"
+  }
+ },
+ "shots": [
+  {
+   "kind": "tapes",
+   "s": [
+    0
+   ],
+   "scene": "growth",
+   "go_at": "+0.3",
+   "tag": "1975 TO 1984"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 640,
+   "expr": "surprised",
+   "labels": [
+    {
+     "text": "BUT LOSING",
+     "at": "losing",
+     "color": "beam",
+     "size": 105,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    2,
+    3
+   ],
+   "scene": "pair",
+   "beta_at": "+0.2",
+   "vhs_at": "kinds"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    4,
+    5
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "TOO SHORT?",
+     "at": "short"
+    },
+    {
+     "name": "partners",
+     "label": "AND THE REST?",
+     "at": "part"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6,
+    7
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 640,
+   "expr": "calm",
+   "labels": [
+    {
+     "text": "NEWT",
+     "at": "Newt",
+     "color": "glow",
+     "size": 170,
+     "rot": 0,
+     "x": 1505
+    },
+    {
+     "text": "A NEUTRON STAR",
+     "at": "neutron",
+     "color": "beam",
+     "size": 75,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": [
+    {
+     "at": "collapse",
+     "expr": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    8
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "beta",
+     "label": "BETAMAX",
+     "at": "open"
+    },
+    {
+     "name": "vhs",
+     "label": "VHS",
+     "at": "both"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Two plastic boxes",
+   "sub": "JAPAN, 1975 AND 1976",
+   "hold": 1.6,
+   "bg": "#2A1610"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    9
+   ],
+   "scene": "room",
+   "show": "show",
+   "vcr": false,
+   "tag": "EARLY 1970s"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    10
+   ],
+   "scene": "room",
+   "show": "show",
+   "missed_at": "missed",
+   "vcr": false,
+   "labels": [
+    {
+     "text": "MISSED IT",
+     "at": "missed",
+     "color": "white",
+     "size": 100,
+     "rot": 0,
+     "x": 1560,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    11
+   ],
+   "scene": "room",
+   "show": "show",
+   "rec_at": "+0.7",
+   "clock": "8:00"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    12
+   ],
+   "scene": "reels",
+   "labels": [
+    {
+     "text": "MAGNETIC TAPE",
+     "at": "magnetic",
+     "color": "beam",
+     "size": 90,
+     "rot": 0,
+     "x": 960,
+     "y": 130
+    }
+   ],
+   "plain": true
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    13
+   ],
+   "scene": "room",
+   "show": "show",
+   "rec_at": "record",
+   "play_at": "later",
+   "play": "show",
+   "clock": "11:30",
+   "labels": [
+    {
+     "text": "WATCH LATER",
+     "at": "later",
+     "color": "white",
+     "size": 84,
+     "rot": 0,
+     "x": 1510,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    14,
+    15
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "vcr",
+     "label": "BETAMAX, 1975",
+     "at": "launched",
+     "who": "beta",
+     "s": 1.7
+    },
+    {
+     "name": "money",
+     "label": "ABOUT $800",
+     "at": "eight"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    16
+   ],
+   "scene": "pair",
+   "only": "beta",
+   "beta_at": "+0.1",
+   "book_at": "paperback"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    17
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "vhs",
+     "label": "VIDEO HOME SYSTEM",
+     "at": "Video"
+    }
+   ],
+   "tag": "JVC · 1976"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    18
+   ],
+   "scene": "pair",
+   "size_at": "wider",
+   "beta_at": "+0.0",
+   "vhs_at": "+0.0"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    19
+   ],
+   "scene": "pair",
+   "same_at": "same",
+   "beta_at": "+0.0",
+   "vhs_at": "+0.0"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    20
+   ],
+   "scene": "misfit",
+   "try_at": "play"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    21
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 1280,
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "A FORMAT WAR",
+     "at": "format",
+     "color": "beam",
+     "size": 87,
+     "rot": 0,
+     "x": 415
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "versus",
+   "s": [
+    22
+   ],
+   "left": {
+    "who": "newt",
+    "title": "BETAMAX?",
+    "at": "+0.1",
+    "expr": "curious",
+    "s": 0.9
+   },
+   "right": {
+    "who": "newt2",
+    "title": "VHS?",
+    "at": "side",
+    "expr": "thinking",
+    "s": 0.9
+   },
+   "colors": [
+    "#E9A878",
+    "#9CCFC9"
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "One hour or two",
+   "sub": "THE RACE FOR TIME",
+   "hold": 1.6,
+   "bg": "#2A1610"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    23,
+    26
+   ],
+   "scene": "pair",
+   "beta_at": "+0.0",
+   "vhs_at": "+0.0",
+   "hours_at": "one",
+   "hours2_at": "VHS"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    27,
+    28
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "VHS ON SALE",
+     "at": "October",
+     "top": "OCT 1976",
+     "text": "VHS"
+    },
+    {
+     "name": "calendar",
+     "label": "2-HOUR BETAMAX",
+     "at": "Five",
+     "top": "MAR 1977",
+     "text": "2 H"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    29
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 640,
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "SAME SMALL BOX?",
+     "at": "same",
+     "color": "beam",
+     "size": 70,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    30
+   ],
+   "scene": "reels",
+   "half_at": "half"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    31
+   ],
+   "scene": "picture",
+   "soft": true,
+   "labels": [
+    {
+     "text": "LESS DETAIL (EXAGGERATED)",
+     "at": "less",
+     "color": "white",
+     "size": 84,
+     "rot": 0,
+     "x": 960,
+     "y": 110
+    }
+   ],
+   "names": [
+    "1 HOUR",
+    "2 HOURS"
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    32,
+    33
+   ],
+   "scene": "room",
+   "show": "game",
+   "rec_at": "+0.0",
+   "clock": "4:00",
+   "tag": "RCA'S REQUEST · 1977",
+   "labels": [
+    {
+     "text": "A WHOLE GAME",
+     "at": "whole",
+     "color": "white",
+     "size": 92,
+     "rot": 0,
+     "x": 1500,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    34
+   ],
+   "color": "#F1D9A8",
+   "value": {
+    "from": 0,
+    "to": 70,
+    "at": "seventy",
+    "color": "#B5481E"
+   },
+   "caption": "ENGINEERS"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    35
+   ],
+   "scene": "hours",
+   "steps": [
+    {
+     "who": "beta",
+     "hours": 2,
+     "text": "2 H",
+     "at": "+0.0"
+    },
+    {
+     "who": "vhs",
+     "hours": 2,
+     "text": "2 H",
+     "at": "+0.0"
+    },
+    {
+     "who": "vhs",
+     "hours": 4,
+     "text": "4 HOURS",
+     "at": "four"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    36,
+    37
+   ],
+   "scene": "hours",
+   "steps": [
+    {
+     "who": "beta",
+     "hours": 3,
+     "text": "3 H",
+     "at": "+0.0"
+    },
+    {
+     "who": "vhs",
+     "hours": 4,
+     "text": "4 HOURS",
+     "at": "+0.0"
+    },
+    {
+     "who": "beta",
+     "hours": 4.5,
+     "text": "4.5 HOURS",
+     "at": "half"
+    },
+    {
+     "who": "vhs",
+     "hours": 6,
+     "text": "6 HOURS",
+     "at": "Months"
+    }
+   ],
+   "tag": "1979"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    38,
+    39
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 1280,
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "A BETTER PICTURE?",
+     "at": "better",
+     "color": "beam",
+     "size": 61,
+     "rot": 0,
+     "x": 415
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    40,
+    41
+   ],
+   "scene": "picture",
+   "zoom_at": "slightly",
+   "labels": [
+    {
+     "text": "SLIGHTLY SHARPER?",
+     "at": "sharper",
+     "color": "white",
+     "size": 74,
+     "rot": 0,
+     "x": 510,
+     "y": 110
+    },
+    {
+     "text": "NO DIFFERENCE?",
+     "at": "Others",
+     "color": "white",
+     "size": 74,
+     "rot": 0,
+     "x": 1410,
+     "y": 110
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    42
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 640,
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "WHAT DECIDED IT?",
+     "at": "decided",
+     "color": "beam",
+     "size": 65,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "icon",
+   "s": [
+    43,
+    44
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "LONGER TAPES?",
+     "at": "longer"
+    },
+    {
+     "name": "partners",
+     "label": "SOMETHING BIGGER?",
+     "at": "Three"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The bigger family",
+   "sub": "1974 TO 1984",
+   "hold": 1.6,
+   "bg": "#2A1610"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    45,
+    46
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "vhs",
+     "label": "IT HELPED",
+     "at": "helped"
+    },
+    {
+     "name": "factory2",
+     "label": "MAKERS",
+     "at": "mattered"
+    },
+    {
+     "name": "shelf",
+     "label": "SELLERS",
+     "at": "machines"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    47,
+    48
+   ],
+   "scene": "solo",
+   "join_at": "hoping",
+   "back_at": "worried",
+   "labels": [
+    {
+     "text": "1 HOUR IS TOO SHORT",
+     "at": "short",
+     "color": "beam",
+     "size": 80,
+     "rot": 0,
+     "x": 960,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    49
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "vcr",
+     "label": "SONY'S OWN NAME",
+     "at": "+0.2",
+     "who": "beta",
+     "s": 1.7
+    },
+    {
+     "name": "vcr",
+     "label": "SOMEONE ELSE'S?",
+     "at": "others",
+     "s": 1.7
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    50
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 1280,
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "IT HAD WORKED BEFORE",
+     "at": "way",
+     "color": "beam",
+     "size": 52,
+     "rot": 0,
+     "x": 415
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    51,
+    52
+   ],
+   "scene": "supply",
+   "go_at": "built"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    53
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "partners",
+     "label": "JVC'S PARENT COMPANY",
+     "at": "parent"
+    }
+   ],
+   "tag": "MATSUSHITA · 1977"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    54,
+    55
+   ],
+   "scene": "factory",
+   "vhs_at": "hundred",
+   "beta_at": "whole",
+   "vhs_text": "MATSUSHITA ALONE",
+   "beta_text": "ALL OF BETAMAX",
+   "title": "1978 · 1 BOX = 5,000 MACHINES"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    56,
+    57
+   ],
+   "scene": "family",
+   "vhs_at": "forty",
+   "beta_at": "Betamax",
+   "tag": "BY 1984"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    58,
+    59
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "book",
+     "label": "HIS 1986 BOOK",
+     "at": "Akio"
+    },
+    {
+     "name": "partners",
+     "label": "A BIGGER FAMILY",
+     "at": "harder"
+    }
+   ],
+   "tag": "AKIO MORITA, CO-FOUNDER OF SONY"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    60,
+    63
+   ],
+   "scene": "share",
+   "years": [
+    {
+     "year": 1977,
+     "beta": 56,
+     "at": "seventy-seven"
+    },
+    {
+     "year": 1978,
+     "beta": 40,
+     "at": "four"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The rental shelf",
+   "sub": "THE 1980s",
+   "hold": 1.6,
+   "bg": "#2A1610"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    64
+   ],
+   "scene": "room",
+   "show": "show",
+   "rec_at": "record",
+   "clock": "8:00"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    65
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "shelf",
+     "label": "MOVIES TO RENT",
+     "at": "renting"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    66,
+    69
+   ],
+   "scene": "shelf",
+   "beta": 0.45,
+   "steps": [
+    {
+     "beta": 0.32,
+     "at": "buys more"
+    },
+    {
+     "beta": 0.18,
+     "at": "customer sees"
+    },
+    {
+     "beta": 0.07,
+     "at": "machine"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    70,
+    71
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "repeat",
+     "label": "THE BANDWAGON EFFECT",
+     "at": "bandwagon"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    72,
+    73
+   ],
+   "scene": "share",
+   "years": [
+    {
+     "year": 1978,
+     "beta": 40,
+     "at": "+0.0"
+    },
+    {
+     "year": 1980,
+     "beta": 34,
+     "at": "already"
+    },
+    {
+     "year": 1982,
+     "beta": 28,
+     "at": "researchers"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    74
+   ],
+   "scene": "shelf",
+   "beta": 0.07,
+   "steps": [
+    {
+     "beta": 0.0,
+     "at": "left"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO SECOND PLACE",
+     "at": "second",
+     "color": "white",
+     "size": 120,
+     "rot": 0,
+     "x": 960,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    75
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 1280,
+   "expr": "surprised",
+   "labels": [
+    {
+     "text": "THE STRANGE PART",
+     "at": "strange",
+     "color": "beam",
+     "size": 65,
+     "rot": 0,
+     "x": 415
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    76,
+    77
+   ],
+   "scene": "growth",
+   "go_at": "growing",
+   "best_at": "six"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    78,
+    79
+   ],
+   "scene": "growth",
+   "still": true,
+   "best_at": "+0.0",
+   "vhs_at": "+0.1",
+   "title": "MACHINES MADE EACH YEAR: BETAMAX (ORANGE), VHS (TEAL)",
+   "labels": [
+    {
+     "text": "ALMOST 4 TO 1",
+     "at": "almost",
+     "color": "beam",
+     "size": 120,
+     "rot": 0,
+     "x": 620,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    80
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 640,
+   "expr": "thinking",
+   "labels": [
+    {
+     "text": "THEN IT COLLAPSED",
+     "at": "collapsed",
+     "color": "beam",
+     "size": 61,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    81
+   ],
+   "scene": "three00",
+   "fill_at": "every",
+   "tag": "MACHINES MADE, 1988 · JVC FIGURES"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    82
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "vcr",
+     "label": "SONY ADDS VHS",
+     "at": "added",
+     "who": "vhs"
+    }
+   ],
+   "tag": "1988"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    83,
+    84
+   ],
+   "scene": "court",
+   "tag": "US SUPREME COURT"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    85
+   ],
+   "scene": "court",
+   "vote_at": "five",
+   "tag": "JANUARY 1984"
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    86
+   ],
+   "scene": "room",
+   "show": "show",
+   "rec_at": "Taping",
+   "clock": "9:00",
+   "labels": [
+    {
+     "text": "FAIR USE",
+     "at": "fair",
+     "color": "white",
+     "size": 120,
+     "rot": 0,
+     "x": 1520,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    87,
+    89
+   ],
+   "scene": "finish",
+   "start": 1975,
+   "end": 2018,
+   "marks": [
+    {
+     "year": 2002,
+     "text": "LAST BETAMAX RECORDERS: 2002",
+     "at": "two thousand",
+     "who": "beta",
+     "h": 180,
+     "size": 56,
+     "up": true,
+     "x": 1120
+    },
+    {
+     "year": 2016.2,
+     "text": "LAST BETAMAX TAPES: MARCH 2016",
+     "at": "March",
+     "who": "beta",
+     "h": 330,
+     "size": 62,
+     "up": true,
+     "x": 1330
+    },
+    {
+     "year": 2016.6,
+     "text": "LAST KNOWN VHS RECORDERS: JULY 2016",
+     "at": "Four",
+     "who": "vhs",
+     "h": 220,
+     "size": 62,
+     "up": false,
+     "x": 1180
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    90
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "disc",
+     "label": "DISCS",
+     "at": "discs"
+    },
+    {
+     "name": "stream",
+     "label": "STREAMING",
+     "at": "streaming"
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    91
+   ],
+   "scene": "pair",
+   "beta_at": "+0.0",
+   "vhs_at": "+0.0",
+   "labels": [
+    {
+     "text": "A BETTER BOX?",
+     "at": "better",
+     "color": "white",
+     "size": 90,
+     "rot": 0,
+     "x": 520,
+     "y": 860
+    },
+    {
+     "text": "A LONGER TAPE?",
+     "at": "longer",
+     "color": "white",
+     "size": 90,
+     "rot": 0,
+     "x": 1370,
+     "y": 860
+    }
+   ]
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    92
+   ],
+   "scene": "family",
+   "vhs_at": "+0.2",
+   "beta_at": "+0.0",
+   "tag": "WHO CAME ALONG"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    93
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "x": 1280,
+   "expr": "insight",
+   "labels": [
+    {
+     "text": "SUBSCRIBE",
+     "at": "subscribe",
+     "color": "beam",
+     "size": 117,
+     "rot": 0,
+     "x": 415
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    94
+   ],
+   "who": "newt",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "color": "#1D3463",
+   "x": 640,
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "NEXT: THE CHIP MACHINE",
+     "at": "machine",
+     "color": "beam",
+     "size": 47,
+     "rot": 0,
+     "x": 1505
+    }
+   ],
+   "beats": []
+  }
+ ]
+}

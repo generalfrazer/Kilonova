@@ -1,0 +1,118 @@
+{
+ "id": "E01-S1",
+ "title": "Did a Short Tape Sink Betamax?",
+ "fullVideo": "Betamax vs VHS: Was the Tape Really Too Short?",
+ "tail": 2.0,
+ "captionDisplay": [
+  [
+   "nineteen seventy-six",
+   "1976"
+  ],
+  [
+   "four and a half",
+   "4.5"
+  ]
+ ],
+ "newt": [
+  {
+   "at": "@start",
+   "expr": "curious"
+  },
+  {
+   "at": "It's only",
+   "expr": "insight"
+  },
+  {
+   "at": "The trick",
+   "expr": "pointing"
+  },
+  {
+   "at": "Then VHS",
+   "expr": "surprised"
+  },
+  {
+   "at": "The extra time",
+   "expr": "calm"
+  },
+  {
+   "at": "But researchers",
+   "expr": "insight"
+  },
+  {
+   "at": "The full story",
+   "expr": "insight",
+   "place": "hero"
+  }
+ ],
+ "visuals": [
+  {
+   "at": "@start",
+   "type": "cassettes",
+   "betaAt": "one hour",
+   "vhsAt": "held two"
+  },
+  {
+   "at": "VHS went",
+   "type": "bigtext",
+   "kicker": "VHS WENT ON SALE",
+   "text": "Oct 1976",
+   "sub": "Two-hour Betamax: March 1977",
+   "subAt": "Five months"
+  },
+  {
+   "at": "The cassette",
+   "type": "tapereel",
+   "halfAt": "half the speed"
+  },
+  {
+   "at": "Then VHS",
+   "type": "tapehours",
+   "steps": [
+    {
+     "who": "vhs",
+     "hours": 4,
+     "at": "four hours"
+    },
+    {
+     "who": "beta",
+     "hours": 4.5,
+     "at": "four and a half"
+    },
+    {
+     "who": "vhs",
+     "hours": 6,
+     "at": "reached six"
+    }
+   ]
+  },
+  {
+   "at": "The extra time",
+   "type": "bigtext",
+   "kicker": "WHAT RESEARCHERS SAY",
+   "text": "Partners and factories",
+   "sub": "Longer tapes helped too",
+   "subAt": "extra time"
+  },
+  {
+   "at": "The full story",
+   "type": "endcard"
+  }
+ ],
+ "sources": [
+  {
+   "at": "Five months",
+   "text": "Business History Review, 1992",
+   "seconds": 4
+  },
+  {
+   "at": "Then VHS",
+   "text": "Business History Review, 1992",
+   "seconds": 5
+  },
+  {
+   "at": "But researchers",
+   "text": "Cusumano, Mylonadis, Rosenbloom, 1992",
+   "seconds": 5
+  }
+ ]
+}

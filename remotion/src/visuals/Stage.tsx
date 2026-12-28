@@ -12,6 +12,7 @@ import {Ideas} from './Ideas';
 import {Cycle, EclipseDial, GearWheel, MoonPace, PinSlot} from './Mechanism';
 import {Printout} from './Printout';
 import {Scale} from './Scale';
+import {Cassettes, TapeHours, TapeRatio, TapeReel, TapeShare, TapeShelf, TapeYears} from './Tapes';
 import {Telescope} from './Telescope';
 import type {VisualProps} from './types';
 
@@ -33,6 +34,13 @@ export const VISUALS: Record<string, React.FC<VisualProps>> = {
 	cycle: Cycle,
 	pinslot: PinSlot,
 	moonpace: MoonPace,
+	cassettes: Cassettes,
+	tapereel: TapeReel,
+	tapehours: TapeHours,
+	tapeyears: TapeYears,
+	tapeshare: TapeShare,
+	tapeshelf: TapeShelf,
+	taperatio: TapeRatio,
 	endcard: EndCard,
 };
 

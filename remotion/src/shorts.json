@@ -5,5 +5,7 @@
   {"id": "E02-S1", "folder": "E02-concorde/shorts/S1"},
   {"id": "E02-S2", "folder": "E02-concorde/shorts/S2"},
   {"id": "E03-S1", "folder": "E03-antikythera/shorts/S1"},
-  {"id": "E03-S2", "folder": "E03-antikythera/shorts/S2"}
+  {"id": "E03-S2", "folder": "E03-antikythera/shorts/S2"},
+  {"id": "E01-S1", "folder": "E01-betamax/shorts/S1"},
+  {"id": "E01-S2", "folder": "E01-betamax/shorts/S2"}
 ]
