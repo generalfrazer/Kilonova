@@ -206,12 +206,12 @@
    "clock": "11:30",
    "labels": [
     {
-     "text": "WATCH IT LATER",
+     "text": "WATCH LATER",
      "at": "later",
      "color": "white",
      "size": 84,
      "rot": 0,
-     "x": 1500,
+     "x": 1510,
      "y": 170
     }
    ]
@@ -228,7 +228,8 @@
      "name": "vcr",
      "label": "BETAMAX, 1975",
      "at": "launched",
-     "who": "beta"
+     "who": "beta",
+     "s": 1.7
     },
     {
      "name": "money",
@@ -353,7 +354,7 @@
    "beta_at": "+0.0",
    "vhs_at": "+0.0",
    "hours_at": "one",
-   "hours2_at": "two"
+   "hours2_at": "VHS"
   },
   {
    "kind": "icon",
@@ -420,11 +421,11 @@
     {
      "text": "A LITTLE LESS DETAIL",
      "at": "less",
-     "color": "ink",
+     "color": "white",
      "size": 84,
      "rot": 0,
      "x": 960,
-     "y": 120
+     "y": 110
     }
    ],
    "names": [
@@ -526,24 +527,47 @@
      "who": "vhs",
      "hours": 6,
      "text": "6 HOURS",
-     "at": "six"
+     "at": "Months"
     }
    ],
    "tag": "1979"
   },
   {
-   "kind": "tapes",
+   "kind": "closeup",
    "s": [
     38,
+    39
+   ],
+   "who": "newt",
+   "side": "right",
+   "set": "void",
+   "time": "day",
+   "color": "#8A4A2C",
+   "expr": "curious",
+   "labels": [
+    {
+     "text": "A BETTER PICTURE?",
+     "at": "better",
+     "color": "beam",
+     "size": 92,
+     "rot": 0
+    }
+   ],
+   "beats": []
+  },
+  {
+   "kind": "tapes",
+   "s": [
+    40,
     41
    ],
    "scene": "picture",
-   "zoom_at": "picture",
+   "zoom_at": "slightly",
    "labels": [
     {
      "text": "SLIGHTLY SHARPER?",
-     "at": "slightly",
-     "color": "ink",
+     "at": "sharper",
+     "color": "white",
      "size": 74,
      "rot": 0,
      "x": 510,
@@ -551,8 +575,8 @@
     },
     {
      "text": "NO DIFFERENCE?",
-     "at": "difference at",
-     "color": "ink",
+     "at": "Others",
+     "color": "white",
      "size": 74,
      "rot": 0,
      "x": 1410,
@@ -598,7 +622,7 @@
     {
      "name": "partners",
      "label": "SOMETHING BIGGER?",
-     "at": "bigger"
+     "at": "Three"
     }
    ]
   },
@@ -624,13 +648,13 @@
     },
     {
      "name": "factory2",
-     "label": "WHO MADE THEM",
-     "at": "making"
+     "label": "MAKERS",
+     "at": "mattered"
     },
     {
      "name": "shelf",
-     "label": "WHO SOLD THEM",
-     "at": "selling"
+     "label": "SELLERS",
+     "at": "machines"
     }
    ]
   },
@@ -665,13 +689,15 @@
     {
      "name": "vcr",
      "label": "SONY'S OWN NAME",
-     "at": "reluctant",
-     "who": "beta"
+     "at": "+0.2",
+     "who": "beta",
+     "s": 1.7
     },
     {
      "name": "vcr",
      "label": "SOMEONE ELSE'S?",
-     "at": "names"
+     "at": "others",
+     "s": 1.7
     }
    ]
   },
@@ -707,9 +733,24 @@
    "go_at": "built"
   },
   {
+   "kind": "icon",
+   "s": [
+    53
+   ],
+   "color": "#F1D9A8",
+   "icons": [
+    {
+     "name": "partners",
+     "label": "JVC'S PARENT COMPANY",
+     "at": "parent"
+    }
+   ],
+   "tag": "MATSUSHITA · 1977"
+  },
+  {
    "kind": "tapes",
    "s": [
-    53,
+    54,
     55
    ],
    "scene": "factory",
@@ -717,7 +758,7 @@
    "beta_at": "whole",
    "vhs_text": "MATSUSHITA ALONE",
    "beta_text": "ALL OF BETAMAX",
-   "tag": "1978"
+   "title": "1978 · 1 BOX = 5,000 MACHINES"
   },
   {
    "kind": "tapes",
@@ -727,7 +768,7 @@
    ],
    "scene": "family",
    "vhs_at": "forty",
-   "beta_at": "about twelve",
+   "beta_at": "Betamax",
    "tag": "BY 1984"
   },
   {
@@ -737,7 +778,7 @@
     59
    ],
    "who": "newt",
-   "side": "left",
+   "side": "right",
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
@@ -745,10 +786,12 @@
    "labels": [
     {
      "text": "A BIGGER FAMILY",
-     "at": "family",
+     "at": "companies",
      "color": "beam",
-     "size": 100,
-     "rot": 0
+     "size": 92,
+     "rot": 0,
+     "x": 420,
+     "y": 330
     }
    ],
    "beats": [
@@ -757,12 +800,13 @@
      "expr": "thinking"
     }
    ],
+   "x": 1400,
    "lower_third": {
     "name": "AKIO MORITA",
-    "sub": "CO-FOUNDER OF SONY, IN HIS 1986 BOOK",
+    "sub": "CO-FOUNDER OF SONY",
     "at": "Akio",
-    "x": 900,
-    "y": 860
+    "x": 90,
+    "y": 800
    }
   },
   {
@@ -831,11 +875,11 @@
     },
     {
      "beta": 0.18,
-     "at": "next"
+     "at": "customer sees"
     },
     {
      "beta": 0.07,
-     "at": "even"
+     "at": "machine"
     }
    ]
   },
@@ -987,7 +1031,7 @@
     81
    ],
    "scene": "three00",
-   "fill_at": "three",
+   "fill_at": "every",
    "tag": "1988"
   },
   {
@@ -1057,13 +1101,13 @@
    "marks": [
     {
      "year": 2002,
-     "text": "LAST BETAMAX RECORDERS",
+     "text": "LAST BETAMAX RECORDERS: 2002",
      "at": "two thousand",
      "who": "beta",
      "h": 180,
-     "size": 62,
+     "size": 56,
      "up": true,
-     "x": 1230
+     "x": 1120
     },
     {
      "year": 2016.2,
@@ -1113,7 +1157,27 @@
    ],
    "scene": "pair",
    "beta_at": "+0.0",
-   "vhs_at": "+0.0"
+   "vhs_at": "+0.0",
+   "labels": [
+    {
+     "text": "A BETTER BOX?",
+     "at": "better",
+     "color": "white",
+     "size": 90,
+     "rot": 0,
+     "x": 520,
+     "y": 860
+    },
+    {
+     "text": "A LONGER TAPE?",
+     "at": "longer",
+     "color": "white",
+     "size": 90,
+     "rot": 0,
+     "x": 1370,
+     "y": 860
+    }
+   ]
   },
   {
    "kind": "tapes",
@@ -1123,17 +1187,7 @@
    "scene": "family",
    "vhs_at": "+0.2",
    "beta_at": "+0.0",
-   "labels": [
-    {
-     "text": "WHO CAME ALONG",
-     "at": "came",
-     "color": "beam",
-     "size": 90,
-     "rot": 0,
-     "x": 960,
-     "y": 100
-    }
-   ]
+   "tag": "WHO CAME ALONG"
   },
   {
    "kind": "closeup",
@@ -1173,7 +1227,7 @@
      "text": "NEXT: THE CHIP MACHINE",
      "at": "machine",
      "color": "beam",
-     "size": 80,
+     "size": 70,
      "rot": 0
     }
    ]

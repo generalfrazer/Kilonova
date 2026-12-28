@@ -347,7 +347,7 @@ def make_kind(Shot, Actor):
                 for i in range(m): row, cl = divmod(i, 5); recorder(c, x - 272 + cl * 136, base - row * 118, .205, who, False, t)
                 line(c, x - 360, base + 40, x + 360, base + 40, LW * 1.4, CREAMY)
                 if k > 0: note(c, f"{int(n * k):,},000 A MONTH" if k > .02 else "", x, 880, 88, CREAMY, stroke=14, max_w=760); note(c, self.spec.get(who + "_text", WHO[who][1]), x, 985, 72, '#FFD98A' if who == "beta" else '#9FE6DF', stroke=12, max_w=780)
-            note(c, "1 BOX = 5,000 MACHINES", 960, 110, 52, CREAMY, stroke=9)
+            note(c, self.spec.get("title", "1 BOX = 5,000 MACHINES"), 960, 110, 60, CREAMY, stroke=9)
 
         # --- share
         def d_share(self, c, t):
@@ -388,8 +388,9 @@ def make_kind(Shot, Actor):
                 rect(c, xb - bw / (1 + v), base - hb, xb + bw / (1 + v), base, ORANGE, LW)
                 if two: hv = min(h * a / top, h + 420) * v; rect(c, x + bw * .06, base - hv, x + bw * 1.04, base, TEAL, LW)
                 note(c, str(y), x, base + 62, 50, CREAMY, u, max_w=step * .95)
-                if y == 1984 and self.on("best", t, .4, 0) > 0: note(c, "6.0 M", xb if two else x, base - hb - 26, 76, '#FFD98A', self.on("best", t, .4, 0), stroke=12, max_w=230 if not two else 130)
+                if y == 1984 and self.on("best", t, .4, 0) > 0: note(c, "6.0 M", x - 62 if two else x, base - hb - 26, 76, '#FFD98A', self.on("best", t, .4, 0), stroke=12, max_w=230 if not two else 130)
                 if y == 1984 and v >= 1: note(c, "23.5 M", x + bw * .3, base - h * a / top - 26, 76, '#9FE6DF', stroke=12, max_w=260)
+            line(c, x0 - 20, base, 1790, base, LW * 1.6, CREAMY)
             note(c, self.spec.get("title", "BETAMAX MACHINES MADE EACH YEAR"), 960, 118, 72, CREAMY, stroke=12, max_w=1500)
 
         # --- three00
@@ -409,6 +410,7 @@ def make_kind(Shot, Actor):
             for i in range(3): rect(c, x - 500 - i * 40, 760 + i * 46, x + 500 + i * 40, 806 + i * 46, CREAMY, LW)
             v = self.q.get("vote")
             if v is not None:
+                rect(c, 230, 460, 1690, 760, COCOA, LW * 1.3, r=22)
                 for i in range(9):
                     k = pop(K(t, v + i * .09, .3)); yes = i < 5; px = 330 + i * 150 + (60 if not yes else 0)
                     if k > 0: circ(c, px, 560, 60 * k, '#4E9A5B' if yes else '#8B8F99', LW * 1.3)
