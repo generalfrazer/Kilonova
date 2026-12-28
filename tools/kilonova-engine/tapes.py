@@ -10,18 +10,18 @@ All shared fields work too (labels, stamp, tag, lower_third, chars such as Newt)
 
 scene    what it shows                                       extra fields (every *_at is a cue)
 room     a 1970s living room: TV, recorder, wall clock       show: show|movie|snow|game, rec_at, play_at, missed_at
-pair     the two cassettes at true relative size             beta_at, vhs_at, size_at, book_at, hours_at (1 hour, 2 hours), same_at (tape width)
+pair     the two cassettes at true relative size             beta_at, vhs_at, size_at, book_at, hours_at (1 hour), hours2_at (2 hours), same_at (tape width)
 misfit   a cassette that doesn't fit the other machine       try_at
-reels    tape running from reel to reel                      half_at (half speed), detail_at
+reels    tape running from reel to reel                      half_at (half speed), plain: true (no caption)
 hours    recording-time race, drawn to scale                 steps: [{"who": beta|vhs, "hours", "text", "at"}]
-picture  the same picture from both machines                 zoom_at
+picture  the same picture from both machines                 zoom_at, soft: true (second one a little less sharp), names: [left, right]
 family   companies gathering around each format              beta, vhs (counts), beta_at, vhs_at
 solo     one machine, partners looking on                    join_at, back_at
 supply   machines going out from one factory to partners     go_at
 factory  monthly capacity, one box = 5,000 machines          beta, vhs (thousands), beta_at, vhs_at
 share    each year's new machines, split by format           years: [{"year", "beta", "at"}]
 shelf    a rental store's shelf filling with one format      steps: [{"beta": 0-1, "at"}]
-growth   Betamax machines made per year, 1975 to 1984        vhs_at (adds VHS on the same scale), best_at, fall_at (1985 to 1988)
+growth   Betamax machines made per year, 1975 to 1984        vhs_at (adds VHS on the same scale), best_at, fall_at (1985 to 1988), still: true (columns already up)
 three00  300 VHS machines for one Betamax                    fill_at
 court    a courthouse and a five-to-four vote                vote_at
 finish   a line of years                                     start, end, step, marks: [{"year", "text", "at", "who"}]
@@ -257,7 +257,7 @@ def make_kind(Shot, Actor):
                 if k > 0:
                     q = w * s / 2 * k; line(c, x - q, 660, x + q, 660, 10, CREAMY); [line(c, x + e * q, 636, x + e * q, 684, 10, CREAMY) for e in (-1, 1)]; note(c, txt, x, 800, 88, CREAMY, k, stroke=14, max_w=700)
             for x, n, i in ((xb, 1, 0), (xv, 2, 1)):
-                k = K(t, self.q.get("hours", 1e9) + i * self.spec.get("gap", .5), .4)
+                k = K(t, self.q.get("hours2" if i else "hours", 1e9), .4)
                 if k > 0: note(c, f"{n} HOUR" + ("S" if n > 1 else ""), x, 850, 150 * back(k, 1.3), '#FFD98A' if n == 1 else '#9FE6DF', stroke=18, max_w=720)
             if sm > 0:
                 for x in (xb, xv): c.drawRect(skia.Rect(x - 300 * sm, 690, x + 300 * sm, 741), fp('#5A3A2A')); c.drawRect(skia.Rect(x - 300 * sm, 690, x + 300 * sm, 741), ink(LW)); line(c, x - 290 * sm, 700, x + 290 * sm, 700, 4, '#8A6450')
@@ -290,7 +290,8 @@ def make_kind(Shot, Actor):
                 x = 330 + ((i * 63 + ph * 150) % 1323); 
                 if x < 1580: line(c, x, by - 20, x, by + 20, 7, '#C99B7E')
             for x in (330, 1590): circ(c, x, by, 44, '#C9CCD2', LW * 1.2)
-            circ(c, 960, by + 6, 0, CREAMY, 0); note(c, "FULL SPEED", 960, 910, 100, CREAMY, 1 - k, stroke=15); note(c, "HALF SPEED = 2 HOURS", 960, 910, 110, '#FFD98A', k, stroke=16, max_w=1500)
+            if self.spec.get("plain"): return
+            note(c, "FULL SPEED", 960, 910, 100, CREAMY, 1 - k, stroke=15); note(c, "HALF SPEED = 2 HOURS", 960, 910, 110, '#FFD98A', k, stroke=16, max_w=1500)
 
         # --- hours
         def d_hours(self, c, t):
@@ -307,8 +308,9 @@ def make_kind(Shot, Actor):
 
         def d_picture(self, c, t):
             tv(c, 510, 500, 1.02, "show", t); tv(c, 1410, 500, 1.02, "show", t); z = self.on("zoom", t, .5, 0)
-            c.save(); p = skia.Path(); p.addRect(skia.Rect(1078, 320, 1605, 662)); c.clipPath(p, True)  # a barely visible softness on one side
-            c.restore(); note(c, "BETAMAX", 510, 935, 100, '#FFD98A', stroke=15); note(c, "VHS", 1410, 935, 100, '#9FE6DF', stroke=15)
+            if self.spec.get("soft"):  # a faint double image: a little less detail, exaggerated for the eye
+                for dx, a in ((9, 110), (-9, 80)): c.saveLayerAlpha(None, a); screen(c, 1410 - 70 * 1.02 + dx, 500 - 11 * 1.02, 520 * 1.02, 340 * 1.02, "show", t); c.restore()
+            nm = self.spec.get("names", ["BETAMAX", "VHS"]); note(c, nm[0], 510, 935, 100, '#FFD98A', stroke=15); note(c, nm[1], 1410, 935, 100, '#FFD98A' if self.spec.get("soft") else '#9FE6DF', stroke=15)
             if z > 0: k = back(z, 1.4); c.save(); c.translate(960, 480); c.scale(k, k); circ(c, 0, 0, 104, RED, LW * 1.3); note(c, "?", 0, 60, 180, '#FFFFFF'); c.restore()
 
         # --- family
@@ -377,7 +379,7 @@ def make_kind(Shot, Actor):
         # --- growth
         def d_growth(self, c, t):
             v, f = self.on("vhs", t, 1.2, 0), self.on("fall", t, 1.2, 0); top = 6500 if v == 0 else lerp(6500, 24500, ease(v)); x0, base, h = 190, 850, 610
-            yrs = [y for y in MADE if y <= 1984]; n = lerp(10, 14, ease(f)); step = 1580 / n; g0 = self.q.get("go", self.t0 + .2)
+            yrs = [y for y in MADE if y <= 1984]; n = lerp(10, 14, ease(f)); step = 1580 / n; g0 = -99 if self.spec.get("still") else self.q.get("go", self.t0 + .2)
             line(c, x0 - 20, base, 1790, base, LW * 1.6, CREAMY)
             for i, y in enumerate(list(MADE) if f > 0 else yrs):
                 b, a = MADE[y]; x = x0 + (i + .5) * step; u = ease_out(K(t, g0 + i * .16, .5)) * (f if y > 1984 else 1); two = v > 0; bw = step * (.36 if two else .33)

@@ -1,0 +1,120 @@
+{
+ "id": "E01-S2",
+ "title": "Betamax's Best Year Was a Losing Year",
+ "fullVideo": "Betamax vs VHS: Was the Tape Really Too Short?",
+ "tail": 2.0,
+ "captionDisplay": [
+  [
+   "nineteen eighty-four",
+   "1984"
+  ],
+  [
+   "nineteen seventy-seven",
+   "1977"
+  ],
+  [
+   "nineteen eighty-eight",
+   "1988"
+  ],
+  [
+   "twenty-three million",
+   "23 million"
+  ]
+ ],
+ "newt": [
+  {
+   "at": "@start",
+   "expr": "surprised"
+  },
+  {
+   "at": "In nineteen",
+   "expr": "pointing"
+  },
+  {
+   "at": "How does",
+   "expr": "thinking"
+  },
+  {
+   "at": "In nineteen",
+   "expr": "pointing"
+  },
+  {
+   "at": "Then came",
+   "expr": "surprised"
+  },
+  {
+   "at": "By nineteen",
+   "expr": "pointing"
+  },
+  {
+   "at": "The full story",
+   "expr": "insight",
+   "place": "hero"
+  }
+ ],
+ "visuals": [
+  {
+   "at": "@start",
+   "type": "tapeyears",
+   "bestAt": "six million",
+   "vhsAt": "twenty-three million"
+  },
+  {
+   "at": "How does",
+   "type": "bigtext",
+   "kicker": "HOW DO YOU GROW AND LOSE?",
+   "text": "The market grew faster",
+   "sub": "Both formats sold more every year",
+   "subAt": "growing faster"
+  },
+  {
+   "at": "In nineteen",
+   "type": "tapeshare",
+   "items": [
+    {
+     "year": 1977,
+     "beta": 56,
+     "at": "more than half"
+    },
+    {
+     "year": 1984,
+     "beta": 20,
+     "at": "one in five"
+    }
+   ]
+  },
+  {
+   "at": "Then came",
+   "type": "tapeshelf",
+   "fillAt": "stocking",
+   "from": 0.3,
+   "to": 0.04
+  },
+  {
+   "at": "By nineteen",
+   "type": "taperatio",
+   "fillAt": "three hundred"
+  },
+  {
+   "at": "The full story",
+   "type": "endcard"
+  }
+ ],
+ "sources": [
+  {
+   "at": "six million",
+   "text": "Business History Review, 1992",
+   "seconds": 5
+  },
+  {
+   "at": "more than half",
+   "text": "Business History Review, 1992",
+   "seconds": 5
+  },
+  {
+   "at": "three hundred",
+   "text": "JVC figures, in Business History Review, 1992",
+   "seconds": 4
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "lines": [
+  [
+   "TOO SHORT",
+   "white"
+  ],
+  [
+   "TO WIN?",
+   "beam"
+  ]
+ ],
+ "back": [
+  {
+   "icon": "beta",
+   "x": 540,
+   "y": 880,
+   "s": 2.1,
+   "rot": -6
+  }
+ ],
+ "front": [
+  {
+   "newt": "curious",
+   "x": 540,
+   "y": 1450,
+   "s": 1.6
+  }
+ ]
+}
