@@ -29,14 +29,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 640,
    "expr": "surprised",
    "labels": [
     {
      "text": "BUT LOSING",
      "at": "losing",
      "color": "beam",
-     "size": 130,
-     "rot": 0
+     "size": 105,
+     "rot": 0,
+     "x": 1545
     }
    ],
    "beats": []
@@ -82,6 +84,7 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 640,
    "expr": "calm",
    "labels": [
     {
@@ -89,15 +92,16 @@
      "at": "Newt",
      "color": "glow",
      "size": 170,
-     "rot": 0
+     "rot": 0,
+     "x": 1545
     },
     {
      "text": "A NEUTRON STAR",
      "at": "neutron",
      "color": "beam",
-     "size": 76,
+     "size": 75,
      "rot": 0,
-     "x": 1530
+     "x": 1545
     }
    ],
    "beats": [
@@ -301,14 +305,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 1280,
    "expr": "insight",
    "labels": [
     {
      "text": "A FORMAT WAR",
      "at": "format",
      "color": "beam",
-     "size": 110,
-     "rot": 0
+     "size": 87,
+     "rot": 0,
+     "x": 375
     }
    ],
    "beats": []
@@ -366,17 +372,17 @@
    "icons": [
     {
      "name": "calendar",
-     "label": "VHS: OCT 1976",
+     "label": "VHS ON SALE",
      "at": "October",
-     "top": "OCT",
-     "text": "1976"
+     "top": "OCT 1976",
+     "text": "VHS"
     },
     {
      "name": "calendar",
      "label": "2-HOUR BETAMAX",
      "at": "Five",
-     "top": "MAR",
-     "text": "1977"
+     "top": "MAR 1977",
+     "text": "2 H"
     }
    ]
   },
@@ -390,14 +396,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 640,
    "expr": "curious",
    "labels": [
     {
      "text": "SAME SMALL BOX?",
      "at": "same",
      "color": "beam",
-     "size": 96,
-     "rot": 0
+     "size": 70,
+     "rot": 0,
+     "x": 1545
     }
    ],
    "beats": []
@@ -419,7 +427,7 @@
    "soft": true,
    "labels": [
     {
-     "text": "A LITTLE LESS DETAIL",
+     "text": "LESS DETAIL (EXAGGERATED)",
      "at": "less",
      "color": "white",
      "size": 84,
@@ -507,8 +515,8 @@
    "steps": [
     {
      "who": "beta",
-     "hours": 2,
-     "text": "2 H",
+     "hours": 3,
+     "text": "3 H",
      "at": "+0.0"
     },
     {
@@ -543,14 +551,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 1280,
    "expr": "curious",
    "labels": [
     {
      "text": "A BETTER PICTURE?",
      "at": "better",
      "color": "beam",
-     "size": 92,
-     "rot": 0
+     "size": 61,
+     "rot": 0,
+     "x": 375
     }
    ],
    "beats": []
@@ -594,14 +604,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 640,
    "expr": "curious",
    "labels": [
     {
      "text": "WHAT DECIDED IT?",
      "at": "decided",
      "color": "beam",
-     "size": 100,
-     "rot": 0
+     "size": 65,
+     "rot": 0,
+     "x": 1545
     }
    ],
    "beats": []
@@ -711,14 +723,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 1280,
    "expr": "thinking",
    "labels": [
     {
      "text": "IT HAD WORKED BEFORE",
      "at": "way",
      "color": "beam",
-     "size": 78,
-     "rot": 0
+     "size": 52,
+     "rot": 0,
+     "x": 375
     }
    ],
    "beats": []
@@ -772,42 +786,25 @@
    "tag": "BY 1984"
   },
   {
-   "kind": "closeup",
+   "kind": "icon",
    "s": [
     58,
     59
    ],
-   "who": "newt",
-   "side": "right",
-   "set": "void",
-   "time": "day",
-   "color": "#8A4A2C",
-   "expr": "calm",
-   "labels": [
+   "color": "#F1D9A8",
+   "icons": [
     {
-     "text": "A BIGGER FAMILY",
-     "at": "companies",
-     "color": "beam",
-     "size": 92,
-     "rot": 0,
-     "x": 420,
-     "y": 330
+     "name": "book",
+     "label": "HIS 1986 BOOK",
+     "at": "Akio"
+    },
+    {
+     "name": "partners",
+     "label": "A BIGGER FAMILY",
+     "at": "harder"
     }
    ],
-   "beats": [
-    {
-     "at": "harder",
-     "expr": "thinking"
-    }
-   ],
-   "x": 1400,
-   "lower_third": {
-    "name": "AKIO MORITA",
-    "sub": "CO-FOUNDER OF SONY",
-    "at": "Akio",
-    "x": 90,
-    "y": 800
-   }
+   "tag": "AKIO MORITA, CO-FOUNDER OF SONY"
   },
   {
    "kind": "tapes",
@@ -958,14 +955,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 1280,
    "expr": "surprised",
    "labels": [
     {
      "text": "THE STRANGE PART",
      "at": "strange",
      "color": "beam",
-     "size": 100,
-     "rot": 0
+     "size": 65,
+     "rot": 0,
+     "x": 375
     }
    ],
    "beats": []
@@ -990,7 +989,7 @@
    "still": true,
    "best_at": "+0.0",
    "vhs_at": "+0.1",
-   "title": "MACHINES MADE EACH YEAR, IN BOTH FORMATS",
+   "title": "MACHINES MADE EACH YEAR: BETAMAX (ORANGE), VHS (TEAL)",
    "labels": [
     {
      "text": "ALMOST 4 TO 1",
@@ -1013,14 +1012,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 640,
    "expr": "thinking",
    "labels": [
     {
      "text": "THEN IT COLLAPSED",
      "at": "collapsed",
      "color": "beam",
-     "size": 90,
-     "rot": 0
+     "size": 61,
+     "rot": 0,
+     "x": 1545
     }
    ],
    "beats": []
@@ -1032,7 +1033,7 @@
    ],
    "scene": "three00",
    "fill_at": "every",
-   "tag": "1988"
+   "tag": "MACHINES MADE, 1988 · JVC FIGURES"
   },
   {
    "kind": "icon",
@@ -1199,14 +1200,16 @@
    "set": "void",
    "time": "day",
    "color": "#8A4A2C",
+   "x": 1280,
    "expr": "insight",
    "labels": [
     {
      "text": "SUBSCRIBE",
      "at": "subscribe",
      "color": "beam",
-     "size": 120,
-     "rot": 0
+     "size": 117,
+     "rot": 0,
+     "x": 375
     }
    ],
    "beats": []
@@ -1221,16 +1224,19 @@
    "set": "void",
    "time": "day",
    "color": "#1D3463",
+   "x": 640,
    "expr": "curious",
    "labels": [
     {
      "text": "NEXT: THE CHIP MACHINE",
      "at": "machine",
      "color": "beam",
-     "size": 70,
-     "rot": 0
+     "size": 47,
+     "rot": 0,
+     "x": 1545
     }
-   ]
+   ],
+   "beats": []
   }
  ]
 }

@@ -248,9 +248,9 @@ def make_kind(Shot, Actor):
             if only == "beta":
                 x = 640; self._drop(c, x, y, s, "beta", b, t)
                 if bk > 0:
-                    c.save(); c.translate(1330, y); c.scale(bk, bk); rect(c, -216, -360 * .58, 216, 360 * .58, '#C94B3B', LW * 1.2, r=6); rect(c, -216, -209, -180, 209, '#8E2F25', LW); rect(c, -140, -150, 180, -50, CREAMY, LW)
+                    c.save(); c.translate(1330, y); c.scale(bk, bk); c.scale(.95, 1.42); rect(c, -216, -209, 216, 209, '#C94B3B', LW * 1.2, r=6); rect(c, -216, -209, -180, 209, '#8E2F25', LW); rect(c, -140, -150, 180, -50, CREAMY, LW)
                     for i in range(2): line(c, -110, -116 + i * 34, 150 - i * 70, -116 + i * 34, 7, '#8A7A5C')
-                    c.drawCircle(20, 70, 62, fp(MUSTARD)); c.drawCircle(20, 70, 62, ink(LW)); c.restore(); note(c, "PAPERBACK BOOK", 1330, 700 - 20, 62, CREAMY, bk, stroke=12, max_w=560)
+                    c.drawCircle(20, 70, 62, fp(MUSTARD)); c.drawCircle(20, 70, 62, ink(LW)); c.restore(); note(c, "PAPERBACK BOOK", 1330, 830, 80, CREAMY, bk, stroke=12, max_w=560)
                 return
             xb, xv = 520, 1370; self._drop(c, xb, y, s, "beta", b, t); self._drop(c, xv, y, s, "vhs", v, t)
             for who, x, w, k, txt in (("beta", xb, 15.6, z if b else 0, "15.6 CM (6.1 IN)"), ("vhs", xv, 18.7, z, "18.7 CM (7.4 IN)")):
@@ -327,10 +327,10 @@ def make_kind(Shot, Actor):
         # --- solo: one maker and several partners
         def d_solo(self, c, t):
             j = self.on("join", t, .6, 0); r = self.on("back", t, .7, 0); recorder(c, 960, 330, .95, "beta", False, t); note(c, "SONY, 1974", 960, 520, 84, '#FFD98A', stroke=13)
-            for i in range(4):
-                x = 390 + i * 380; y = 780 - 40 * j + 70 * r; line(c, x, y - 78, lerp(x, 960, .45), lerp(y, 420, .45), 8, CREAMY, 190 * j * (1 - r)) if j > 0 else None
+            for i in range(3):
+                x = 480 + i * 480; y = 780 - 40 * j + 70 * r; line(c, x, y - 78, lerp(x, 960, .45), lerp(y, 420, .45), 8, CREAMY, 190 * j * (1 - r)) if j > 0 else None
                 c.save(); c.translate(x, y); c.scale(.5, .5); _ic_factory(c, t, {"fill": ['#C9CCD2', '#D9B48A', '#B9C58A', '#D99A84'][i]}); c.restore()
-                if r > 0 and i: note(c, "?", x, y - 90, 90, CREAMY, r, stroke=12)
+                if r > 0: note(c, "?", x + 110, y, 90, CREAMY, r, stroke=12)
 
         # --- supply
         def d_supply(self, c, t):
@@ -388,14 +388,14 @@ def make_kind(Shot, Actor):
                 rect(c, xb - bw / (1 + v), base - hb, xb + bw / (1 + v), base, ORANGE, LW)
                 if two: hv = min(h * a / top, h + 420) * v; rect(c, x + bw * .06, base - hv, x + bw * 1.04, base, TEAL, LW)
                 note(c, str(y), x, base + 62, 50, CREAMY, u, max_w=step * .95)
-                if y == 1984 and self.on("best", t, .4, 0) > 0: note(c, "6.0 M", x - 62 if two else x, base - hb - 26, 76, '#FFD98A', self.on("best", t, .4, 0), stroke=12, max_w=230 if not two else 130)
+                if y == 1984 and self.on("best", t, .4, 0) > 0: line(c, x - 330, 560, xb - 8, base - hb + 12, 6, '#FFD98A', 255 * self.on('best', t, .4, 0)) if two else None; note(c, "6.0 M", x - 440 if two else x, 580 if two else base - hb - 26, 76, '#FFD98A', self.on("best", t, .4, 0), stroke=12, max_w=230)
                 if y == 1984 and v >= 1: note(c, "23.5 M", x + bw * .3, base - h * a / top - 26, 76, '#9FE6DF', stroke=12, max_w=260)
             line(c, x0 - 20, base, 1790, base, LW * 1.6, CREAMY)
             note(c, self.spec.get("title", "BETAMAX MACHINES MADE EACH YEAR"), 960, 118, 72, CREAMY, stroke=12, max_w=1500)
 
         # --- three00
         def d_three00(self, c, t):
-            k = K(t, self.q.get("fill", self.t0 + .3), 1.8); m = int(300 * k); cassette(c, 290, 440, 25, "beta", t * .4, .6); note(c, "1", 290, 740, 170, '#FFD98A', stroke=18); note(c, "BETAMAX", 290, 840, 74, '#FFD98A', stroke=12)
+            k = K(t, self.q.get("fill", self.t0 + .3), 1.8); m = int(300 * k); recorder(c, 290, 440, .72, "beta", False, t); note(c, "1", 290, 740, 170, '#FFD98A', stroke=18); note(c, "BETAMAX", 290, 840, 74, '#FFD98A', stroke=12)
             for i in range(m):
                 r_, cl = divmod(i, 25); x, y = 620 + cl * 49.5, 175 + r_ * 45; c.drawRoundRect(skia.Rect(x - 21, y - 15, x + 21, y + 15), 4, 4, fp(TEAL)); c.drawRoundRect(skia.Rect(x - 21, y - 15, x + 21, y + 15), 4, 4, ink(3)); c.drawRect(skia.Rect(x - 11, y - 6, x + 11, y + 4), fp(SHELL))
             if k > 0: note(c, f"ABOUT {m} VHS" if k >= 1 else str(m), 1215, 840, 130, '#9FE6DF', stroke=17, max_w=1100)
@@ -410,11 +410,11 @@ def make_kind(Shot, Actor):
             for i in range(3): rect(c, x - 500 - i * 40, 760 + i * 46, x + 500 + i * 40, 806 + i * 46, CREAMY, LW)
             v = self.q.get("vote")
             if v is not None:
-                rect(c, 230, 460, 1690, 760, COCOA, LW * 1.3, r=22)
+                rect(c, 230, 440, 1690, 800, COCOA, LW * 1.3, r=22)
                 for i in range(9):
                     k = pop(K(t, v + i * .09, .3)); yes = i < 5; px = 330 + i * 150 + (60 if not yes else 0)
-                    if k > 0: circ(c, px, 560, 60 * k, '#4E9A5B' if yes else '#8B8F99', LW * 1.3)
-                k = K(t, v + 1.0, .3); note(c, "5", 630, 720, 150, '#BDF2C4', k, stroke=18); note(c, "4", 1365, 720, 150, CREAMY, k, stroke=18)
+                    if k > 0: circ(c, px, 530, 60 * k, '#4E9A5B' if yes else '#8B8F99', LW * 1.3)
+                k = K(t, v + 1.0, .3); note(c, "5", 630, 755, 150, '#BDF2C4', k, stroke=18); note(c, "4", 1365, 755, 150, CREAMY, k, stroke=18)
 
         # --- finish
         def d_finish(self, c, t):

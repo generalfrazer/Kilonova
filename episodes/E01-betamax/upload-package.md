@@ -29,7 +29,7 @@ AFP (2015), the last Betamax tapes: https://phys.org/news/2015-11-era-sony-betam
 AFP (2016), the last VHS recorders: https://phys.org/news/2016-07-era-vcr-factory-line.html
 Cassette sizes: https://en.wikipedia.org/wiki/Betamax and https://en.wikipedia.org/wiki/VHS
 
-Production figures count every maker of each format. Those for 1985 to 1988 came from JVC.
+Production figures count every maker of each format. Those for 1975 and for 1985 to 1988 came from JVC.
 
 About this channel
 Animated stories about the science and technology behind the headlines: AI, chips, space and energy, plus the inventions and mysteries history forgot.

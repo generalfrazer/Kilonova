@@ -17,7 +17,7 @@ Source access: pages marked † refused to open from this environment. No script
 | # | Fact | Status | Sources |
 |---|---|---|---|
 | F1 | TV viewers in the early 1970s were tied to the broadcast schedule; if you missed a show, the best hope was a repeat. | solid | [heise](https://heise.de/-10437388) |
-| F2 | Sony launched the Betamax SL-6300 in Japan in spring 1975 (April or 10 May, depending on the source) at 229,800 yen: "ca. $800" (CMR), $820 (IEEE Spectrum). | varies slightly; script: "about eight hundred dollars at the time" | CMR appendix A, [IEEE Spectrum](https://spectrum.ieee.org/revisiting-the-vcrs-origins) |
+| F2 | Sony launched the Betamax SL-6300 in Japan in spring 1975 (April or 10 May, depending on the source) at 229,800 yen: "ca. $800" (CMR), $820 (IEEE Spectrum). | varies slightly; script: "the equivalent of about eight hundred dollars" | CMR appendix A, [IEEE Spectrum](https://spectrum.ieee.org/revisiting-the-vcrs-origins) |
 | F3 | JVC put VHS on sale in Japan in October 1976 (announced in September). | solid | CMR table 7 and appendix A; NYU (September, the announcement) |
 | F4 | VHS stands for Video Home System. | solid | NYU, [Wikipedia](https://en.wikipedia.org/wiki/VHS) |
 | F5 | Cassette sizes: Betamax 15.6 × 9.6 × 2.5 cm; VHS 18.7 × 10.2 × 2.5 cm. Difference in width: 3.1 cm, 1.2 inches. | solid | [Betamax](https://en.wikipedia.org/wiki/Betamax), [VHS](https://en.wikipedia.org/wiki/VHS); CMR (Beta smaller, with a photo) |
@@ -45,7 +45,7 @@ Source access: pages marked † refused to open from this environment. No script
 | F17 | Sony showed Betamax to RCA, Matsushita and JVC from September 1974, hoping they would adopt it, but had already begun preparing production. RCA and Matsushita both questioned the one-hour playing time. | solid | CMR pages 69-70 and appendix A, NYU |
 | F18 | Sony was reluctant to build machines for others to sell under their own names. In early 1976 its chairman said "Sony is not an OEM manufacturer". Sony later supplied Zenith, so the script says "reluctant" (CMR's word). CMR also reports that Sony turned down Hitachi's request for a license in July 1975, saying Betamax was not yet perfected (not used). | solid | CMR pages 69-71, 83 |
 | F19 | "Each of the key protagonists acted in a way that made sense in context. Sony's behavior followed patterns that had brought it great success over two decades." | solid | CMR page 87 |
-| F20 | JVC, "a minor factor in the industry", supplied VHS machines to Hitachi, Sharp and Mitsubishi and pursued licensing. | solid | CMR pages 72, 87; NYU |
+| F20 | JVC, "a minor factor in the industry", supplied VHS machines to Hitachi, Sharp and Mitsubishi and pursued licensing. Hitachi (Jan 1978) and Mitsubishi (May 1978) later began in-house production (CMR appendix A). | solid | CMR pages 72, 87; NYU |
 | F21 | Matsushita (now Panasonic) was JVC's parent company. It adopted VHS in January 1977. | solid | CMR; [Wikipedia](https://en.wikipedia.org/wiki/Videotape_format_war) |
 | F22 | Monthly production capacity in 1978: Matsushita 100,000; whole Beta group 65,000 (Sony 45,000, Toshiba 10,000, Sanyo 10,000). | solid (one source) | CMR table 9 |
 | F23 | 1983-84: 40 companies in the VHS group, 12 in the Beta group. | solid | CMR table 5, NYU |
