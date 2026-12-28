@@ -14,6 +14,7 @@ Changes:
      neutron, glow, forged, beam, paper, space, ink
   3. Flight scenes and aircraft icons ("kind": "flight"), from flight.py
   4. Bronze gears and dials ("kind": "gears"), from gears.py
+  5. Video tapes and recorders ("kind": "tapes"), from tapes.py
 """
 import shutil
 import subprocess
@@ -57,6 +58,10 @@ PATCHES = {
          "KINDS[\"flight\"] = FLIGHT.make_kind(Shot, Actor)\n"
          "from . import gears as GEARS  # kilonova: bronze gears and dials\n"
          "KINDS[\"gears\"] = GEARS.make_kind(Shot, Actor)"),
+        ("KINDS[\"gears\"] = GEARS.make_kind(Shot, Actor)",
+         "KINDS[\"gears\"] = GEARS.make_kind(Shot, Actor)\n"
+         "from . import tapes as TAPES  # kilonova: video tapes and recorders\n"
+         "KINDS[\"tapes\"] = TAPES.make_kind(Shot, Actor)"),
     ],
 }
 
@@ -86,7 +91,7 @@ def apply():
     missing = [e for e in EXPRESSIONS if not (SPRITES / f"newt-{e}.png").exists()]
     if missing:
         stop(f"Newt drawings missing in {SPRITES}: {', '.join(missing)}")
-    for name in ("newt.py", "flight.py", "gears.py"):
+    for name in ("newt.py", "flight.py", "gears.py", "tapes.py"):
         shutil.copy2(HERE / name, ENGINE / name)
         print(f"{name:<9} installed")
     for name, pairs in PATCHES.items():

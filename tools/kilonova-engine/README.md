@@ -9,6 +9,7 @@ The ReachMora engine copy in `tools/reachmora/` isn't in Git (it has no license 
 
 3. **Flight scenes.** `{"kind": "flight", "scene": "waves"}` and new icons (`jet jettop x59 tire fuel ticket seat`). Scenes: fly, clocks, speedbar, delta, nose, heat, waves, carpet, ocean, fleet, card, chain. The fields are listed at the top of `flight.py`.
 4. **Gears and dials.** `{"kind": "gears", "scene": "train"}` and new icons (`gear scrap jar statue boat handle zodiac darksun smoon ssun tape tv` and more). The scenes and fields are listed at the top of `gears.py`.
+5. **Video tapes and recorders.** `{"kind": "tapes", "scene": "pair"}` and new icons (`beta vhs vcr remote disc stream football partners shelf repeat factory2`). The scenes and fields are listed at the top of `tapes.py`.
 
 ## Commands (repo root, PowerShell)
 
