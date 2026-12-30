@@ -49,6 +49,16 @@ The creator is the only author and creator of this repo and the channel. This ov
 - The AI-use declaration required at upload (safety rule 8) is not a credit and stays, worded generically ("AI voice, human-checked"), never naming a tool or company.
 - Guards: the creator's clone has a `commit-msg` hook that strips AI trailers, and Claude Code's `attribution` setting is off on the creator's PC.
 
+## Full-video thumbnails (creator's rule, 30 Dec 2026)
+
+Every full video ships with **three** thumbnails, for YouTube's Dynamic Thumbnails, which shows each viewer the one they're most likely to watch.
+
+- **Files:** `thumbnail.png`, `thumbnail-2.png` and `thumbnail-3.png`, matching Thumbnail 1, 2 and 3 in YouTube Studio. 1280 × 720, brand fonts, Newt from the master files, 2-5 big words, no logos.
+- **Three different ideas,** not one picture in three colors. For example: a question, the main object up close, and a number or contrast.
+- **Thumbnail 1 is the strongest,** because YouTube uses it as the default wherever it doesn't choose per viewer (search, the channel page).
+- **Each must be honest on its own** (rule 7) and fit the video's one title.
+- Shorts keep one thumbnail each: Dynamic Thumbnails doesn't work on Shorts.
+
 ## Shorts packaging (creator's rule, 6 Dec 2026)
 
 Every Short ships with all three:

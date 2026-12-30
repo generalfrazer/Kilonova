@@ -1,0 +1,74 @@
+{
+ "lines": [
+  [
+   "THE SKY",
+   "white"
+  ],
+  [
+   "IN A BOX",
+   "beam"
+  ]
+ ],
+ "note": "Bronze gears that followed the Sun and Moon.",
+ "back": [
+  {
+   "icon": "handle",
+   "x": 1185,
+   "y": 370,
+   "s": 0.8
+  },
+  {
+   "rect": [
+    680,
+    130,
+    1130,
+    610
+   ],
+   "fill": "#141413"
+  },
+  {
+   "rect": [
+    692,
+    142,
+    1118,
+    598
+   ],
+   "fill": "#6B4426"
+  },
+  {
+   "rect": [
+    716,
+    166,
+    1094,
+    574
+   ],
+   "fill": "#C58A3A"
+  },
+  {
+   "icon": "zodiac",
+   "x": 905,
+   "y": 370,
+   "s": 1.12
+  },
+  {
+   "icon": "ssun",
+   "x": 560,
+   "y": 420,
+   "s": 0.8
+  },
+  {
+   "icon": "smoon",
+   "x": 1196,
+   "y": 140,
+   "s": 0.6
+  }
+ ],
+ "front": [
+  {
+   "newt": "insight",
+   "x": 250,
+   "y": 480,
+   "s": 0.8
+  }
+ ]
+}

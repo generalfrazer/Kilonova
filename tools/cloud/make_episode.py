@@ -9,7 +9,7 @@ What it makes depends on what is in episodes/<episode>/:
     script.txt + story.json             -> also the full video
     shorts/S*/script.txt                -> that Short's voice + word timings
     shorts/S*/script.txt + short.json   -> also that Short's video (it must be in remotion/src/shorts.json)
-    thumbnail.json (episode or Short)   -> that thumbnail
+    thumbnail.json (episode or Short)   -> that thumbnail; thumbnail-2.json and -3.json -> the full video's other two
     upload-package.md                   -> copied, with {{CHAPTERS}} replaced by the real chapter times
 
 The voice script still refuses any script without a passed safety check.
@@ -103,12 +103,13 @@ def engine(command, ep, *extra):
 
 
 def make_thumbnails(ep, label):
-    specs = [(ep / "thumbnail.json", label)] + [(p, f"{label}-{p.parent.name}") for p in sorted(ep.glob("shorts/*/thumbnail.json"))]
+    specs = [(ep / f"{stem}.json", label) for stem in ("thumbnail", "thumbnail-2", "thumbnail-3")] + [
+        (p, f"{label}-{p.parent.name}") for p in sorted(ep.glob("shorts/*/thumbnail.json"))]
     specs = [(p, name) for p, name in specs if p.exists()]
     if specs:
         run([VIDEO_PY, "tools/cloud/thumbnails.py", ep.name])
         for p, name in specs:
-            keep(p.with_suffix(".png"), f"{name}-thumbnail.png")
+            keep(p.with_suffix(".png"), f"{name}-{p.stem}.png")
         note(f"{label} thumbnails: {len(specs)} drawn")
 
 

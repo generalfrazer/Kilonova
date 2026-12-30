@@ -6,7 +6,12 @@ Files: the draft release on GitHub (Releases → newest "E01-betamax" draft). Th
 
 **Title:** Betamax vs VHS: Was the Tape Really Too Short?
 
-**Thumbnail:** `thumbnail.png`
+**Thumbnails** (Thumbnail → Experiments → Dynamic thumbnails → Thumbnail only):
+1. `thumbnail.png`: "Was it really too short?"
+2. `thumbnail-2.png`: "Pick a side"
+3. `thumbnail-3.png`: "1 Betamax. 300 VHS."
+
+YouTube lists this feature for Public and Unlisted videos. If it isn't available while the video is Private, upload Thumbnail 1 and add the other two after publishing.
 
 **Description:**
 ```

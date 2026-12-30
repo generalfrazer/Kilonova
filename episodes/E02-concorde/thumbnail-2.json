@@ -1,0 +1,65 @@
+{
+ "lines": [
+  [
+   "TOO LOUD",
+   "white"
+  ],
+  [
+   "FOR LAND?",
+   "beam"
+  ]
+ ],
+ "note": "US bans civilian supersonic flight over land, 1973.",
+ "back": [
+  {
+   "rect": [
+    0,
+    612,
+    1280,
+    720
+   ],
+   "fill": "#2F6B4F"
+  },
+  {
+   "line": [
+    1080,
+    392,
+    700,
+    606
+   ],
+   "w": 9,
+   "color": "glow",
+   "a": 110
+  },
+  {
+   "line": [
+    1170,
+    382,
+    745,
+    609
+   ],
+   "w": 16,
+   "color": "beam"
+  },
+  {
+   "jet": "side",
+   "x": 948,
+   "y": 374,
+   "s": 0.56
+  },
+  {
+   "icon": "house",
+   "x": 640,
+   "y": 528,
+   "s": 0.68
+  }
+ ],
+ "front": [
+  {
+   "newt": "surprised",
+   "x": 1160,
+   "y": 520,
+   "s": 0.55
+  }
+ ]
+}

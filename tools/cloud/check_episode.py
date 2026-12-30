@@ -123,13 +123,17 @@ def check_short(ep, folder, listed):
 
 
 def main():
+    from thumbnails import FULL_VIDEO, make
     if len(sys.argv) != 2 or not (REPO / "episodes" / sys.argv[1]).is_dir():
         sys.exit("STOP: give one episode folder name, e.g. E03-antikythera")
     ep = REPO / "episodes" / sys.argv[1]
     if not re.fullmatch(r"[A-Z]\d\d-[a-z0-9-]+", ep.name): problems.append("folder name should look like E03-antikythera")
     shutil.rmtree(CHECK, ignore_errors=True); CHECK.mkdir(parents=True)
-    for f in ("research.md", "script.txt", "review.md", "story.json", "thumbnail.json", "upload-package.md"):
+    for f in ("research.md", "script.txt", "review.md", "story.json", *FULL_VIDEO, "upload-package.md"):
         if not (ep / f).exists(): problems.append(f"{f} is missing")
+    words = [json.loads((ep / f).read_text(encoding="utf-8"))["lines"] for f in FULL_VIDEO if (ep / f).exists()]
+    if len({norm("".join(w for w, _ in lines)) for lines in words}) < len(words):
+        problems.append("two of the three thumbnails use the same words; each needs its own idea")
     check_safety(ep, "episode"); check_credits(ep)
     if (ep / "upload-package.md").exists() and "{{CHAPTERS}}" not in (ep / "upload-package.md").read_text(encoding="utf-8"):
         looks.append("upload-package.md has no {{CHAPTERS}} line, so chapter times won't be filled in")
@@ -139,7 +143,6 @@ def main():
     shorts = sorted(p for p in ep.glob("shorts/*") if p.is_dir())
     if not 2 <= len(shorts) <= 3: problems.append(f"{len(shorts)} Shorts; the brief asks for 2 or 3")
     for s in shorts: check_short(ep, s, listed)
-    from thumbnails import make
     for png in make(ep): shutil.copy2(png, CHECK / f"{png.parent.name}-{png.name}")
     for l in looks: print("LOOK   ", l)
     for p in problems: print("PROBLEM", p)

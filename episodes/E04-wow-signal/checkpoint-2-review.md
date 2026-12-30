@@ -23,6 +23,8 @@ Rule 7 check: "Aliens?" is asked, never claimed. The video asks the same questio
 
 **Picked (3 Dec 2026): D, `thumbnail-d.png`.**
 
+**For Dynamic Thumbnails (30 Dec 2026):** Thumbnail 1 = D, Thumbnail 2 = A (`thumbnail-a.png`), Thumbnail 3 = B (`thumbnail-b.png`).
+
 - **D, "Was it aliens?" (picked):** `thumbnail-d.png`. "WAS IT / ALIENS?" + "1977. Never heard again.", the real signal strengths of 6EQUJ5 (6, 14, 26, 30, 19, 5; F10) as glowing bars, thinking Newt. Made 3 Dec with PIL + Newt PNGs + Inter Display.
 - **C, "Aliens?":** `thumbnail-c.png`. Redrawn printout with 6EQUJ5 ringed in red, "Wow!", "ALIENS?" and "72 SECONDS. NEVER AGAIN.", surprised Newt.
 - **A, "the printout":** `thumbnail-a.png`. A redrawn printout strip with 6EQUJ5 ringed in red, "Wow!" in the margin, "72 SECONDS. NEVER AGAIN." and surprised Newt.

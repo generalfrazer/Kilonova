@@ -6,7 +6,12 @@ Files: the draft release on GitHub (Releases → newest "E02-concorde" draft). T
 
 **Title:** Why Did Concorde Stop Flying? The Price of Twice the Speed of Sound
 
-**Thumbnail:** `thumbnail.png`
+**Thumbnails** (Thumbnail → Experiments → Dynamic thumbnails → Thumbnail only):
+1. `thumbnail.png`: "Why did it stop?"
+2. `thumbnail-2.png`: "Too loud for land?"
+3. `thumbnail-3.png`: "27 years. Then gone."
+
+YouTube lists this feature for Public and Unlisted videos. If it isn't available while the video is Private, upload Thumbnail 1 and add the other two after publishing.
 
 **Description:**
 ```
@@ -15,7 +20,12 @@ For 27 years, a passenger jet crossed the Atlantic at twice the speed of sound. 
 Newt, a pocket-sized neutron star, looks at how Concorde did it (a nose that drooped, a body that grew longer in flight), why its boom kept it over the sea, and what finally ended it.
 
 Chapters
-(paste the "chapters" line from the draft release here, one per line)
+0:00 Intro
+0:34 Twice the speed of sound
+2:07 The boom
+3:40 Fuel and fares
+4:21 The July 2000 accident
+5:26 Why it stopped
 
 Sources
 PBS NOVA, Supersonic Dream: https://www.pbs.org/wgbh/nova/supersonic/airframe.html

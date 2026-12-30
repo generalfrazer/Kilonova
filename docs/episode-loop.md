@@ -57,13 +57,16 @@ If a story can't pass, drop it, note why on the board, and take the next one.
 - **Give each story its own look** (rule 9): its own main objects, sets and colors. If it needs a drawing the engine lacks, add a small module next to `flight.py`, install it in `apply.py`, and draw it from scratch: no logos, no copies of photos or artworks.
 - Accidents and deaths: the quiet `card` scene. No Newt, stamps, pops or booms.
 
-## 6. Thumbnails → `thumbnail.json` (episode and each Short)
+## 6. Thumbnails → three for the full video, one for each Short
 
-3 to 5 big words, honest, no logos. The format is at the top of `tools/cloud/thumbnails.py`. GitHub draws the pictures.
+- **Full video:** `thumbnail.json`, `thumbnail-2.json` and `thumbnail-3.json`, for YouTube's Dynamic Thumbnails. Three different ideas, not one picture in three colors: for example a question, the main object up close, and a number or contrast. Put the strongest in `thumbnail.json`, because it's the default. All three must fit the one title. Rules: CLAUDE.md, "Full-video thumbnails".
+- **Each Short:** one `thumbnail.json` in its folder.
+- 2 to 5 big words, honest, no logos. Check the words against `research.md` and the 12 rules, and note it in `review.md`.
+- The format is at the top of `tools/cloud/thumbnails.py`. GitHub draws the pictures.
 
 ## 7. Upload package → `upload-package.md`
 
-Copy the layout of `episodes/E02-concorde/upload-package.md`: titles, descriptions, sources, tags and settings for the video and each Short. Under "Chapters", put `{{CHAPTERS}}`; the real times are filled in on GitHub.
+Copy the layout of `episodes/E02-concorde/upload-package.md`: titles, descriptions, sources, tags and settings for the video and each Short, and the three thumbnails in order. Under "Chapters", put `{{CHAPTERS}}`; the real times are filled in on GitHub.
 
 ## 8. Check, look, push
 

@@ -29,6 +29,10 @@ A second reviewer who hadn't seen the drafting checked the scripts, then the sto
 
 - [x] Safety check passed: self-check plus an independent second check, 28 Dec 2026 (script, storyboard, both Shorts, titles, descriptions, thumbnails).
 
+## Thumbnails 2 and 3 added (30 Dec 2026)
+
+For YouTube's Dynamic Thumbnails. Self-check plus an independent second check against `research.md` and the 12 rules. Changed after the check: both tapes are drawn at the same scale (F5), and the note says "About 1 to 300: machines made in 1988", because it's a ratio and not a count (F27).
+
 ## Creator's review
 
 Not yet watched. Listen for "Matsushita" and "Akio Morita" (names not checked by ear).

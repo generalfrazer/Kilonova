@@ -3,7 +3,8 @@
 
     python tools/cloud/thumbnails.py E02-concorde        (with the video engine's Python)
 
-Reads   episodes/<episode>/thumbnail.json            -> thumbnail.png, 1280 x 720
+Reads   episodes/<episode>/thumbnail.json            -> thumbnail.png, 1280 x 720 (Thumbnail 1, the default)
+        episodes/<episode>/thumbnail-2.json, -3.json -> thumbnail-2.png, thumbnail-3.png, 1280 x 720
         episodes/<episode>/shorts/S*/thumbnail.json  -> thumbnail.png, 1080 x 1920
 
 thumbnail.json:
@@ -19,6 +20,7 @@ A drawing is one of (positions in pixels, colours are brand names or #hex):
     {"circle": [x, y, r], "w": 7, "color": "neutron"}            add "fill": "gold" to fill it
     {"rect": [x0, y0, x1, y1], "fill": "#4C6E58"}
     {"poly": [[x, y], [x, y], [x, y]], "fill": "forged"}
+Add "grid": [columns, rows, dx, dy] to a rect to repeat it, e.g. 300 small boxes for "1 to 300".
 """
 import json
 import random
@@ -31,6 +33,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(REPO / "tools" / "reachmora"))
 FONTS = REPO / "assets" / "brand" / "fonts"
+FULL_VIDEO = ("thumbnail.json", "thumbnail-2.json", "thumbnail-3.json")  # YouTube's Dynamic Thumbnails takes three
 COLORS = dict(white="#FFFFFF", neutron="#CFE3FF", glow="#9CC8FF", forged="#E8B84A", gold="#E8B84A", beam="#F6D77A",
               ink="#141413", space="#0F1222", paper="#EDE7DA", red="#C8242C")
 
@@ -98,7 +101,10 @@ def draw(spec, out, w, h):
             elif "circle" in d:
                 if "fill" in d: circ(c, *d["circle"], color(d["fill"]), width)
                 else: c.drawCircle(*d["circle"], ink(width, col, d.get("a", 255)))
-            elif "rect" in d: c.drawRect(skia.Rect(*d["rect"]), fp(color(d.get("fill", "paper"))))
+            elif "rect" in d:
+                cols, rows, dx, dy = d.get("grid", (1, 1, 0, 0))
+                for i in range(cols * rows):
+                    c.drawRect(skia.Rect(*d["rect"]).makeOffset(i % cols * dx, i // cols * dy), fp(color(d.get("fill", "paper"))))
             elif "poly" in d: poly(c, [tuple(p) for p in d["poly"]], color(d.get("fill", "paper")), width)
             else: sys.exit(f"STOP: don't know how to draw {d} in {out.parent}")
 
@@ -119,7 +125,7 @@ def draw(spec, out, w, h):
 
 def make(episode):
     made = []
-    for path, w, h in [(episode / "thumbnail.json", 1280, 720)] + [
+    for path, w, h in [(episode / name, 1280, 720) for name in FULL_VIDEO] + [
             (p, 1080, 1920) for p in sorted(episode.glob("shorts/*/thumbnail.json"))]:
         if path.exists():
             draw(json.loads(path.read_text(encoding="utf-8")), path.with_suffix(".png"), w, h)

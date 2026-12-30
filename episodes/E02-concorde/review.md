@@ -30,6 +30,10 @@ A second reviewer who hadn't seen the drafting checked every line. Changes from 
 
 - [x] Safety check passed: self-check plus an independent second check, 23 Dec 2026 (script v3, storyboard, both Shorts, upload package).
 
+## Thumbnails 2 and 3 added (30 Dec 2026)
+
+For YouTube's Dynamic Thumbnails. Self-check plus an independent second check against `research.md` and the 12 rules. Changed after the check: "Supersonic banned over US land" became "US bans civilian supersonic flight over land, 1973", because the rule covers civilian flights only (F14). "27 years" and "no passenger jet has flown as fast since" rest on F2.
+
 ## Creator's review
 
 Creator, 23 Dec 2026, after watching the finished video and both Shorts (v3 script, GitHub run 2): "I checked the videos out they are good to go".

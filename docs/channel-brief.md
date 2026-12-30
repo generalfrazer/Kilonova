@@ -46,6 +46,7 @@ Every story ships in two formats.
 - **6-7 minutes, never padded.** A story that is finished at 5:30 ships at 5:30.
 - Horizontal **16:9**.
 - Revisit 8+ minutes (unlocks mid-roll ads) **only after monetization**.
+- **Three thumbnails (30 Dec 2026)** for YouTube's Dynamic Thumbnails, each with its own idea. See CLAUDE.md, "Full-video thumbnails".
 
 ### 3.2 Shorts
 - **2-3 per story**, 30-60 seconds each, vertical **9:16**.
@@ -148,7 +149,7 @@ Topic
   -> Script
   -> Safety self-check (automated; a second, independent check for sensitive material)
   -> Voiceover + animation
-  -> Thumbnail + Shorts + upload package
+  -> Thumbnails + Shorts + upload package
   -> Creator's review (any time; always before anything goes public)
   -> Upload (creator, Private first)
 ```

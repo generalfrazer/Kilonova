@@ -17,7 +17,7 @@ GitHub → **Releases** → the newest **Draft**. Only people who can edit this 
 
 Each draft holds the videos, voices, word timings, contact sheets and a summary with any warnings.
 
-If the episode has `thumbnail.json` files and an `upload-package.md`, the draft also holds the thumbnails and the package with the real chapter times filled in.
+If the episode has `thumbnail.json` files and an `upload-package.md`, the draft also holds the thumbnails (three for the full video, one per Short) and the package with the real chapter times filled in.
 
 ## Checking an episode before pushing
 

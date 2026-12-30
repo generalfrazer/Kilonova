@@ -6,7 +6,12 @@ Files: the draft release on GitHub (Releases → newest "E03-antikythera" draft)
 
 **Title:** What Was the Antikythera Mechanism For? A 2,000-Year-Old Machine
 
-**Thumbnail:** `thumbnail.png`
+**Thumbnails** (Thumbnail → Experiments → Dynamic thumbnails → Thumbnail only):
+1. `thumbnail.png`: "What was this for?"
+2. `thumbnail-2.png`: "The sky in a box"
+3. `thumbnail-3.png`: "2,000 years old"
+
+YouTube lists this feature for Public and Unlisted videos. If it isn't available while the video is Private, upload Thumbnail 1 and add the other two after publishing.
 
 **Description:**
 ```

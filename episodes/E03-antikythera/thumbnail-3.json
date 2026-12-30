@@ -1,0 +1,39 @@
+{
+ "lines": [
+  [
+   "2,000",
+   "white"
+  ],
+  [
+   "YEARS OLD",
+   "beam"
+  ]
+ ],
+ "note": "Found in an ancient shipwreck.",
+ "max_width": 600,
+ "back": [
+  {
+   "circle": [
+    965,
+    365,
+    330
+   ],
+   "fill": "#24508A",
+   "w": 0
+  },
+  {
+   "icon": "scrap",
+   "x": 965,
+   "y": 370,
+   "s": 1.95
+  }
+ ],
+ "front": [
+  {
+   "newt": "surprised",
+   "x": 330,
+   "y": 480,
+   "s": 0.8
+  }
+ ]
+}

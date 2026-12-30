@@ -1,0 +1,57 @@
+{
+ "lines": [
+  [
+   "1 BETAMAX.",
+   "white"
+  ],
+  [
+   "300 VHS.",
+   "beam"
+  ]
+ ],
+ "note": "About 1 to 300: machines made in 1988.",
+ "max_width": 800,
+ "back": [
+  {
+   "rect": [
+    404,
+    440,
+    426,
+    460
+   ],
+   "fill": "#F08A3C"
+  },
+  {
+   "circle": [
+    415,
+    450,
+    44
+   ],
+   "w": 7,
+   "color": "beam"
+  },
+  {
+   "rect": [
+    560,
+    300,
+    582,
+    320
+   ],
+   "fill": "#35B0A7",
+   "grid": [
+    25,
+    12,
+    27,
+    27
+   ]
+  }
+ ],
+ "front": [
+  {
+   "newt": "surprised",
+   "x": 200,
+   "y": 460,
+   "s": 0.8
+  }
+ ]
+}

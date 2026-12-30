@@ -1,0 +1,40 @@
+{
+ "lines": [
+  [
+   "27 YEARS.",
+   "white"
+  ],
+  [
+   "THEN GONE.",
+   "beam"
+  ]
+ ],
+ "note": "No passenger jet has flown as fast since.",
+ "max_width": 800,
+ "back": [
+  {
+   "circle": [
+    985,
+    430,
+    190
+   ],
+   "fill": "#E8B84A",
+   "w": 0
+  },
+  {
+   "jet": "side",
+   "x": 800,
+   "y": 440,
+   "s": 0.84,
+   "pitch": 10
+  }
+ ],
+ "front": [
+  {
+   "newt": "calm",
+   "x": 1155,
+   "y": 130,
+   "s": 0.6
+  }
+ ]
+}

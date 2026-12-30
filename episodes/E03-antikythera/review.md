@@ -30,6 +30,10 @@ A second reviewer who hadn't seen the drafting checked the scripts, then the sto
 
 - [x] Safety check passed: self-check plus an independent second check, 23 Dec 2026 (script, storyboard, both Shorts, titles, descriptions, thumbnails).
 
+## Thumbnails 2 and 3 added (30 Dec 2026)
+
+For YouTube's Dynamic Thumbnails. Self-check plus an independent second check against `research.md` and the 12 rules. Changed after the check: the handle now attaches to the side of the case, as in the video (F11). The words keep to the Sun and Moon and leave out the disputed planets.
+
 ## Creator's review
 
 Not yet watched. Before publishing: check whether the Argentina study (F24) has been formally published since, because the script says it was released before review.
